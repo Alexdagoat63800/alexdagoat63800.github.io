@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Plain Economy</title>
+<meta name="description" content="Economy, company, stock and crypto news in plain English, with what it means for you.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2300463c'/%3E%3Cpath d='M7 25V17h4v8zM14 25V12h4v13zM21 25V7h4v18z' fill='%23cdee8b'/%3E%3C/svg%3E">
+<meta property="og:title" content="Plain Economy">
+<meta property="og:description" content="Economy, company, stock and crypto news in plain English, with what it means for you.">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1f1b);--ink:light-dark(#10231f,#eef6ee);--dim:light-dark(#4b615b,#a9c2ba);--rule:light-dark(#c9d6d1,#2b4a43);--soft:light-dark(#e6f5c8,#143a32);--link:light-dark(#00604f,#bfe58a);--hot:light-dark(#c93a24,#ff8a77)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big,.logo{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:800;line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance}
+p{margin:0}a{color:inherit}
+.band{padding:clamp(28px,5vw,60px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+.top{background:#00463c;color:#fff;padding-top:14px;padding-bottom:0}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 20px}
+.logo{font-size:24px;padding:10px 0;color:#e6f5c8}
+nav div{display:flex;flex-wrap:wrap;gap:0 18px}nav a{padding:11px 0;text-decoration:none;font-weight:600;font-size:15px}nav a:hover{text-decoration:underline}
+h1{font-size:clamp(32px,5.4vw,52px);max-width:19ch}
+.lead{display:grid;gap:14px 40px;padding:clamp(18px,3vw,36px) 0 26px}
+.lead p{max-width:60ch;color:#dcebe4;font-size:17px}
+@media(min-width:900px){.lead{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:end}}
+.cap{font-weight:600;font-size:15px;color:#e6f5c8;margin-bottom:8px}
+.chart{position:relative;height:clamp(190px,27vw,290px);display:flex;align-items:flex-end;gap:clamp(3px,.8vw,10px);padding-right:58px}
+.bar{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-weight:600;font-size:clamp(13px,1.7vw,17px)}
+.bar i{display:block;background:#8fc3ae;margin-top:3px}.bar.now i{background:#ff6f59}.bar.none i{background:none;border:2px dashed #6fa392;border-bottom:0}
+.goal{position:absolute;left:0;right:0;border-top:2px solid #e6f5c8;pointer-events:none}.goal b{position:absolute;right:0;top:-10px;width:52px;padding-left:6px;background:#00463c;color:#e6f5c8;font-size:13px;line-height:1.2}
+.months{display:flex;gap:clamp(3px,.8vw,10px);padding:6px 58px 0 0;font-size:13px;text-align:center}.months span{flex:1}
+.note{font-size:13px;color:#b9d4ca;margin-top:10px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:26px;border-top:1px solid #4d8377}
+.figs div{padding:16px 14px 22px 0;font-size:14px;color:#dcebe4}.big{display:block;font-size:clamp(25px,3vw,32px);color:#fff;margin-bottom:4px;white-space:nowrap}
+h2{font-size:clamp(28px,4vw,40px)}
+.bar2{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:#00463c;border-color:#00463c;color:#fff}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.list{display:grid;gap:0 44px}@media(min-width:760px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}.first{grid-column:1/-1}}
+article{border-top:2px solid var(--ink);padding:16px 0 30px;display:flex;flex-direction:column;gap:10px}
+article h3{font-size:24px}.first h3{font-size:clamp(28px,4.2vw,42px);max-width:24ch}
+.meta{font-size:14px;color:var(--dim)}.meta b{color:var(--hot)}
+article p{max-width:66ch}.you{background:var(--soft);padding:12px 14px;border-radius:6px}
+.src{font-size:14px;color:var(--dim);margin-top:auto}.src a{color:var(--link);display:inline-block;padding:4px 0}
+.moves{display:flex;flex-wrap:wrap;gap:12px 40px}.moves .big{color:var(--hot);font-size:36px}
+@media(max-width:480px){.moves{gap:12px 26px}.moves .big{font-size:28px}}
+@media(min-width:760px){.first:has(.moves){display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:10px 44px}.first:has(.moves)>*{grid-column:1}.first .moves{grid-column:2!important;grid-row:1/span 5;flex-direction:column;justify-content:space-between;flex-wrap:nowrap}.first .moves .big{font-size:56px}}
+.firms{background:#00463c;color:#fff}.intro{margin:12px 0 30px;max-width:62ch;color:#dcebe4;font-size:17px}
+#firms{display:grid;gap:0 44px}@media(min-width:760px){#firms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.firms article{border-color:#e6f5c8}.firms .meta,.firms .src{color:#b9d4ca}.firms .meta b{color:#e6f5c8;font:800 21px "Inter Tight",Inter,sans-serif}.firms .src a{color:#e6f5c8}
+.ways{display:grid;gap:12px 20px}@media(min-width:480px){.ways{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ways div{border-top:4px solid #a9dc6c;padding-top:8px;font-size:15px}.ways div+div{border-color:#ff6f59}.ways b{display:block}
+.coin{--o:light-dark(#f7931a,#5a3200);--oi:light-dark(#10231f,#fff3e2);background:var(--o);color:var(--oi)}
+.coin .logo,.coin .lead p,.coin .cap,.coin .note,.coin .figs div,.coin .big{color:var(--oi)}.coin .chart,.coin .months{padding-right:0}.coin .chart{gap:clamp(5px,1.4vw,18px)}.coin .months{gap:clamp(5px,1.4vw,18px)}
+.coin .bar i{background:light-dark(#00463c,#f7b45f)}.coin .bar.now i{background:light-dark(#fff,#fff3e2)}.coin .figs{border-color:var(--oi)}
+nav a[aria-current]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:3px}
+.stk{--o:light-dark(#cdee8b,#123d2f);--oi:light-dark(#10231f,#eef6ee)}.stk .lead{padding-bottom:30px}
+.desk{display:grid;gap:30px 44px}@media(min-width:800px){.desk{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);align-items:start}}
+input[type=search]{font:16px Inter,system-ui,sans-serif;width:100%;height:48px;padding:0 14px;margin:6px 0 12px;border:1px solid var(--dim);border-radius:6px;background:var(--bg);color:var(--ink)}
+#rows{margin-top:14px;border-top:2px solid var(--ink)}.row{display:grid;grid-template-columns:44px minmax(0,1fr);border-bottom:1px solid var(--rule);align-items:stretch}.row.on{background:var(--soft)}
+.row button{border:0;border-radius:0;background:none;padding:0;color:var(--ink)}.row svg{width:20px;height:20px;fill:none;stroke:var(--dim);stroke-width:1.8;vertical-align:middle}.row [aria-pressed=true] svg{fill:#f7931a;stroke:#f7931a}
+.row .pick{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;text-align:left;padding:10px 12px 10px 4px;align-items:center;font-size:16px}.pick span:nth-child(2){text-align:right;font-variant-numeric:tabular-nums}.pick small{display:block;font-weight:400;font-size:14px;color:var(--dim)}
+.up{color:var(--link)!important;font-weight:600!important}.dn{color:var(--hot)!important;font-weight:600!important}
+#pane{display:flex;flex-direction:column;gap:12px}#pane h2{font-size:clamp(28px,3.6vw,38px)}.quote{font:800 clamp(48px,8vw,76px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+#pane h3{margin-top:14px;font-size:23px}#pane .ways div{border-color:var(--link)}#pane .ways div+div{border-color:var(--hot)}#live{height:420px;color-scheme:light}#live[hidden]{display:none}
+.coin .lead .state{color:var(--o)}.state{display:inline-block;background:var(--oi);font-weight:600;font-size:15px;padding:7px 12px;border-radius:6px;justify-self:start}
+#worth{display:grid;gap:10px}#worth .pay{margin:0}
+.calc{background:var(--soft)}.calc .in{display:grid;gap:24px 60px}@media(min-width:800px){.calc .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}}
+.calc h2+p{margin:12px 0 20px;max-width:52ch}label{font-weight:600;display:block}
+input[type=number]{font:600 20px Inter,system-ui,sans-serif;width:190px;height:50px;padding:0 12px;margin:6px 0 10px;border:1px solid var(--dim);border-radius:6px;background:var(--bg);color:var(--ink)}
+input[type=range]{display:block;width:100%;height:44px;accent-color:light-dark(#00604f,#bfe58a)}
+.pay{margin-bottom:16px}.pay span{display:flex;justify-content:space-between;gap:12px;font-weight:600}.pay i{display:block;height:34px;background:#5f9c87;margin-top:4px}.pay.now i{background:#ff6f59}
+#diff{font:800 clamp(24px,3.4vw,32px)/1.15 "Inter Tight",Inter,sans-serif}
+.two{display:grid;gap:44px 60px}@media(min-width:800px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+dl{margin:18px 0 0}.wk{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 16px;border-top:1px solid var(--rule);padding:13px 0}dt{font-weight:600}dd{margin:0}.wk span{display:block;color:var(--dim);font-size:14px;font-weight:400}
+.word{border-top:1px solid var(--rule);padding:13px 0}
+footer{background:#00463c;color:#dcebe4;font-size:14px}footer p{max-width:80ch}footer p+p{margin-top:8px}
+</style></head><body>
+<div id="home">
+<header class="band top"><div class="in">
+<nav aria-label="Main"><a class="logo" href="#home">Plain Economy</a><div><a href="#stories">Stories</a><a href="#companies">Companies</a><a href="#stocks">Stocks</a><a href="#crypto">Crypto</a><a href="#mortgage">Mortgage math</a><a href="#ahead">Coming up</a><a href="#words">Plain words</a></div></nav>
+<div class="lead"><h1>Inflation is stuck at 3.7%, and borrowing costs keep climbing</h1>
+<p>Gas got cheaper in November, but prices overall are still up 3.7% from a year ago. The Federal Reserve answered in December by raising interest rates for the second time this year.</p></div>
+<p class="cap">How much higher prices were than a year earlier, by month in 2026 (percent)</p>
+<div class="chart" id="chart" role="img" aria-label="Yearly inflation by month in 2026: January 2.4, February 2.4, March 3.3, April 3.8, May 4.2, June 3.5, July 3.4, August 3.4, September 3.7, October not published, November 3.7 percent. The Fed's goal is 2 percent."></div>
+<div class="months" id="months" aria-hidden="true"></div>
+<p class="note">Consumer price index, Bureau of Labor Statistics. No official October figure exists because October 2025 data was never collected. The Fed’s 2% goal uses a similar measure called PCE.</p>
+<div class="figs" id="figs"></div>
+</div></header>
+<main>
+<section class="band" id="stories"><div class="in"><div class="bar2"><h2>Latest stories</h2><div class="chips" id="chips" role="group" aria-label="Filter stories by topic"></div></div><div id="list" class="list" aria-live="polite"></div></div></section>
+<section class="band firms" id="companies"><div class="in"><h2>Big companies, and what could move their stock</h2><p class="intro">Nobody can say for sure where a stock is headed. These are things that could push each one up or down, not advice to buy or sell.</p><div id="firms"></div></div></section>
+<section class="band calc" id="mortgage"><div class="in"><div><h2>What higher rates do to a house payment</h2><p>The average 30-year mortgage rate is 7.21%, up from 6.18% a year ago. Type in a loan to see the difference.</p>
+<label for="loan">Loan amount in dollars</label><input type="number" id="loan" min="50000" max="1000000" step="5000" value="300000" inputmode="numeric"><input type="range" id="slide" min="50000" max="1000000" step="5000" value="300000" aria-label="Loan amount slider"></div>
+<div aria-live="polite"><div class="pay"><span>A year ago, at 6.18%<b id="p0"></b></span><i id="b0"></i></div><div class="pay now"><span>Now, at 7.21%<b id="p1"></b></span><i id="b1"></i></div><p id="diff"></p><p class="meta">Loan and interest only. Taxes and insurance are extra.</p></div></div></section>
+<section class="band"><div class="in two"><div id="ahead"><h2>Coming up</h2><dl id="week"></dl></div><div id="words"><h2>Plain words</h2><dl id="gloss"></dl></div></div></section>
+</main>
+</div>
+<div id="crypto" hidden>
+<header class="band top coin"><div class="in">
+<nav aria-label="Main"><a class="logo" href="#home">Plain Economy</a><div><a href="#stories">Stories</a><a href="#companies">Companies</a><a href="#stocks">Stocks</a><a href="#crypto" aria-current="page">Crypto</a><a href="#mortgage">Mortgage math</a><a href="#ahead">Coming up</a><a href="#words">Plain words</a></div></nav>
+<div class="lead"><h1>Bitcoin has lost almost half its value this year</h1>
+<p>One bitcoin costs about $48,000, down from about $87,500 when 2026 began. Worries about higher interest rates and computer security have pushed many investors out.</p></div>
+<p class="cap">Price of one bitcoin, in thousands of dollars</p>
+<div class="chart" id="btc" role="img"></div><div class="months" id="btcm" aria-hidden="true"></div>
+<p class="note">Rounded prices. Trackers differ slightly, so only dates that several of them agree on are shown.</p>
+<div class="figs" id="coins"></div>
+</div></header>
+<main>
+<section class="band"><div class="in"><div class="bar2"><h2>Crypto news</h2></div><div class="list" id="cnews"></div></div></section>
+<section class="band firms"><div class="in"><h2>What could move Bitcoin in 2027</h2><p class="intro">Published forecasts for next year run from about $10,000 to $104,000. A range that wide means nobody really knows. This is not advice to buy or sell.</p><div class="ways" id="cways"></div></div></section>
+<section class="band calc"><div class="in"><div><h2>What your money would be worth now</h2><p>Pick an amount and see what it would be worth today if you had bought Bitcoin at each point.</p><label for="amt">Amount in dollars</label><input type="number" id="amt" min="1" max="1000000" step="100" value="1000" inputmode="numeric"><p class="meta">Uses the rounded prices above, before fees and taxes.</p></div><div id="worth" aria-live="polite"></div></div></section>
+<section class="band"><div class="in two"><div><h2>Before you buy any crypto</h2><dl id="safe"></dl></div><div><h2>Crypto in plain words</h2><dl id="cwords"></dl></div></div></section>
+</main>
+</div>
+<div id="stocks" hidden>
+<header class="band top coin stk"><div class="in">
+<nav aria-label="Main"><a class="logo" href="#home">Plain Economy</a><div><a href="#stories">Stories</a><a href="#companies">Companies</a><a href="#stocks" aria-current="page">Stocks</a><a href="#crypto">Crypto</a><a href="#mortgage">Mortgage math</a><a href="#ahead">Coming up</a><a href="#words">Plain words</a></div></nav>
+<div class="lead"><h1>Stock prices</h1><p id="state" class="state" role="status"></p></div>
+</div></header>
+<main><section class="band"><div class="in desk"><div><label for="find">Find a company</label><input type="search" id="find" placeholder="Name or symbol, like Apple or AAPL" autocomplete="off"><div class="chips" id="lists" role="group" aria-label="Which companies to show"><button data-l="all">All companies</button><button data-l="mine">My list</button></div><div id="rows"></div></div>
+<div id="pane"><h2 id="pname"></h2><div id="live" hidden></div><div id="closed"><p class="quote" id="pprice"></p><p id="pchg"></p></div><div id="pnews"></div></div></div></section></main>
+</div>
+<footer class="band"><div class="in"><p><b>Last updated Monday, December 28, 2026.</b> Refreshed on weekday mornings when there is news.</p><p>These summaries were written with AI from search results about the linked reports. Check the source before relying on a number. Nothing here is financial advice.</p></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const CPI=[['Jan',2.4],['Feb',2.4],['Mar',3.3],['Apr',3.8],['May',4.2],['Jun',3.5],['Jul',3.4],['Aug',3.4],['Sep',3.7],['Oct',null],['Nov',3.7]],TOP=4.8;
+$('chart').innerHTML=CPI.map(([m,v])=>`<div class="bar ${v?m==='Nov'?'now':'':'none'}">${v??'n/a'}<i style="height:${(v||3.4)/TOP*100}%"></i></div>`).join('')+`<div class="goal" style="bottom:${2/TOP*100}%"><b>Fed goal 2%</b></div>`;
+$('months').innerHTML=CPI.map(c=>`<span>${c[0]}</span>`).join('');
+$('figs').innerHTML=[['4–4.25%','Fed interest rate, raised December 9'],['7.21%','30-year mortgage, week of December 24'],['4.0%','Unemployment in November'],['$3.34','Gallon of regular gas, December 27'],['4.3%','Economic growth, July to September, yearly pace']].map(f=>`<div><span class="big">${f[0]}</span>${f[1]}</div>`).join('');
+
+// To add a story, copy one block below and change the words.
+const STORIES=[
+{topic:'Markets',date:'Monday, December 28',title:'Stocks slip after a U.S. strike on Cuba and new limits on chip sales',
+ moves:[['−0.5%','S&P 500'],['−0.8%','Nasdaq'],['−0.3%','Dow']],
+ text:'Stocks fell during Monday’s trading. Investors were reacting to a U.S. military strike on Cuba and to coming limits on selling AI chips to China, which hit chip companies hardest. The drop follows a good week: the S&P 500 gained about 1.8% before Christmas. These are readings from during the day, not final closing numbers.',
+ you:'A drop this size is ordinary. It gives back less than a third of last week’s gain.',
+ src:[['Yahoo Finance','https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html'],['CNBC','https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html']]},
+{topic:'Markets',date:'December 27',title:'Trump will let AI chip limits become law without signing them',
+ text:'The president said he won’t sign a bill that tightens AI chip exports, but he won’t block it either. It would ban sales of Nvidia’s advanced Blackwell chips to China and is expected to become law around January 1.',
+ you:'Nvidia and other chip makers are a big part of many retirement and index funds, so their swings can show up in your balance.',
+ src:[['Yahoo Finance','https://finance.yahoo.com/technology/ai/articles/trump-refused-sign-ai-chip-154635711.html'],['Benzinga','https://www.benzinga.com/markets/tech/26/12/64443171/trump-wont-sign-chip-export-bill-serious-damage-china-chris-mcguire-uncertainty']]},
+{topic:'Rates',date:'December 9',title:'The Fed raises rates again and hints at more to come',
+ text:'The Federal Reserve lifted its main rate a quarter point to a range of 4.00% to 4.25%. It was the second increase of 2026. Fed officials’ middle forecast puts the rate at 4.6% by the end of 2027, up from the 4.1% they expected in September.',
+ you:'Credit cards and other loans with changing rates tend to cost more. Savings accounts may pay a little more.',
+ src:[['U.S. News','https://www.usnews.com/news/national-news/articles/2026-12-28/short-week-will-offer-insight-into-fed-moves-as-trump-makes-limited-strike-on-cuba'],['Economy Facts','https://economyfacts.us/releases/fomc/2026-12']]},
+{topic:'Jobs',date:'December 4',title:'Hiring stalls as employers cut 6,000 jobs in November',
+ text:'Forecasters had expected a gain of more than 80,000. Restaurants, hotels and entertainment lost 31,000 jobs, and earlier months were revised down by 78,000. Unemployment still edged down to 4.0% from 4.1%.',
+ you:'Pay rose 3.0% over the year while prices rose 3.7%, so the average paycheck buys a bit less than it did.',
+ src:[['Babypips','https://www.babypips.com/news/headline-us-jobs-report-november-2026-payrolls-fall-6000-fed'],['Zillow Research','https://www.zillow.com/research/november-2026-jobs-report/']]},
+{topic:'Prices',date:'December 10',title:'Prices dip in November as gas falls 8.6% in a month',
+ text:'Overall prices slipped 0.1% from October, but they were 3.7% higher than a year earlier. Leaving out food and energy, prices were up 2.9%, compared with 2.6% in September.',
+ you:'Cheaper gas is hiding increases elsewhere. Even after the drop, November gas prices were 22% higher than a year before.',
+ src:[['CNBC','https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html'],['Bureau of Labor Statistics','https://www.bls.gov/news.release/cpi.nr0.htm']]},
+{topic:'Prices',date:'December 27',title:'Gas is down to $3.34 a gallon, but still well above last year',
+ text:'The national average for regular was about $3.34 on Sunday, according to AAA. That is down from about $3.61 a month earlier. On Christmas Eve, drivers were paying 50 cents more than on the same day last year.',
+ you:'Filling a 15-gallon tank costs about $4 less than it did a month ago.',
+ src:[['AAA Fuel Prices','https://gasprices.aaa.com/holiday-gas-prices-50-cents-higher-than-last-year/']]},
+{topic:'Housing',date:'December 24',title:'Mortgage rates hold above 7% as home sales hit a 16-year low',
+ text:'The average 30-year mortgage was 7.21% this week, compared with 6.18% a year ago. Existing homes sold in November at the slowest pace since July 2010. The typical price was $409,400, almost the same as last year.',
+ you:'Buyers have less competition, but the monthly payment is higher. Try your own numbers in the mortgage math section below.',
+ src:[['Freddie Mac','https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html'],['National Association of Realtors','https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november']]},
+{topic:'Growth',date:'December 22',title:'Holiday shoppers spend more, though higher prices explain part of it',
+ text:'Holiday sales from November 1 to December 20 rose 5.7% from last year, Mastercard estimates. Online sales jumped 13.7%, while stores gained 2.9%. Mastercard’s chief economist put about half the total gain down to higher prices.',
+ you:'People are still spending despite feeling uneasy, and that spending is a big reason the economy is growing.',
+ src:[['Washington Times','https://www.washingtontimes.com/news/2026/dec/22/holiday-shoppers-stepping-spending-surprising-pace-despite-economic/'],['Local 10','https://www.local10.com/business/2026/12/22/holiday-shoppers-step-up-spending-at-a-surprising-pace-despite-some-economic-pressures/']]},
+{topic:'Growth',date:'December 23',title:'The economy grew fast over the summer, but 2027 looks slower',
+ text:'The economy grew at a 4.3% yearly pace from July to September, the fastest since 2023. Goldman Sachs expects about 2% growth in 2027, after trimming its forecast from 2.3%, and does not expect a recession.',
+ you:'Slower growth usually means fewer new jobs. Goldman expects unemployment to end up near 4.1%, close to where it is now.',
+ src:[['Quartz','https://qz.com/q3-gdp-held-at-4-3-in-the-third-estimate-with-spending-profits'],['Investing.com','https://www.investing.com/news/stock-market-news/goldman-sachs-sees-2-us-gdp-growth-in-2027-one-more-rate-hike-93CH-5104306']]}
+];
+// Crypto page. Prices are in thousands of dollars; the last one is the current price.
+const BTC=[['Record, Oct 2025',126.1],['Start of 2026',87.5],['End of March',68.2],['End of June',58.6],['End of Sept',83.6],['End of Nov',59.5],['Dec 28',48.2]],HIGH=140;
+const COINS=[['$48,200','Bitcoin (BTC), the first and biggest'],['$1,550','Ether (ETH), runs apps and other coins'],['$0.78','XRP, made for sending money'],['$59','Solana (SOL), a faster rival to Ethereum']];
+const CNEWS=[
+{date:'December 28',title:'Bitcoin slips to about $48,000 after a weekend bounce',
+ text:'Bitcoin was down about 3% from a day earlier on Monday morning. The slide had already started before news of the U.S. strike on Cuba. Ether, XRP and Solana fell too.',
+ you:'A 3% move in a day is normal for Bitcoin. For most big stocks, it would be unusual.',
+ src:[['Fortune','https://fortune.com/article/price-of-bitcoin-12-28-2026/'],['The Company Chronicle','https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026']]},
+{date:'December 24',title:'Some money returns to Bitcoin funds, but December is still a losing month',
+ text:'Investors put about $282 million into U.S. Bitcoin funds on Christmas Eve. Even so, they have pulled out about $1.7 billion more than they put in this month.',
+ you:'These funds let people own Bitcoin through a regular investment account. Money leaving them tends to weigh on the price.',
+ src:[['Stablecoin Insider','https://stablecoininsider.org/bitcoin-etf-inflows-281-million-christmas-eve-2026/'],['Farside Investors','https://farside.co.uk/btc/']]},
+{date:'December 18',title:'Thieves stole a record $10 billion in crypto this year',
+ text:'That is more than double last year’s total, according to the research firm Chainalysis. Most of it came from one attack in October on Binance, a major exchange. The FBI blames North Korea, which denies it.',
+ you:'Even the biggest exchanges can be hacked. Money left on one isn’t protected the way a bank account is.',
+ src:[['CCN','https://www.ccn.com/news/crypto/crypto-theft-record-10-billion-2026/'],['FBI','https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack']]},
+{date:'December 15',title:'Fear over rates and security drags Bitcoin below $45,000',
+ text:'Bitcoin fell as investors worried about more interest rate increases and sold tech stocks. Earlier in the month it touched about $41,000, on fears that AI and quantum computers could one day break the codes that protect crypto.',
+ you:'When savings accounts and bonds pay more, risky investments like crypto often lose some of their appeal.',
+ src:[['Yahoo Finance','https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-45-000-050638150.html'],['Forbes','https://www.forbes.com/sites/digital-assets/2026/12/15/bitcoin-plunges-below-45000-as-interest-rate-concerns-roil-tech-stocks/']]},
+{date:'December 11',title:'A big crypto law is about to run out of time',
+ text:'The CLARITY Act would set national rules for crypto. It passed the House in 2025 but stalled in the Senate in September, 49 to 50, when it needed 60 votes to move ahead. It expires when this Congress ends on January 3.',
+ you:'Until a law passes, the rules that protect crypto buyers stay unclear.',
+ src:[['Onchain Beat','https://onchainbeat.com/learn/clarity-act-explained/'],['CoinTracking','https://cointracking.info/blog/clarity-act-explained/']]}
+];
+const CWAYS=[['Could push it up','Interest rates coming down, money flowing back into Bitcoin funds, or more big companies and banks buying.'],['Could push it down','More rate increases, a drop in the stock market, another major hack, or new worries about code-breaking computers.']];
+const SAFE=[['Only use money you can afford to lose','Bitcoin has fallen more than 60% from its record. Smaller coins can go to zero.'],['There is no bank-style safety net','Federal deposit insurance doesn’t cover crypto. If it’s stolen or sent to the wrong place, you may never get it back.'],['Guaranteed profits are a scam','Be very careful with anyone you met online who offers to help you invest or asks to be paid in crypto.'],['You may owe taxes','In the U.S., selling crypto for a profit is taxable.']];
+const CWORDS=[['Bitcoin','Digital money that no bank or government runs. Its price depends only on what people will pay for it.'],['Exchange','A website or app where people buy and sell crypto.'],['Wallet','An app or device that holds the secret keys to your crypto. Whoever has the keys controls the money.'],['Stablecoin','A coin meant to stay at a fixed value, usually $1.'],['Bitcoin ETF','A fund that holds Bitcoin for you and trades like a stock.']];
+$('btc').innerHTML=BTC.map((b,i)=>`<div class="bar ${i===BTC.length-1?'now':''}">$${Math.round(b[1])}k<i style="height:${b[1]/HIGH*100}%"></i></div>`).join('');
+$('btc').setAttribute('aria-label','Price of one bitcoin: '+BTC.map(b=>`${b[0]} $${Math.round(b[1])},000`).join('; '));
+$('btcm').innerHTML=BTC.map(b=>`<span>${b[0]}</span>`).join('');
+$('coins').innerHTML=COINS.map(c=>`<div><span class="big">${c[0]}</span>${c[1]}</div>`).join('');
+$('cnews').innerHTML=CNEWS.map((s,i)=>`<article class="${i?'':'first'}"><p class="meta">${s.date}</p><h3>${s.title}</h3><p>${s.text}</p><p class="you"><b>What it means for you:</b> ${s.you}</p><p class="src">Sources: ${s.src.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join(', ')}</p></article>`).join('');
+$('cways').innerHTML=CWAYS.map(w=>`<div><b>${w[0]}</b>${w[1]}</div>`).join('');
+for(const[i,a]of[['safe',SAFE],['cwords',CWORDS]])$(i).innerHTML=a.map(w=>`<div class="word"><dt>${w[0]}</dt><dd>${w[1]}</dd></div>`).join('');
+
+// Stocks page. Closing prices, shown whenever live prices can't load. null = change not confirmed.
+const CLOSED='Thursday, December 24';
+const STOCKS=[['NVDA','NASDAQ','Nvidia',141.83,.7],['AAPL','NASDAQ','Apple',345.67,.9],['MSFT','NASDAQ','Microsoft',466.63,1.4],['AMZN','NASDAQ','Amazon',274.21,.4],['GOOGL','NASDAQ','Google (Alphabet)',292.91,1.2],['META','NASDAQ','Meta (Facebook)',736.89,.9],['TSLA','NASDAQ','Tesla',393.52,-.1],['WMT','NASDAQ','Walmart',124.71,null],['BA','NYSE','Boeing',162.22,.6],['XOM','NYSE','Exxon Mobil',160.16,null]].map(([sym,ex,name,price,chg])=>({sym,ex,name,price,chg}));
+
+// Big companies: what happened, what could push the stock up or down, and what to watch.
+const FIRMS=[
+{name:'Nvidia',date:'December 28',title:'Two setbacks in a week for the biggest AI chip maker',
+ text:'Shares fell again Monday as new limits on selling chips to China moved closer to becoming law. On December 22, S&P Global lowered Nvidia’s credit rating one step, citing problems with how the company is managed.',
+ up:'Demand for AI chips stays strong. Nvidia expects about $130 billion in sales this quarter.',down:'Another rating cut, trouble from export investigations, or customers spending less on AI.',
+ watch:'Its next sales report, expected in late February.',
+ src:[['U.S. News','https://money.usnews.com/investing/news/articles/2026-12-22/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny'],['Investing.com','https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5104769']]},
+{name:'Tesla',date:'December 28',title:'Tesla is within reach of a record year for deliveries',
+ text:'Analysts expect Tesla to report about 480,000 cars delivered from October to December. It needs roughly 484,000 to beat its yearly record, set in 2023.',
+ up:'Beating that number, helped by Europe, where November registrations rose about 71% from a year earlier.',down:'Missing it, especially if sales in China keep weakening.',
+ watch:'The delivery count, expected around January 2.',
+ src:[['Electrek','https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/'],['24/7 Wall St.','https://247wallst.com/investing/2026/12/28/wall-street-expects-about-479600-tesla-deliveries-heres-what-it-would-take-for-a-record-year/']]},
+{name:'Google (Alphabet)',date:'December 21',title:'A new AI model sends Google’s stock up about 10% in four days',
+ text:'Google released Gemini Helium on December 18, and early reviews praised its low cost. Even after the jump, the stock was still well below its high from May.',
+ up:'More businesses choosing Google’s AI because it costs less to run.',down:'Heavy AI spending that eats into its cash, or a rival releasing something better.',
+ watch:'Its next results, expected in early February.',
+ src:[['Yahoo Finance','https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html'],['Benzinga','https://www.benzinga.com/trading-ideas/movers/26/12/64346240/alphabet-stock-rallies-as-gemini-launch-reignites-ai-optimism']]},
+{name:'Apple',date:'December 16',title:'Apple signs an $8.5 billion deal for U.S.-made memory chips',
+ text:'Micron will make the chips in Virginia for the part of Apple devices that connects to cell networks. Production starts in 2028, so the deal won’t ease today’s shortage of regular memory chips.',
+ up:'Strong holiday iPhone sales.',down:'Higher memory prices that make each device more expensive to build.',
+ watch:'Holiday results, expected in late January or early February.',
+ src:[['CNBC','https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html'],['MacRumors','https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/']]},
+{name:'Microsoft',date:'December 23',title:'Microsoft’s stock swings as investors argue over its AI bill',
+ text:'Shares dropped in mid-December, then recovered some ground before Christmas. Sales at its Azure cloud business grew 48% last quarter, but Microsoft plans to spend more than $50 billion on data centers and equipment this quarter alone.',
+ up:'Cloud sales growing fast enough to show the spending is paying off.',down:'Costs rising faster than sales, or slower growth at its partner OpenAI.',
+ watch:'Its next results, expected in late January.',
+ src:[['FX Leaders','https://www.fxleaders.com/news/2026/12/23/microsoft-msft-extends-four-day-rally-to-459-as-ai-spending-debate-intensifies/'],['GeekWire','https://www.geekwire.com/2026/microsoft-azure-revenue-surges-48-to-33-2b-beating-expectations-as-cloud-and-ai-demand-grows/']]},
+{name:'Boeing',date:'December 8',title:'Boeing’s deliveries slow as it falls short of its 737 goal',
+ text:'Boeing delivered 45 passenger and cargo jets in November, its lowest month of 2026. It has said it will miss its goal of delivering 500 of its 737 jets this year.',
+ up:'Building 737s faster, or a large new order from China.',down:'More factory delays, or lawsuits from investors over the missed goal.',
+ watch:'December deliveries and yearly results, both due in January.',
+ src:[['Quartz','https://qz.com/boeing-737-deliveries-monthly-low-year-end-push-120826'],['24/7 Wall St.','https://247wallst.com/investing/2026/12/09/boeing-stock-the-planemaker-is-having-its-best-delivery-year-since-2018-and-still-falling-short/']]}
+];
+$('firms').innerHTML=FIRMS.map(f=>`<article><p class="meta"><b>${f.name}</b> · ${f.date}</p><h3>${f.title}</h3><p>${f.text}</p><div class="ways"><div><b>Could push it up</b>${f.up}</div><div><b>Could push it down</b>${f.down}</div></div><p><b>Watch for:</b> ${f.watch}</p><p class="src">Sources: ${f.src.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join(', ')}</p></article>`).join('');
+const WEEK=[['Wed, Dec 30','Fed meeting notes','2 p.m. Eastern. Shows how many officials want more rate increases.'],['Thu, Dec 31','Weekly unemployment claims','8:30 a.m. Eastern. An early sign of layoffs.'],['Fri, Jan 1','U.S. markets closed','New Year’s Day.'],['Around Jan 2','Tesla deliveries','Shows whether it had a record year.'],['Fri, Jan 8','December jobs report','Shows whether November’s hiring stall continued.'],['Wed, Jan 13','December inflation report','The next reading on prices.']];
+const WORDS=[['Inflation','How fast prices are rising overall. At 3.7%, something that cost $100 last year costs about $103.70 now.'],['The Fed','The Federal Reserve, America’s central bank. It raises interest rates to slow inflation and cuts them to help the economy.'],['GDP','The value of everything the country produces. When it grows, the economy is growing.'],['S&P 500','A group of about 500 large U.S. companies. People use it as a quick read on the stock market.'],['Recession','A broad drop in economic activity that lasts more than a few months.']];
+$('week').innerHTML=WEEK.map(w=>`<div class="wk"><dt>${w[0]}</dt><dd><b>${w[1]}</b><span>${w[2]}</span></dd></div>`).join('');
+$('gloss').innerHTML=WORDS.map(w=>`<div class="word"><dt>${w[0]}</dt><dd>${w[1]}</dd></div>`).join('');
+
+const TOPICS=['All',...new Set(STORIES.map(s=>s.topic))];
+const get=k=>{try{return localStorage.getItem('plain-'+k)}catch{return null}},put=(k,v)=>{try{localStorage.setItem('plain-'+k,v)}catch{}};
+let topic='All',loan=300000,amt=1000,sym='NVDA',mine=[],only='all',live=null;
+$('chips').innerHTML=TOPICS.map(t=>`<button data-t="${t}">${t}</button>`).join('');
+function stories(){
+  for(const b of $('chips').children)b.setAttribute('aria-pressed',b.dataset.t===topic);
+  $('list').innerHTML=STORIES.filter(s=>topic==='All'||s.topic===topic).map((s,i)=>`<article class="${i?'':'first'}"><p class="meta"><b>${s.topic}</b> · ${s.date}</p><h3>${s.title}</h3>${s.moves?`<div class="moves">${s.moves.map(m=>`<div><span class="big">${m[0]}</span>${m[1]}</div>`).join('')}</div>`:''}<p>${s.text}</p><p class="you"><b>What it means for you:</b> ${s.you}</p><p class="src">Sources: ${s.src.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join(', ')}</p></article>`).join('')}
+const pay=(L,r)=>{const m=r/1200;return L*m/(1-(1+m)**-360)},usd=n=>'$'+Math.round(n).toLocaleString('en-US');
+function math(){const a=pay(loan,6.18),b=pay(loan,7.21);$('p0').textContent=usd(a);$('p1').textContent=usd(b);$('b0').style.width=a/b*100+'%';$('b1').style.width='100%';$('diff').textContent=`${usd(b-a)} more every month`}
+function worth(){const now=BTC.at(-1)[1],rows=BTC.slice(0,-1).map(b=>[b[0],amt*now/b[1]]),top=Math.max(amt,...rows.map(x=>x[1]));
+  $('worth').innerHTML=[['What you put in',amt],...rows].map((x,i)=>`<div class="pay ${i?'now':''}"><span>${x[0]}<b>${usd(x[1])}</b></span><i style="width:${x[1]/top*100}%"></i></div>`).join('')}
+$('amt').oninput=e=>{const v=+e.target.value;if(v>0){amt=Math.min(v,1e9);put('amt',amt);worth()}};
+const money=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}),move=c=>c==null?'':(c<0?'−':'+')+Math.abs(c).toFixed(1)+'%';
+function rows(){const q=$('find').value.trim().toLowerCase(),a=STOCKS.filter(s=>(only==='all'||mine.includes(s.sym))&&(s.name+' '+s.sym).toLowerCase().includes(q));
+  for(const b of $('lists').children)b.setAttribute('aria-pressed',b.dataset.l===only);
+  $('rows').innerHTML=a.map(s=>`<div class="row ${s.sym===sym?'on':''}"><button data-star="${s.sym}" aria-pressed="${mine.includes(s.sym)}" aria-label="Keep ${s.name} in my list"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L12 17.2l-5.6 3.1 1.2-6.3L3 9.6l6.3-.8z"/></svg></button><button class="pick" data-sym="${s.sym}" aria-current="${s.sym===sym}"><span>${s.name}<small>${s.sym}</small></span>${live?'':`<span>${money(s.price)}<small class="${s.chg<0?'dn':s.chg?'up':''}">${move(s.chg)}</small></span>`}</button></div>`).join('')||`<p style="padding:18px 0">${only==='mine'&&!mine.length?'Your list is empty. Tap the star next to a company to add it.':'No match. This page has '+STOCKS.length+' companies so far.'}</p>`}
+function pane(){const s=STOCKS.find(x=>x.sym===sym),f=FIRMS.find(x=>x.name===s.name);
+  $('pname').textContent=`${s.name} (${s.sym})`;$('pprice').textContent=money(s.price);
+  $('pchg').innerHTML=`${s.chg==null?'':`<b class="${s.chg<0?'dn':'up'}">${s.chg<0?'Down':'Up'} ${Math.abs(s.chg).toFixed(1)}% that day.</b> `}Closing price, ${CLOSED}.`;
+  $('pnews').innerHTML=f?`<h3>${f.title}</h3><p class="meta">${f.date}</p><p style="margin:8px 0 14px">${f.text}</p><div class="ways"><div><b>Could push it up</b>${f.up}</div><div><b>Could push it down</b>${f.down}</div></div>`:`<p class="meta">No recent ${s.name} story on this site yet.</p>`;
+  $('live').hidden=!live;if(live){backup(s);chart($('live'),s)}}
+function backup(s){$('pprice').hidden=true;$('pchg').textContent=`If the chart is empty, the last closing price was ${money(s.price)} on ${CLOSED}.`}
+function status(){$('state').textContent=live?'Prices from TradingView, updating through the day with a short delay.':`Closing prices from ${CLOSED}. Prices that update through the day are not on yet.`}
+// Live prices come from TradingView's free website widget. Where a host blocks it, the closing prices above stay.
+function chart(box,s,ok,no){const w=document.createElement('div'),i=document.createElement('div'),j=document.createElement('script');w.className='tradingview-widget-container';w.style.height='100%';i.className='tradingview-widget-container__widget';i.style.height='100%';
+  const dark=getComputedStyle(document.body).backgroundColor!=='rgb(255, 255, 255)';
+  j.async=true;j.src='https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js';j.onload=ok||null;j.onerror=no||null;
+  j.textContent=JSON.stringify({symbols:[[s.name,s.ex+':'+s.sym+'|1D']],colorTheme:dark?'dark':'light',width:'100%',height:'100%',autosize:true,locale:'en',chartType:'area',isTransparent:true,dateRanges:['1d|1','1m|30','12m|1D','60m|1W']});
+  w.append(i,j);box.replaceChildren(w)}
+function golive(){if(live!==null)return;live=false;const box=$('live');box.hidden=false;chart(box,STOCKS.find(x=>x.sym===sym),()=>{live=true;backup(STOCKS.find(x=>x.sym===sym));rows();status()},()=>{box.hidden=true;box.replaceChildren()})}
+$('find').oninput=rows;
+$('lists').onclick=e=>{const l=e.target.dataset.l;if(l){only=l;rows()}};
+$('rows').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.star;
+  if(k){mine=mine.includes(k)?mine.filter(x=>x!==k):[...mine,k];put('mine',mine.join())}else{sym=b.dataset.sym;pane();if(innerWidth<800)$('pane').scrollIntoView({block:'start'})}
+  rows();$('rows').querySelector(k?`[data-star="${k}"]`:`[data-sym="${sym}"]`)?.focus({preventScroll:true})};
+function route(){const h=location.hash.slice(1),v=h==='crypto'||h==='stocks'?h:'home';for(const i of['home','crypto','stocks'])$(i).hidden=i!==v;if(v==='stocks')golive();if(v!=='home'||h==='home')scrollTo(0,0);else if(h)$(h)?.scrollIntoView()}
+addEventListener('hashchange',route);
+$('chips').onclick=e=>{const t=e.target.dataset.t;if(t){topic=t;put('topic',t);stories()}};
+$('slide').oninput=e=>{loan=+e.target.value;$('loan').value=loan;put('loan',loan);math()};
+$('loan').oninput=e=>{const v=+e.target.value;if(v>0){loan=Math.min(v,1e8);$('slide').value=loan;put('loan',loan);math()}};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({topic,loan,amt,sym,mine,only}));
+function start(d){const t=d?.topic||get('topic'),l=+(d?.loan||get('loan'));if(TOPICS.includes(t))topic=t;if(l>0)loan=l;$('loan').value=$('slide').value=loan;$('loan').value=loan;const a=+(d?.amt||get('amt'));if(a>0)amt=a;$('amt').value=amt;const ok=x=>STOCKS.some(s=>s.sym===x);mine=(d?.mine||(get('mine')||'').split(',')).filter(ok);if(ok(d?.sym))sym=d.sym;if(d?.only==='mine')only='mine';rows();pane();status();stories();math();worth();route()}
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
