@@ -2,144 +2,193 @@
 <html lang="en"><head><meta charset="utf-8">
 <title>Plain Economy</title>
 <meta name="description" content="Economy, company, stock and crypto news in plain English, with what it means for you.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2300463c'/%3E%3Cpath d='M7 25V17h4v8zM14 25V12h4v13zM21 25V7h4v18z' fill='%23cdee8b'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232962ff'/%3E%3Cpath d='M7 25V17h4v8zM14 25V12h4v13zM21 25V7h4v18z' fill='%23ffffff'/%3E%3C/svg%3E">
 <meta property="og:title" content="Plain Economy">
 <meta property="og:description" content="Economy, company, stock and crypto news in plain English, with what it means for you.">
 <meta property="og:type" content="website">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700&family=Inter:wght@400;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1f1b);--ink:light-dark(#10231f,#eef6ee);--dim:light-dark(#4b615b,#a9c2ba);--rule:light-dark(#c9d6d1,#2b4a43);--soft:light-dark(#e6f5c8,#143a32);--link:light-dark(#00604f,#bfe58a);--hot:light-dark(#c93a24,#ff8a77)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131722);--ink:light-dark(#131722,#e3e5eb);--dim:light-dark(#626673,#a3a8b5);--rule:light-dark(#e0e3eb,#2e3341);--soft:light-dark(#f3f5fa,#1e222d);--grid:light-dark(#eef0f5,#222734);--blue:light-dark(#2962ff,#4d7fff);--link:light-dark(#1e53e5,#7ea2ff);--orange:light-dark(#e07b00,#d97a10);--up:light-dark(#067a6c,#2bbda4);--dn:light-dark(#cf2435,#ff6b78);--on:light-dark(#131722,#e3e5eb);--off:light-dark(#fff,#131722)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.big,.logo{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:800;line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance}
-p{margin:0}a{color:inherit}
-.band{padding:clamp(28px,5vw,60px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
-.top{background:#00463c;color:#fff;padding-top:14px;padding-bottom:0}
-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 20px}
-.logo{font-size:24px;padding:10px 0;color:#e6f5c8}
-nav div{display:flex;flex-wrap:wrap;gap:0 18px}nav a{padding:11px 0;text-decoration:none;font-weight:600;font-size:15px}nav a:hover{text-decoration:underline}
-h1{font-size:clamp(32px,5.4vw,52px);max-width:19ch}
-.lead{display:grid;gap:14px 40px;padding:clamp(18px,3vw,36px) 0 26px}
-.lead p{max-width:60ch;color:#dcebe4;font-size:17px}
-@media(min-width:900px){.lead{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:end}}
-.cap{font-weight:600;font-size:15px;color:#e6f5c8;margin-bottom:8px}
-.chart{position:relative;height:clamp(190px,27vw,290px);display:flex;align-items:flex-end;gap:clamp(3px,.8vw,10px);padding-right:58px}
-.bar{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-weight:600;font-size:clamp(13px,1.7vw,17px)}
-.bar i{display:block;background:#8fc3ae;margin-top:3px}.bar.now i{background:#ff6f59}.bar.none i{background:none;border:2px dashed #6fa392;border-bottom:0}
-.goal{position:absolute;left:0;right:0;border-top:2px solid #e6f5c8;pointer-events:none}.goal b{position:absolute;right:0;top:-10px;width:52px;padding-left:6px;background:#00463c;color:#e6f5c8;font-size:13px;line-height:1.2}
-.months{display:flex;gap:clamp(3px,.8vw,10px);padding:6px 58px 0 0;font-size:13px;text-align:center}.months span{flex:1}
-.note{font-size:13px;color:#b9d4ca;margin-top:10px}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:26px;border-top:1px solid #4d8377}
-.figs div{padding:16px 14px 22px 0;font-size:14px;color:#dcebe4}.big{display:block;font-size:clamp(25px,3vw,32px);color:#fff;margin-bottom:4px;white-space:nowrap}
-h2{font-size:clamp(28px,4vw,40px)}
-.bar2{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;margin-bottom:22px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-button{font:600 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer}
-button[aria-pressed=true]{background:#00463c;border-color:#00463c;color:#fff}
-:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
-.list{display:grid;gap:0 44px}@media(min-width:760px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}.first{grid-column:1/-1}}
-article{border-top:2px solid var(--ink);padding:16px 0 30px;display:flex;flex-direction:column;gap:10px}
-article h3{font-size:24px}.first h3{font-size:clamp(28px,4.2vw,42px);max-width:24ch}
-.meta{font-size:14px;color:var(--dim)}.meta b{color:var(--hot)}
-article p{max-width:66ch}.you{background:var(--soft);padding:12px 14px;border-radius:6px}
-.src{font-size:14px;color:var(--dim);margin-top:auto}.src a{color:var(--link);display:inline-block;padding:4px 0}
-.moves{display:flex;flex-wrap:wrap;gap:12px 40px}.moves .big{color:var(--hot);font-size:36px}
-@media(max-width:480px){.moves{gap:12px 26px}.moves .big{font-size:28px}}
-@media(min-width:760px){.first:has(.moves){display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:10px 44px}.first:has(.moves)>*{grid-column:1}.first .moves{grid-column:2!important;grid-row:1/span 5;flex-direction:column;justify-content:space-between;flex-wrap:nowrap}.first .moves .big{font-size:56px}}
-.firms{background:#00463c;color:#fff}.intro{margin:12px 0 30px;max-width:62ch;color:#dcebe4;font-size:17px}
-#firms{display:grid;gap:0 44px}@media(min-width:760px){#firms{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.firms article{border-color:#e6f5c8}.firms .meta,.firms .src{color:#b9d4ca}.firms .meta b{color:#e6f5c8;font:800 21px "Inter Tight",Inter,sans-serif}.firms .src a{color:#e6f5c8}
-.ways{display:grid;gap:12px 20px}@media(min-width:480px){.ways{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.ways div{border-top:4px solid #a9dc6c;padding-top:8px;font-size:15px}.ways div+div{border-color:#ff6f59}.ways b{display:block}
-.coin{--o:light-dark(#f7931a,#5a3200);--oi:light-dark(#10231f,#fff3e2);background:var(--o);color:var(--oi)}
-.coin .logo,.coin .lead p,.coin .cap,.coin .note,.coin .figs div,.coin .big{color:var(--oi)}.coin .chart,.coin .months{padding-right:0}.coin .chart{gap:clamp(5px,1.4vw,18px)}.coin .months{gap:clamp(5px,1.4vw,18px)}
-.coin .bar i{background:light-dark(#00463c,#f7b45f)}.coin .bar.now i{background:light-dark(#fff,#fff3e2)}.coin .figs{border-color:var(--oi)}
-nav a[aria-current]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:3px}
-.stk{--o:light-dark(#cdee8b,#123d2f);--oi:light-dark(#10231f,#eef6ee)}.stk .lead{padding-bottom:30px}
-.desk{display:grid;gap:30px 44px}@media(min-width:800px){.desk{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);align-items:start}}
-input[type=search]{font:16px Inter,system-ui,sans-serif;width:100%;height:48px;padding:0 14px;margin:6px 0 12px;border:1px solid var(--dim);border-radius:6px;background:var(--bg);color:var(--ink)}
-#rows{margin-top:14px;border-top:2px solid var(--ink)}.row{display:grid;grid-template-columns:44px minmax(0,1fr);border-bottom:1px solid var(--rule);align-items:stretch}.row.on{background:var(--soft)}
-.row button{border:0;border-radius:0;background:none;padding:0;color:var(--ink)}.row svg{width:20px;height:20px;fill:none;stroke:var(--dim);stroke-width:1.8;vertical-align:middle}.row [aria-pressed=true] svg{fill:#f7931a;stroke:#f7931a}
-.row .pick{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;text-align:left;padding:10px 12px 10px 4px;align-items:center;font-size:16px}.pick span:nth-child(2){text-align:right;font-variant-numeric:tabular-nums}.pick small{display:block;font-weight:400;font-size:14px;color:var(--dim)}
-.up{color:var(--link)!important;font-weight:600!important}.dn{color:var(--hot)!important;font-weight:600!important}
-#pane{display:flex;flex-direction:column;gap:12px}#pane h2{font-size:clamp(28px,3.6vw,38px)}.quote{font:800 clamp(48px,8vw,76px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-#pane h3{margin-top:14px;font-size:23px}#pane .ways div{border-color:var(--link)}#pane .ways div+div{border-color:var(--hot)}#live{height:420px;color-scheme:light}#live[hidden]{display:none}
-.coin .lead .state{color:var(--o)}.state{display:inline-block;background:var(--oi);font-weight:600;font-size:15px;padding:7px 12px;border-radius:6px;justify-self:start}
-#worth{display:grid;gap:10px}#worth .pay{margin:0}
-.calc{background:var(--soft)}.calc .in{display:grid;gap:24px 60px}@media(min-width:800px){.calc .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}}
-.calc h2+p{margin:12px 0 20px;max-width:52ch}label{font-weight:600;display:block}
-input[type=number]{font:600 20px Inter,system-ui,sans-serif;width:190px;height:50px;padding:0 12px;margin:6px 0 10px;border:1px solid var(--dim);border-radius:6px;background:var(--bg);color:var(--ink)}
-input[type=range]{display:block;width:100%;height:44px;accent-color:light-dark(#00604f,#bfe58a)}
-.pay{margin-bottom:16px}.pay span{display:flex;justify-content:space-between;gap:12px;font-weight:600}.pay i{display:block;height:34px;background:#5f9c87;margin-top:4px}.pay.now i{background:#ff6f59}
-#diff{font:800 clamp(24px,3.4vw,32px)/1.15 "Inter Tight",Inter,sans-serif}
-.two{display:grid;gap:44px 60px}@media(min-width:800px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
-dl{margin:18px 0 0}.wk{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 16px;border-top:1px solid var(--rule);padding:13px 0}dt{font-weight:600}dd{margin:0}.wk span{display:block;color:var(--dim);font-size:14px;font-weight:400}
-.word{border-top:1px solid var(--rule);padding:13px 0}
-footer{background:#00463c;color:#dcebe4;font-size:14px}footer p{max-width:80ch}footer p+p{margin-top:8px}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}@media(min-width:900px){html{scroll-padding-top:76px}}
+[hidden]{display:none!important}#home,#stories,#companies,#stocks,#crypto{scroll-margin-top:400px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,-apple-system,"Trebuchet MS",Roboto,Ubuntu,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,.big,.logo,.quote,#diff{font-family:Figtree,Inter,-apple-system,"Trebuchet MS",sans-serif;font-weight:700;line-height:1.15;letter-spacing:-.012em;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.4vw,44px);max-width:24ch}h2{font-size:clamp(25px,3vw,32px)}
+p,figure{margin:0}a{color:inherit}
+.band{padding:clamp(24px,3.6vw,44px) max(3vw,16px)}.band+.band{border-top:1px solid var(--rule)}.in{max-width:1240px;margin:auto}.in.wide{max-width:1480px}
+.meta{font-size:14px;color:var(--dim)}.note{font-size:13px;color:var(--dim)}.big{display:block;white-space:nowrap}
+.up{color:var(--up)!important;font-weight:600!important}.dn{color:var(--dn)!important;font-weight:600!important}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+/* Top bar and the strip of biggest moves */
+#bar{background:var(--bg);border-bottom:1px solid var(--rule);padding:6px max(3vw,16px);z-index:5}@media(min-width:900px){#bar{position:sticky;top:0}}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 28px;max-width:1480px;margin:auto}nav div{display:flex;flex-wrap:wrap;gap:0 2px;margin-left:-10px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;padding:8px 0;text-decoration:none}.logo svg{width:28px;height:28px;flex:none}
+nav div a{padding:10px;min-height:44px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;color:var(--ink)}nav div a:hover{background:var(--soft)}nav a[aria-current]{color:var(--link)}
+#tape{display:flex;align-items:stretch;overflow-x:auto;border-bottom:1px solid var(--rule);padding:0 max(3vw,16px);scrollbar-width:thin}
+#tape p{flex:none;padding:9px 18px 9px 0;font-weight:600;font-size:14px;line-height:1.35}#tape small{display:block;font-weight:400;font-size:13px;color:var(--dim)}
+#tape a{flex:none;display:flex;gap:10px;align-items:center;padding:9px 18px;border-left:1px solid var(--rule);text-decoration:none;font-weight:600;font-size:14px;line-height:1.35;font-variant-numeric:tabular-nums}#tape a:hover{background:var(--soft)}
+.dot{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--h);color:#fff;font:700 14px/1 Figtree,Inter,sans-serif}
+/* Buttons and boxes to type in */
+button,.btn{font:600 15px Inter,-apple-system,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}button:hover,.btn:hover{background:var(--soft)}
+.btn{display:inline-flex;align-items:center;text-decoration:none}.go,.go:hover{background:#2962ff!important;border-color:#2962ff!important;color:#fff!important}.go:hover{background:#1e53e5!important}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.pills button{border-radius:22px;border-color:transparent;background:var(--soft)}.pills button[aria-pressed=true]{background:var(--on);color:var(--off)}
+input[type=search],input[type=number],#loan,#tamt,select{font:600 17px Inter,-apple-system,sans-serif;height:46px;padding:0 12px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink)}input[type=search],select{width:100%;font-size:16px}input[type=search]{font-weight:400}
+input[type=range]{display:block;width:100%;height:44px;accent-color:#2962ff}label{font-weight:600;display:block}
+/* Charts */
+.panel{border:1px solid var(--rule);border-radius:12px;padding:18px}.cap{font:600 16px/1.35 Inter,sans-serif;letter-spacing:0;margin-bottom:10px}
+.plot{position:relative;height:clamp(230px,32vw,360px);touch-action:pan-y}.plot svg{display:block;width:100%;height:100%}.plot+.note{margin-top:10px}
+.gl{stroke:var(--grid)}.ax{fill:var(--dim);font:12px Inter,sans-serif;font-variant-numeric:tabular-nums}.ax.yr{font-weight:600;fill:var(--ink)}.ln{fill:none;stroke:var(--c);stroke-width:2;stroke-linejoin:round}.dash{stroke-dasharray:4 4}.lbl{fill:var(--ink);font:600 13px Inter,sans-serif}.tag{fill:var(--c)}.tagt{fill:light-dark(#fff,#0c0f17);font:600 12px Inter,sans-serif;font-variant-numeric:tabular-nums}.pt{fill:var(--c);stroke:var(--bg);stroke-width:2}
+.tip{position:absolute;top:6px;pointer-events:none;background:var(--on);color:var(--off);border-radius:6px;padding:5px 9px;font-size:13px;line-height:1.35;white-space:nowrap}.tip b{display:block;font-size:15px}.cur{position:absolute;top:0;bottom:26px;border-left:1px dashed var(--dim);pointer-events:none}
+.lead{display:grid;gap:12px 40px;margin-bottom:24px}.lead p{max-width:66ch;color:var(--dim);font-size:17px}
+.board{display:grid;gap:16px}.board .lead{margin-bottom:6px}@media(min-width:980px){.board{grid-template-columns:minmax(0,1fr) 340px}.board .lead{grid-column:1/-1}}
+.board>.panel:last-child{display:flex;flex-direction:column}.figs{flex:1;display:flex;flex-direction:column}.figs>div{flex:1;display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:center;gap:14px;border-top:1px solid var(--rule);padding:12px 0;font-size:14px;line-height:1.4;color:var(--dim)}.figs>div>span:not(.big,.dot){flex:1}.figs .big{font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}.figs .dot{order:2}.figs>div:last-child{padding-bottom:0}
+/* News */
+.bar2{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-bottom:18px}
+.list,#firms{display:grid;gap:16px}@media(min-width:760px){.list,#firms{grid-template-columns:repeat(2,minmax(0,1fr))}.first{grid-column:1/-1}}@media(min-width:1140px){#firms{grid-template-columns:repeat(3,minmax(0,1fr))}}.list+.chips{margin-top:20px}
+article{border:1px solid var(--rule);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px}article h3{font-size:20px;line-height:1.25}.first h3{font-size:clamp(24px,3vw,32px);max-width:26ch}article p{max-width:72ch}article>div.c{display:contents}@media(min-width:980px){article.first{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px;padding:26px;align-items:center}.first>div.c{display:grid;gap:14px}}
+.list .meta b{color:var(--link)}.you{background:var(--soft);padding:12px 14px;border-radius:8px}.src{font-size:14px;color:var(--dim);margin-top:auto}.src a{color:var(--link);display:inline-block;padding:4px 0}
+.moves{display:flex;flex-wrap:wrap;gap:10px}.moves div{flex:1;background:var(--soft);border-radius:8px;padding:12px 14px;font-size:14px}.moves .big{font-size:clamp(22px,3vw,30px);font-variant-numeric:tabular-nums}
+.who{display:flex;align-items:center;gap:12px;margin-bottom:2px}.who a{flex:1;display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;font-size:17px;line-height:1.3;min-height:44px}.who a:hover b{text-decoration:underline}.who small{display:block;font-weight:400;font-size:13px;color:var(--dim)}.who .dot{width:38px;height:38px;font-size:17px}.px{text-align:right;font-weight:600;line-height:1.3;font-variant-numeric:tabular-nums}
+.ways{display:grid;gap:12px 20px}@media(min-width:480px){.ways{grid-template-columns:repeat(2,minmax(0,1fr))}}.ways div{font-size:15px}.ways b{display:block;color:var(--up)}.ways div+div b{color:var(--dn)}.ways b::before{content:"";display:inline-block;margin-right:7px;border:5px solid transparent;border-bottom:8px solid;border-top:0;vertical-align:1px}.ways div+div b::before{border:5px solid transparent;border-top:8px solid;border-bottom:0}
+.intro{margin:10px 0 22px;max-width:70ch;color:var(--dim);font-size:17px}#cways{gap:16px}#cways div{border:1px solid var(--rule);border-radius:12px;padding:18px;font-size:16px}
+/* Stocks page: chart on the left, list and buying on the right */
+.app{padding-top:16px}.apphead{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-bottom:14px}.apphead h1{font-size:24px}.state{font-size:14px;color:var(--dim)}
+.desk,.desk>div{display:grid;gap:16px;align-content:start}@media(max-width:999px){.desk>div{display:contents}#trade{order:1}#pnews{order:2}.watch{order:3}}@media(min-width:1000px){.desk{grid-template-columns:minmax(0,1fr) 370px}}
+#pane{display:grid;gap:12px}.sym{display:flex;align-items:center;gap:14px}.sym .dot{width:44px;height:44px;font-size:20px}.sym h2{font-size:clamp(22px,2.6vw,28px)}.sym h2{flex:1}.sym h2 span{font-weight:500;color:var(--dim)}@media(min-width:1000px){#change{display:none}}
+.quote{font-size:clamp(36px,5vw,48px);line-height:1.05;font-variant-numeric:tabular-nums}#live{height:clamp(380px,46vw,560px);color-scheme:light}#lvl{height:clamp(240px,30vw,400px)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin:0;border-top:1px solid var(--rule);padding-top:14px}.stats dt{font-weight:400;font-size:14px;color:var(--dim)}.stats dd{font-weight:600;font-size:17px;font-variant-numeric:tabular-nums}#cmp{justify-self:start}
+#pnews{display:grid;gap:10px}#pnews h3{font-size:22px}
+.watch input{margin:6px 0 10px}#rows{margin:12px -18px -18px;border-top:1px solid var(--rule)}@media(min-width:1000px){#rows{max-height:458px;overflow-y:auto;scrollbar-width:thin}}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr);border-bottom:1px solid var(--grid)}.row:hover{background:var(--soft)}.row.on{background:light-dark(#e7eeff,#22304f)}.row:last-child{border:0}.row button{border:0;border-radius:0;background:none;padding:0}
+.row svg{width:18px;height:18px;fill:none;stroke:var(--dim);stroke-width:1.8;vertical-align:middle}.row [aria-pressed=true] svg{fill:#f7a21a;stroke:#f7a21a}
+.row .pick{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:0 12px;text-align:left;padding:8px 18px 8px 0;align-items:center;font-size:15px;line-height:1.35}.pick>span:last-child{font-variant-numeric:tabular-nums}.pick .p{text-align:right}.pick small{display:block;font-weight:400;font-size:13px;color:var(--dim)}
+#trade{display:grid;gap:10px}#trade h3{font-size:20px}#trade .chips{align-items:center}#tamt{width:100%}#trade .chips button{flex:1;padding:0 12px;white-space:nowrap}.sell{color:var(--dn)!important;border-color:currentColor!important}#tmsg:empty{display:none}#tmsg{font-weight:600}
+.duo2{display:grid;gap:20px 60px}@media(min-width:800px){.duo2{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}}.duo2 .quote{margin:10px 0 6px}.duo2 .note{margin-top:10px;max-width:56ch}
+.hold{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--rule);border-radius:0;padding:10px 0;font-size:16px;height:auto}.hold span{display:flex;justify-content:space-between;gap:12px;font-weight:600}.hold small{font-weight:400;font-size:14px;color:var(--dim)}.hold i{display:block;height:6px;min-width:3px;border-radius:3px;background:var(--blue);margin-top:7px}.hold.cash i{background:var(--dim)}button.hold:hover{background:none}button.hold:hover b:first-child{text-decoration:underline}
+#fend{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin-top:14px}details{margin-top:6px}summary{cursor:pointer;font-weight:600;padding:10px 0}#flog{margin:0;padding-left:20px;font-size:15px;max-height:220px;overflow-y:auto}
+/* Compare, calculators and word lists */
+.versus{--a:var(--blue);--b:var(--orange)}.picks,.duo{display:grid;gap:14px 40px;grid-template-columns:repeat(2,minmax(0,1fr))}.picks{margin:16px 0 26px}.picks select{margin-top:6px}@media(max-width:700px){.duo{grid-template-columns:minmax(0,1fr)}.picks{gap:12px}}
+#vs h3{font-size:clamp(21px,2.4vw,26px);margin-bottom:8px}#vs h4{font-size:17px;margin:0 0 10px}#vs>*+*{margin-top:26px}.side{border:1px solid var(--rule);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}.side .big{font-size:28px}#vs .side h4{font-size:21px;margin:0;display:flex;align-items:center;gap:10px}.side .ways{width:100%}
+.pay{margin-bottom:14px}.pay span{display:flex;justify-content:space-between;gap:12px;font-weight:600}.pay i{display:block;height:22px;border-radius:0 4px 4px 0;background:light-dark(#b8bdca,#565d70);margin-top:5px}.pay.now i{background:var(--blue)}#vs .a i{background:var(--a)}#vs .b i{background:var(--b)}#worth .pay{margin-bottom:8px}#diff{font-size:clamp(22px,2.8vw,28px);margin:18px 0 6px}
+.calc{background:var(--soft)}.calc .in{display:grid;gap:24px 60px}@media(min-width:800px){.calc .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}}.calc h2+p{margin:10px 0 18px;max-width:56ch}.calc input:not([type=range]){width:190px;margin:6px 0 10px}
+.two{display:grid;gap:40px 60px}@media(min-width:800px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}.two dl{margin:16px 0 0}dt{font-weight:600}dd{margin:0}.wk{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 16px;border-top:1px solid var(--rule);padding:12px 0}.wk span{display:block;color:var(--dim);font-size:14px;font-weight:400}.word{border-top:1px solid var(--rule);padding:12px 0}
+footer.band{border-top:1px solid var(--rule);color:var(--dim);font-size:14px}footer p{max-width:86ch}footer p+p{margin-top:8px}
 </style></head><body>
+<header id="bar"><nav aria-label="Main"></nav></header>
+<aside id="tape" aria-label="Biggest stock moves"></aside>
 <div id="home">
-<header class="band top"><div class="in">
-<nav aria-label="Main"><a class="logo" href="#home">Plain Economy</a><div><a href="#stories">Stories</a><a href="#companies">Companies</a><a href="#stocks">Stocks</a><a href="#crypto">Crypto</a><a href="#mortgage">Mortgage math</a><a href="#ahead">Coming up</a><a href="#words">Plain words</a></div></nav>
+<main>
+<section class="band"><div class="in board">
 <div class="lead"><h1>Inflation is stuck at 3.7%, and borrowing costs keep climbing</h1>
 <p>Gas got cheaper in November, but prices overall are still up 3.7% from a year ago. The Federal Reserve answered in December by raising interest rates for the second time this year.</p></div>
-<p class="cap">How much higher prices were than a year earlier, by month in 2026 (percent)</p>
-<div class="chart" id="chart" role="img" aria-label="Yearly inflation by month in 2026: January 2.4, February 2.4, March 3.3, April 3.8, May 4.2, June 3.5, July 3.4, August 3.4, September 3.7, October not published, November 3.7 percent. The Fed's goal is 2 percent."></div>
-<div class="months" id="months" aria-hidden="true"></div>
+<div class="panel"><h2 class="cap">How much higher prices were than a year earlier, by month in 2026</h2>
+<div class="plot" id="chart" role="img"></div>
 <p class="note">Consumer price index, Bureau of Labor Statistics. No official October figure exists because October 2025 data was never collected. The Fed’s 2% goal uses a similar measure called PCE.</p>
-<div class="figs" id="figs"></div>
-</div></header>
-<main>
-<section class="band" id="stories"><div class="in"><div class="bar2"><h2>Latest stories</h2><div class="chips" id="chips" role="group" aria-label="Filter stories by topic"></div></div><div id="list" class="list" aria-live="polite"></div></div></section>
-<section class="band firms" id="companies"><div class="in"><h2>Big companies, and what could move their stock</h2><p class="intro">Nobody can say for sure where a stock is headed. These are things that could push each one up or down, not advice to buy or sell.</p><div id="firms"></div></div></section>
+</div>
+<div class="panel"><h2 class="cap">Key numbers</h2><div class="figs" id="figs"></div></div>
+</div></section>
+<section class="band"><div class="in"><div class="bar2"><h2>Top stories</h2></div><div id="top3" class="list"></div><div class="chips"><a class="btn go" href="#stories">See all stories</a><a class="btn" href="#companies">Big company news</a></div></div></section>
 <section class="band calc" id="mortgage"><div class="in"><div><h2>What higher rates do to a house payment</h2><p>The average 30-year mortgage rate is 7.21%, up from 6.18% a year ago. Type in a loan to see the difference.</p>
-<label for="loan">Loan amount in dollars</label><input type="number" id="loan" min="50000" max="1000000" step="5000" value="300000" inputmode="numeric"><input type="range" id="slide" min="50000" max="1000000" step="5000" value="300000" aria-label="Loan amount slider"></div>
+<label for="loan">Loan amount in dollars</label><input type="text" id="loan" value="300,000" inputmode="numeric" autocomplete="off"><input type="range" id="slide" min="50000" max="1000000" step="5000" value="300000" aria-label="Loan amount slider"></div>
 <div aria-live="polite"><div class="pay"><span>A year ago, at 6.18%<b id="p0"></b></span><i id="b0"></i></div><div class="pay now"><span>Now, at 7.21%<b id="p1"></b></span><i id="b1"></i></div><p id="diff"></p><p class="meta">Loan and interest only. Taxes and insurance are extra.</p></div></div></section>
 <section class="band"><div class="in two"><div id="ahead"><h2>Coming up</h2><dl id="week"></dl></div><div id="words"><h2>Plain words</h2><dl id="gloss"></dl></div></div></section>
 </main>
 </div>
-<div id="crypto" hidden>
-<header class="band top coin"><div class="in">
-<nav aria-label="Main"><a class="logo" href="#home">Plain Economy</a><div><a href="#stories">Stories</a><a href="#companies">Companies</a><a href="#stocks">Stocks</a><a href="#crypto" aria-current="page">Crypto</a><a href="#mortgage">Mortgage math</a><a href="#ahead">Coming up</a><a href="#words">Plain words</a></div></nav>
-<div class="lead"><h1>Bitcoin has lost almost half its value this year</h1>
-<p>One bitcoin costs about $48,000, down from about $87,500 when 2026 began. Worries about higher interest rates and computer security have pushed many investors out.</p></div>
-<p class="cap">Price of one bitcoin, in thousands of dollars</p>
-<div class="chart" id="btc" role="img"></div><div class="months" id="btcm" aria-hidden="true"></div>
-<p class="note">Rounded prices. Trackers differ slightly, so only dates that several of them agree on are shown.</p>
-<div class="figs" id="coins"></div>
-</div></header>
+<div id="stories" hidden>
 <main>
+<section class="band"><div class="in">
+<div class="lead"><h1>Latest stories</h1><p>What’s happening in the economy, and what each story means for you. Pick a topic to see only those stories.</p></div>
+<div class="chips pills" id="chips" role="group" aria-label="Filter stories by topic"></div></div></section>
+<section class="band"><div class="in"><div id="list" class="list" aria-live="polite"></div></div></section></main>
+</div>
+<div id="companies" hidden>
+<main>
+<section class="band"><div class="in">
+<div class="lead"><h1>Big companies, and what could move their stock</h1><p>Nobody can say for sure where a stock is headed. These are things that could push each one up or down, not advice to buy or sell.</p></div>
+<div class="chips pills" id="kinds" role="group" aria-label="Show one kind of company"></div></div></section>
+<section class="band"><div class="in"><p class="meta" id="cdate" style="margin-bottom:14px"></p><div id="firms" aria-live="polite"></div></div></section></main>
+</div>
+<div id="crypto" hidden>
+<main>
+<section class="band"><div class="in">
+<div class="lead"><h1>Bitcoin has lost almost half its value this year</h1>
+<p>One bitcoin costs about $49,000, down from about $87,500 when 2026 began. Worries about higher interest rates and computer security have pushed many investors out.</p></div>
+<div class="board"><div class="panel"><h2 class="cap">Price of one bitcoin</h2>
+<div class="plot" id="btc" role="img"></div>
+<p class="note">Rounded prices. Trackers differ slightly, so only dates that several of them agree on are shown as dots. The line just connects them.</p></div>
+<div class="panel"><h2 class="cap">Coin prices</h2><div class="figs" id="coins"></div></div></div>
+</div></section>
 <section class="band"><div class="in"><div class="bar2"><h2>Crypto news</h2></div><div class="list" id="cnews"></div></div></section>
-<section class="band firms"><div class="in"><h2>What could move Bitcoin in 2027</h2><p class="intro">Published forecasts for next year run from about $10,000 to $104,000. A range that wide means nobody really knows. This is not advice to buy or sell.</p><div class="ways" id="cways"></div></div></section>
+<section class="band"><div class="in"><h2>What could move Bitcoin in 2027</h2><p class="intro">Published forecasts for next year run from about $10,000 to $104,000. A range that wide means nobody really knows. This is not advice to buy or sell.</p><div class="ways" id="cways"></div></div></section>
 <section class="band calc"><div class="in"><div><h2>What your money would be worth now</h2><p>Pick an amount and see what it would be worth today if you had bought Bitcoin at each point.</p><label for="amt">Amount in dollars</label><input type="number" id="amt" min="1" max="1000000" step="100" value="1000" inputmode="numeric"><p class="meta">Uses the rounded prices above, before fees and taxes.</p></div><div id="worth" aria-live="polite"></div></div></section>
 <section class="band"><div class="in two"><div><h2>Before you buy any crypto</h2><dl id="safe"></dl></div><div><h2>Crypto in plain words</h2><dl id="cwords"></dl></div></div></section>
 </main>
 </div>
 <div id="stocks" hidden>
-<header class="band top coin stk"><div class="in">
-<nav aria-label="Main"><a class="logo" href="#home">Plain Economy</a><div><a href="#stories">Stories</a><a href="#companies">Companies</a><a href="#stocks" aria-current="page">Stocks</a><a href="#crypto">Crypto</a><a href="#mortgage">Mortgage math</a><a href="#ahead">Coming up</a><a href="#words">Plain words</a></div></nav>
-<div class="lead"><h1>Stock prices</h1><p id="state" class="state" role="status"></p></div>
-</div></header>
-<main><section class="band"><div class="in desk"><div><label for="find">Find a company</label><input type="search" id="find" placeholder="Name or symbol, like Apple or AAPL" autocomplete="off"><div class="chips" id="lists" role="group" aria-label="Which companies to show"><button data-l="all">All companies</button><button data-l="mine">My list</button></div><div id="rows"></div></div>
-<div id="pane"><h2 id="pname"></h2><div id="live" hidden></div><div id="closed"><p class="quote" id="pprice"></p><p id="pchg"></p></div><div id="pnews"></div></div></div></section></main>
+<main>
+<section class="band app"><div class="in wide"><div class="apphead"><h1>Stock prices</h1><p id="state" class="state" role="status"></p></div>
+<div class="desk"><div>
+<div class="panel" id="pane"><div class="sym"><span id="pdot"></span><h2 id="pname"></h2><button type="button" id="change">All stocks</button></div><div id="live" hidden></div><div id="closed"><p class="quote" id="pprice"></p><p id="pchg"></p></div>
+<figure id="year"><div class="plot" id="lvl" role="img"></div><figcaption class="note">Shows where the price ended 2025 and where it is now, not the ups and downs in between.</figcaption></figure>
+<dl class="stats" id="stats"></dl><button type="button" id="cmp"></button></div>
+<div class="panel" id="pnews"></div></div>
+<div><div class="panel watch"><label for="find">Find a company</label><input type="search" id="find" placeholder="Name or symbol, like AAPL" autocomplete="off"><div class="chips pills" id="lists" role="group" aria-label="Which companies to show"><button data-l="all">All companies</button><button data-l="mine">My list</button></div><div id="rows"></div></div>
+<form class="panel" id="trade"><h3 id="tname"></h3><p id="tnow"></p><label for="tamt">Amount in fake dollars</label><div class="chips"><input type="text" id="tamt" value="500" inputmode="numeric" autocomplete="off"><button type="button" data-a="100">$100</button><button type="button" data-a="500">$500</button><button type="button" data-a="1000">$1,000</button></div><div class="chips acts"><button class="go" id="buy">Buy</button><button type="button" class="sell" id="sell">Sell</button><button type="button" class="sell" id="sellall">Sell all</button></div><p id="tmsg" role="status"></p></form></div></div></div></section>
+<section class="band" aria-labelledby="fh"><div class="in wide duo2"><div><h2 id="fh">Your fake money</h2><p class="quote" id="ftotal"></p><p id="fchg"></p><p class="note" id="fnote"></p></div>
+<div><div id="fown"></div><p id="fhint" style="margin-top:12px">You haven’t bought anything yet. Pick a company from the list, type an amount and press Buy.</p><details id="fpast"><summary>Your trades</summary><ol id="flog"></ol></details><div id="fend"></div></div></div></section>
+<section class="band versus" id="compare" aria-labelledby="ch"><div class="in wide"><h2 id="ch">Compare two companies</h2><div class="picks"><div><label for="ca">First company</label><select id="ca"></select></div><div><label for="cb">Second company</label><select id="cb"></select></div></div><div id="vs" aria-live="polite"></div></div></section></main>
 </div>
-<footer class="band"><div class="in"><p><b>Last updated Monday, December 28, 2026.</b> Refreshed on weekday mornings when there is news.</p><p>These summaries were written with AI from search results about the linked reports. Check the source before relying on a number. Nothing here is financial advice.</p></div></footer>
+<footer class="band"><div class="in"><p><b>Last updated Tuesday, December 29, 2026.</b> Refreshed on weekday mornings when there is news.</p><p>These summaries were written with AI from search results about the linked reports. Check the source before relying on a number. Nothing here is financial advice. Plain Economy is its own site and isn’t part of TradingView.</p></div></footer>
 <script>
 {
 const $=i=>document.getElementById(i);
-const CPI=[['Jan',2.4],['Feb',2.4],['Mar',3.3],['Apr',3.8],['May',4.2],['Jun',3.5],['Jul',3.4],['Aug',3.4],['Sep',3.7],['Oct',null],['Nov',3.7]],TOP=4.8;
-$('chart').innerHTML=CPI.map(([m,v])=>`<div class="bar ${v?m==='Nov'?'now':'':'none'}">${v??'n/a'}<i style="height:${(v||3.4)/TOP*100}%"></i></div>`).join('')+`<div class="goal" style="bottom:${2/TOP*100}%"><b>Fed goal 2%</b></div>`;
-$('months').innerHTML=CPI.map(c=>`<span>${c[0]}</span>`).join('');
-$('figs').innerHTML=[['4–4.25%','Fed interest rate, raised December 9'],['7.21%','30-year mortgage, week of December 24'],['4.0%','Unemployment in November'],['$3.34','Gallon of regular gas, December 27'],['4.3%','Economic growth, July to September, yearly pace']].map(f=>`<div><span class="big">${f[0]}</span>${f[1]}</div>`).join('');
+const VIEWS=['home','stories','companies','stocks','crypto'];
+const MENU=[['stories','Stories'],['companies','Companies'],['stocks','Stocks'],['crypto','Crypto'],['mortgage','Mortgage math'],['ahead','Coming up'],['words','Plain words']];
+document.querySelector('nav').innerHTML=`<a class="logo" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#2962ff"/><path d="M7 25V17h4v8zM14 25V12h4v13zM21 25V7h4v18z" fill="#fff"/></svg>Plain Economy</a><div>${MENU.map(m=>`<a href="#${m[0]}">${m[1]}</a>`).join('')}</div>`;
+// Round badge with a first letter. Companies and coins each keep one color.
+const HUE={NVDA:'#457a00',AAPL:'#5f6673',MSFT:'#0078d4',AMZN:'#b05f00',GOOGL:'#3b78e7',META:'#0866ff',TSLA:'#cc1f1f',WMT:'#0053e2',BA:'#2b56b0',XOM:'#d6202c',NFLX:'#b20710',DIS:'#1f4fd0',NKE:'#d95200',MCD:'#9a6b00',KO:'#d81e2a',SBUX:'#00754a',COST:'#c8102e',TGT:'#cc0000',HD:'#c94f00',JPM:'#7a5533',V:'#3340b5',F:'#1a5fa8',AMD:'#00806e',UBER:'#50555f',JNJ:'#c9203a',BTC:'#c06600',ETH:'#5b6fd6',XRP:'#4d5563',SOL:'#8a4fd8'};
+const dot=(k,name)=>`<span class="dot" style="--h:${HUE[k]||'#5f6673'}" aria-hidden="true">${name[0]}</span>`;
+const card=(s,i)=>`<article class="${i?'':'first'}"><div class="c"><p class="meta">${s.topic?`<b>${s.topic}</b> · `:''}${s.date}</p><h3>${s.title}</h3>${s.moves?`<div class="moves">${s.moves.map(m=>`<div><span class="big ${/^[−-]/.test(m[0])?'dn':/[1-9]/.test(m[0])?'up':''}">${m[0]}</span>${m[1]}</div>`).join('')}</div>`:''}</div><div class="c"><p>${s.text}</p><p class="you"><b>What it means for you:</b> ${s.you}</p><p class="src">Sources: ${s.src.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join(', ')}</p></div></article>`;
+// Yearly inflation by month. null = no official number was published.
+const CPI=[['Jan',2.4],['Feb',2.4],['Mar',3.3],['Apr',3.8],['May',4.2],['Jun',3.5],['Jul',3.4],['Aug',3.4],['Sep',3.7],['Oct',null],['Nov',3.7]],GOAL=2;
+// Round numbers for the price scale on the right edge of a chart.
+function scale(lo,hi,n){const raw=(hi-lo)/n,p=10**Math.floor(Math.log10(raw)),st=[1,2,2.5,5,10].map(x=>x*p).find(x=>x>=raw),a=[];for(let v=Math.ceil(lo/st)*st;v<=hi;v+=st)a.push(+v.toFixed(6));return a}
+const PLOTS={},seen=new ResizeObserver(a=>a.forEach(e=>PLOTS[e.target.id]?.()));
+const tagAt=(x,y,w,t)=>`<rect class="tag" x="${x}" y="${y-11}" width="${w}" height="22" rx="4"/><text class="tagt" x="${x+6}" y="${y+4}">${t}</text>`;
+// Line chart: P = [{t: 0 to 1 across the chart, v: value or null, name}].
+function lines(id,P,o){const box=$(id),R=o.right||48,B=26;
+  PLOTS[id]=()=>{const W=box.clientWidth,H=box.clientHeight;if(!W)return;const w=W-R,h=H-B-12,ok=P.filter(p=>p.v!=null),vs=[...ok.map(p=>p.v),...(o.goal?[o.goal[0]]:[])],mn=Math.min(...vs),mx=Math.max(...vs),lo=mn-(mx-mn)*.22,hi=mx+(mx-mn)*.18;
+    const X=t=>14+t*(w-34),Y=v=>12+h*(1-(v-lo)/(hi-lo)),last=ok.at(-1),top=ok.reduce((a,b)=>b.v>a.v?b:a);let d='',gap='',was=null,hole=false;
+    for(const p of P){if(p.v==null){hole=true;continue}const at=`${X(p.t).toFixed(1)} ${Y(p.v).toFixed(1)}`;if(was&&hole){gap+=`M${was}L${at}`;d+='M'+at}else d+=(was?'L':'M')+at;was=at;hole=false}
+    box.innerHTML=`<svg aria-hidden="true" style="--c:var(--${o.color})"><defs><linearGradient id="${id}g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--${o.color});stop-opacity:.28"/><stop offset="1" style="stop-color:var(--${o.color});stop-opacity:0"/></linearGradient></defs>`
+      +scale(lo,hi,H>300?6:4).map(v=>`<line class="gl" x1="0" x2="${w}" y1="${Y(v)}" y2="${Y(v)}"/>${Math.abs(Y(v)-Y(last.v))>16?`<text class="ax" x="${w+8}" y="${Y(v)+4}">${o.fmt(v)}</text>`:''}`).join('')
+      +o.time.filter((_,i,a)=>w/a.length>31||i%2===0).map(m=>`<line class="gl" x1="${X(m.t)}" x2="${X(m.t)}" y1="0" y2="${H-B}"/><text class="ax ${m.yr?'yr':''}" x="${X(m.t)}" y="${H-7}" text-anchor="middle">${m.name}</text>`).join('')
+      +`<path d="M${X(ok[0].t)} ${H-B}${ok.map(p=>`L${X(p.t)} ${Y(p.v)}`).join('')}L${X(last.t)} ${H-B}Z" fill="url(#${id}g)"/><path class="ln" d="${d}"/><path class="ln dash" d="${gap}"/>`
+      +(o.goal?`<line class="ln dash" style="--c:var(--dim);stroke-width:1.5" x1="0" x2="${w}" y1="${Y(o.goal[0])}" y2="${Y(o.goal[0])}"/><text class="lbl" x="6" y="${Y(o.goal[0])+18}">${o.goal[1]}</text>`:'')
+      +(o.dots?ok:[top,last]).map(p=>`<circle class="pt" cx="${X(p.t)}" cy="${Y(p.v)}" r="4.5"/>`).join('')+(top!==last?`<text class="lbl" x="${Math.max(X(top.t),24)}" y="${Y(top.v)-11}" text-anchor="middle">${o.fmt(top.v)}</text>`:'')
+      +`<line class="ln dash" style="stroke-width:1" x1="${X(last.t)}" x2="${w}" y1="${Y(last.v)}" y2="${Y(last.v)}"/>${tagAt(w+2,Y(last.v),R-2,o.fmt(last.v))}</svg><div class="cur" hidden></div><div class="tip" hidden></div>`;
+    const c=box.querySelector('.cur'),t=box.querySelector('.tip');
+    box.onpointermove=box.onpointerdown=e=>{const x=e.clientX-box.getBoundingClientRect().left,p=P.reduce((a,b)=>Math.abs(X(b.t)-x)<Math.abs(X(a.t)-x)?b:a),at=X(p.t);t.innerHTML=`${p.name}<b>${p.v==null?'Not published':o.fmt(p.v)}</b>`;c.hidden=t.hidden=false;c.style.left=at+'px';t.style.left=Math.max(0,Math.min(at-t.offsetWidth/2,w-t.offsetWidth))+'px'};
+    box.onpointerleave=()=>{c.hidden=t.hidden=true}};
+  PLOTS[id]();seen.observe(box)}
+const months=CPI.map(([m,v],i)=>({t:i/(CPI.length-1),v,name:m}));
+lines('chart',months,{color:'blue',fmt:v=>v.toFixed(1)+'%',time:months,goal:[GOAL,`Fed’s goal: ${GOAL}%`]});
+$('chart').setAttribute('aria-label','Yearly inflation by month: '+CPI.map(([m,v])=>`${m} ${v==null?'not published':v+'%'}`).join(', ')+`. The Fed’s goal is ${GOAL}%.`);
+$('figs').innerHTML=[['4–4.25%','Fed interest rate, raised December 9'],['7.21%','30-year mortgage, week of December 24'],['4.0%','Unemployment in November'],['$3.34','Gallon of regular gas, December 27'],['4.3%','Economic growth, July to September, yearly pace']].map(f=>`<div><span class="big">${f[0]}</span><span>${f[1]}</span></div>`).join('');
 
-// To add a story, copy one block below and change the words.
+// To add a story, copy one block below and change the words. The first three also show on the home page.
 const STORIES=[
 {topic:'Markets',date:'Monday, December 28',title:'Stocks slip after a U.S. strike on Cuba and new limits on chip sales',
- moves:[['−0.5%','S&P 500'],['−0.8%','Nasdaq'],['−0.3%','Dow']],
- text:'Stocks fell during Monday’s trading. Investors were reacting to a U.S. military strike on Cuba and to coming limits on selling AI chips to China, which hit chip companies hardest. The drop follows a good week: the S&P 500 gained about 1.8% before Christmas. These are readings from during the day, not final closing numbers.',
- you:'A drop this size is ordinary. It gives back less than a third of last week’s gain.',
- src:[['Yahoo Finance','https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html'],['CNBC','https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html']]},
+ moves:[['−0.2%','S&P 500'],['−0.4%','Nasdaq'],['−0.1%','Dow']],
+ text:'Stocks closed slightly lower to start the last week of the year. Investors were reacting to a U.S. military strike on Cuba and to coming limits on selling AI chips to China. Prices fell further early in the day, then won back most of the loss. The drop follows a good week: the S&P 500 gained about 1.8% before Christmas.',
+ you:'A drop this small is ordinary. It gives back about a tenth of last week’s gain.',
+ src:[['Yahoo Finance','https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html'],['Motley Fool','https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/']]},
+{topic:'Rates',date:'December 29',title:'A key borrowing cost climbs to about 5.1%',
+ text:'That is the yield on the 10-year Treasury note, or the yearly interest the U.S. government pays to borrow for ten years. It rose early Tuesday after weak demand at two government debt sales on Monday. Investors are also worried that inflation will push the Fed to raise rates again.',
+ you:'Mortgage rates tend to follow this number. While it stays this high, home loans are unlikely to get much cheaper.',
+ src:[['Investing.com','https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892'],['Trading Economics','https://tradingeconomics.com/united-states/government-bond-yield']]},
 {topic:'Markets',date:'December 27',title:'Trump will let AI chip limits become law without signing them',
  text:'The president said he won’t sign a bill that tightens AI chip exports, but he won’t block it either. It would ban sales of Nvidia’s advanced Blackwell chips to China and is expected to become law around January 1.',
  you:'Nvidia and other chip makers are a big part of many retirement and index funds, so their swings can show up in your balance.',
@@ -162,7 +211,7 @@ const STORIES=[
  src:[['AAA Fuel Prices','https://gasprices.aaa.com/holiday-gas-prices-50-cents-higher-than-last-year/']]},
 {topic:'Housing',date:'December 24',title:'Mortgage rates hold above 7% as home sales hit a 16-year low',
  text:'The average 30-year mortgage was 7.21% this week, compared with 6.18% a year ago. Existing homes sold in November at the slowest pace since July 2010. The typical price was $409,400, almost the same as last year.',
- you:'Buyers have less competition, but the monthly payment is higher. Try your own numbers in the mortgage math section below.',
+ you:'Buyers have less competition, but the monthly payment is higher. Try your own numbers in <a href="#mortgage">mortgage math</a>.',
  src:[['Freddie Mac','https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html'],['National Association of Realtors','https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november']]},
 {topic:'Growth',date:'December 22',title:'Holiday shoppers spend more, though higher prices explain part of it',
  text:'Holiday sales from November 1 to December 20 rose 5.7% from last year, Mastercard estimates. Online sales jumped 13.7%, while stores gained 2.9%. Mastercard’s chief economist put about half the total gain down to higher prices.',
@@ -173,14 +222,14 @@ const STORIES=[
  you:'Slower growth usually means fewer new jobs. Goldman expects unemployment to end up near 4.1%, close to where it is now.',
  src:[['Quartz','https://qz.com/q3-gdp-held-at-4-3-in-the-third-estimate-with-spending-profits'],['Investing.com','https://www.investing.com/news/stock-market-news/goldman-sachs-sees-2-us-gdp-growth-in-2027-one-more-rate-hike-93CH-5104306']]}
 ];
-// Crypto page. Prices are in thousands of dollars; the last one is the current price.
-const BTC=[['Record, Oct 2025',126.1],['Start of 2026',87.5],['End of March',68.2],['End of June',58.6],['End of Sept',83.6],['End of Nov',59.5],['Dec 28',48.2]],HIGH=140;
-const COINS=[['$48,200','Bitcoin (BTC), the first and biggest'],['$1,550','Ether (ETH), runs apps and other coins'],['$0.78','XRP, made for sending money'],['$59','Solana (SOL), a faster rival to Ethereum']];
+// Crypto page. [label, price in thousands of dollars, date]. The last one is the current price.
+const BTC=[['Record, Oct 2025',126.1,'2025-10-06'],['Start of 2026',87.5,'2026-01-01'],['End of March',68.2,'2026-03-31'],['End of June',58.6,'2026-06-30'],['End of Sept',83.6,'2026-09-30'],['End of Nov',59.5,'2026-11-30'],['Dec 29',49,'2026-12-29']];
+const COINS=[['$49,000','Bitcoin (BTC), the first and biggest'],['$1,580','Ether (ETH), runs apps and other coins'],['$0.77','XRP, made for sending money'],['$60','Solana (SOL), a faster rival to Ethereum']];
 const CNEWS=[
-{date:'December 28',title:'Bitcoin slips to about $48,000 after a weekend bounce',
- text:'Bitcoin was down about 3% from a day earlier on Monday morning. The slide had already started before news of the U.S. strike on Cuba. Ether, XRP and Solana fell too.',
- you:'A 3% move in a day is normal for Bitcoin. For most big stocks, it would be unusual.',
- src:[['Fortune','https://fortune.com/article/price-of-bitcoin-12-28-2026/'],['The Company Chronicle','https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026']]},
+{date:'December 29',title:'Bitcoin climbs back to about $49,000 after Monday’s dip',
+ text:'Bitcoin has won back most of what it lost around the time of the U.S. strike on Cuba. Investors put about $148 million into U.S. Bitcoin funds on Monday, the third trading day in a row that more money came in than went out.',
+ you:'Swings of 2% or 3% in a day are normal for Bitcoin. For most big stocks, they would be unusual.',
+ src:[['Crypto Times','https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/'],['FinScans','https://finscans.com/news/2026/12/29/bitcoin-etfs-log-449m-inflows-as-btc-price-recovers-to-48789']]},
 {date:'December 24',title:'Some money returns to Bitcoin funds, but December is still a losing month',
  text:'Investors put about $282 million into U.S. Bitcoin funds on Christmas Eve. Even so, they have pulled out about $1.7 billion more than they put in this month.',
  you:'These funds let people own Bitcoin through a regular investment account. Money leaving them tends to weigh on the price.',
@@ -201,52 +250,162 @@ const CNEWS=[
 const CWAYS=[['Could push it up','Interest rates coming down, money flowing back into Bitcoin funds, or more big companies and banks buying.'],['Could push it down','More rate increases, a drop in the stock market, another major hack, or new worries about code-breaking computers.']];
 const SAFE=[['Only use money you can afford to lose','Bitcoin has fallen more than 60% from its record. Smaller coins can go to zero.'],['There is no bank-style safety net','Federal deposit insurance doesn’t cover crypto. If it’s stolen or sent to the wrong place, you may never get it back.'],['Guaranteed profits are a scam','Be very careful with anyone you met online who offers to help you invest or asks to be paid in crypto.'],['You may owe taxes','In the U.S., selling crypto for a profit is taxable.']];
 const CWORDS=[['Bitcoin','Digital money that no bank or government runs. Its price depends only on what people will pay for it.'],['Exchange','A website or app where people buy and sell crypto.'],['Wallet','An app or device that holds the secret keys to your crypto. Whoever has the keys controls the money.'],['Stablecoin','A coin meant to stay at a fixed value, usually $1.'],['Bitcoin ETF','A fund that holds Bitcoin for you and trades like a stock.']];
-$('btc').innerHTML=BTC.map((b,i)=>`<div class="bar ${i===BTC.length-1?'now':''}">$${Math.round(b[1])}k<i style="height:${b[1]/HIGH*100}%"></i></div>`).join('');
+const day=d=>Date.parse(d+'T00:00Z'),T0=day(BTC[0][2]),T1=day(BTC.at(-1)[2]),across=t=>(t-T0)/(T1-T0),quarters=[];
+for(let t=new Date(T0);t<=T1;t=new Date(Date.UTC(t.getUTCFullYear(),t.getUTCMonth()+1,1)))if(t>=T0&&t.getUTCDate()===1&&t.getUTCMonth()%3===0)quarters.push({t:across(+t),yr:!t.getUTCMonth(),name:t.getUTCMonth()?t.toLocaleDateString('en-US',{month:'short',timeZone:'UTC'}):t.getUTCFullYear()});
+lines('btc',BTC.map(b=>({t:across(day(b[2])),v:b[1],name:b[0]})),{color:BTC.at(-1)[1]<BTC[0][1]?'dn':'up',fmt:v=>`$${Math.round(v)}k`,time:quarters,dots:true,right:52});
 $('btc').setAttribute('aria-label','Price of one bitcoin: '+BTC.map(b=>`${b[0]} $${Math.round(b[1])},000`).join('; '));
-$('btcm').innerHTML=BTC.map(b=>`<span>${b[0]}</span>`).join('');
-$('coins').innerHTML=COINS.map(c=>`<div><span class="big">${c[0]}</span>${c[1]}</div>`).join('');
-$('cnews').innerHTML=CNEWS.map((s,i)=>`<article class="${i?'':'first'}"><p class="meta">${s.date}</p><h3>${s.title}</h3><p>${s.text}</p><p class="you"><b>What it means for you:</b> ${s.you}</p><p class="src">Sources: ${s.src.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join(', ')}</p></article>`).join('');
+$('coins').innerHTML=COINS.map(c=>{const k=c[1].match(/\((\w+)\)/)?.[1]||c[1].split(',')[0];return`<div><span class="big">${c[0]}</span><span>${c[1]}</span>${dot(k,c[1])}</div>`}).join('');
+$('cnews').innerHTML=CNEWS.map(card).join('');
 $('cways').innerHTML=CWAYS.map(w=>`<div><b>${w[0]}</b>${w[1]}</div>`).join('');
 for(const[i,a]of[['safe',SAFE],['cwords',CWORDS]])$(i).innerHTML=a.map(w=>`<div class="word"><dt>${w[0]}</dt><dd>${w[1]}</dd></div>`).join('');
 
 // Stocks page. Closing prices, shown whenever live prices can't load. null = change not confirmed.
-const CLOSED='Thursday, December 24';
-const STOCKS=[['NVDA','NASDAQ','Nvidia',141.83,.7],['AAPL','NASDAQ','Apple',345.67,.9],['MSFT','NASDAQ','Microsoft',466.63,1.4],['AMZN','NASDAQ','Amazon',274.21,.4],['GOOGL','NASDAQ','Google (Alphabet)',292.91,1.2],['META','NASDAQ','Meta (Facebook)',736.89,.9],['TSLA','NASDAQ','Tesla',393.52,-.1],['WMT','NASDAQ','Walmart',124.71,null],['BA','NYSE','Boeing',162.22,.6],['XOM','NYSE','Exxon Mobil',160.16,null]].map(([sym,ex,name,price,chg])=>({sym,ex,name,price,chg}));
+// A price from an earlier day than CLOSED needs that day as a sixth item, like 'Thursday, December 24'.
+const CLOSED='Monday, December 28';
+const STOCKS=[['NVDA','NASDAQ','Nvidia',141.85,0],['AAPL','NASDAQ','Apple',343.76,-.6],['MSFT','NASDAQ','Microsoft',463.73,-.6],['AMZN','NASDAQ','Amazon',274.04,-.1],['GOOGL','NASDAQ','Google (Alphabet)',290.16,-.9],['META','NASDAQ','Meta (Facebook)',729.11,-1.1],['TSLA','NASDAQ','Tesla',385.83,-2],['WMT','NASDAQ','Walmart',124.33,-.3],['BA','NYSE','Boeing',161.74,-.3],['XOM','NYSE','Exxon Mobil',161.40,.8],
+['NFLX','NASDAQ','Netflix',64.60,-1.5],['DIS','NYSE','Disney',135.30,-0.7],['NKE','NYSE','Nike',33.69,1.2],['MCD','NYSE','McDonald’s',287.81,0.3],['KO','NYSE','Coca-Cola',94.86,0.8],['SBUX','NASDAQ','Starbucks',107.89,1.2],['COST','NASDAQ','Costco',1053.08,0.1],['TGT','NYSE','Target',162.17,2.7],
+['HD','NYSE','Home Depot',331.55,-0.3],['JPM','NYSE','JPMorgan Chase',311.42,0],['V','NYSE','Visa',447.08,-0.1],['F','NYSE','Ford',12.55,-1.6],['AMD','NASDAQ','AMD',484.13,0.6],['UBER','NYSE','Uber',60.86,-1.3],['JNJ','NYSE','Johnson & Johnson',259.13,0.5]].map(([sym,ex,name,price,chg,on])=>({sym,ex,name,price,chg,on:on||CLOSED})).sort((a,b)=>a.name.localeCompare(b.name));
 
-// Big companies: what happened, what could push the stock up or down, and what to watch.
+// For comparing: [closing price on December 31, 2025, number of shares in billions]. Dividends are left out.
+// The shares give the company's rough size. If a stock splits, both numbers must change with it.
+const PAST={NVDA:[186.50,23.97],AAPL:[271.86,14.53],MSFT:[483.62,7.418],AMZN:[230.82,10.8],GOOGL:[313.00,12.2],META:[660.09,2.551],TSLA:[449.72,3.953],WMT:[111.41,7.915],BA:[217.12,0.7919],XOM:[120.34,4.079],NFLX:[93.76,4.102],DIS:[113.77,1.708],NKE:[63.71,1.485],MCD:[305.63,0.7087],KO:[69.91,4.302],SBUX:[84.21,1.143],COST:[862.34,0.4437],TGT:[97.75,0.4527],HD:[344.10,0.9977],JPM:[322.22,2.656],V:[350.71,1.865],F:[13.12,3.992],AMD:[214.16,1.655],UBER:[81.71,2.042],JNJ:[206.95,2.407]};
+
+// Big companies, newest news first: what happened, what could push the stock up or down, and what to watch.
+// Names must match STOCKS and KINDS exactly.
 const FIRMS=[
+{name:'Google (Alphabet)',date:'December 29',title:'A hacker steals code behind two of Google’s AI models',
+ text:'Google said someone broke into a test system on December 24 and 25 and took code tied to two versions of Gemini. It found no sign that customer data was exposed. The stock fell more than 1% after the news.',
+ up:'More businesses choosing its newest AI model, Gemini Helium, because it costs less to run.',down:'Finding out the theft was worse than first reported, or heavy AI spending that eats into its cash.',
+ watch:'Its next results, expected in early February. Its CEO is also set to speak to Congress about AI on February 9.',
+ src:[['Yahoo Finance','https://uk.finance.yahoo.com/news/google-discloses-cyberattack-targeting-gemini-152812540.html'],['Benzinga','https://www.benzinga.com/trading-ideas/movers/26/12/64484841/alphabet-stock-slips-after-cybersecurity-incident-what-to-know']]},
+{name:'Meta (Facebook)',date:'December 29',title:'Congress will question Mark Zuckerberg about AI',
+ text:'A House committee says the heads of five AI companies, including Meta, have agreed to testify on February 9. Lawmakers plan to ask about the risks of powerful AI and what companies are doing to keep it safe.',
+ up:'Proof that its heavy AI spending is bringing in more ad money.',down:'New rules that slow down its AI plans, or another big jump in spending.',
+ watch:'Its next results, expected in late January, and the hearing on February 9.',
+ src:[['PBS News','https://www.pbs.org/newshour/nation/top-ai-leaders-are-set-to-testify-before-congress-as-security-fears-grow'],['Quartz','https://qz.com/musk-zuckerberg-altman-testify-congress-ai-hearing-122926']]},
+{name:'Johnson & Johnson',date:'December 29',title:'Johnson & Johnson moves ahead with a $5.5 billion talc settlement',
+ text:'The deal is with people who say its talc products gave them cancer, and the company says nearly all of them have agreed. It plans to pay the first $3 billion in early 2027. Johnson & Johnson says its talc is safe and didn’t cause cancer.',
+ up:'Putting the lawsuits behind it, or strong sales of its newer drugs.',down:'A final bill above $5.5 billion, or new lawsuits, which the deal doesn’t cover.',
+ watch:'Yearly results on January 26.',
+ src:[['Yahoo Finance','https://finance.yahoo.com/news/j-j-moves-ahead-5-162206994.html'],['Insurance Journal','https://www.insurancejournal.com/news/national/2026/12/29/897358.htm']]},
+{name:'Starbucks',date:'December 29',title:'Starbucks will test new food to bring in afternoon customers',
+ text:'It plans to try pizza-inspired bites, new baked goods and better breakfast sandwiches, with some tests as early as January. Food already brings in about $6 billion a year. Sales at established U.S. cafes grew 7.7% last quarter.',
+ up:'New food that gets more people to stop by after lunch.',down:'Higher labor costs, as its union keeps pushing for a contract with better pay.',
+ watch:'Its next results, expected January 27.',
+ src:[['CNBC','https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html'],['NBC News','https://www.nbcnews.com/business/business-news/starbucks-planning-new-food-items-bid-boost-afternoon-sales-rcna616938']]},
+{name:'Exxon Mobil',date:'December 29',title:'Oil slips below $90 a barrel, which can hurt Exxon',
+ text:'The price of Brent crude, the main world oil price, fell for a second day in a row. Exxon earns more when oil costs more, and 2026 was a good year for that. By December 28, its stock was up about a third since the end of 2025.',
+ up:'Oil getting more expensive again, for example if attacks on tankers in the Persian Gulf get worse.',down:'Oil getting cheaper. When it tumbled on December 11, Exxon’s stock fell about 5% in a day.',
+ watch:'Its next results, expected in late January.',
+ src:[['The Nation','https://www.nationthailand.com/news/world/40075221'],['Benzinga','https://www.benzinga.com/trading-ideas/movers/26/12/64080086/exxonmobil-stock-slides-as-crude-oil-selloff-weighs-on-energy-sector']]},
 {name:'Nvidia',date:'December 28',title:'Two setbacks in a week for the biggest AI chip maker',
- text:'Shares fell again Monday as new limits on selling chips to China moved closer to becoming law. On December 22, S&P Global lowered Nvidia’s credit rating one step, citing problems with how the company is managed.',
+ text:'Shares dropped more than 2% Monday morning as new limits on selling chips to China moved closer to becoming law, then recovered and ended the day flat. On December 22, S&P Global lowered Nvidia’s credit rating one step, citing problems with how the company is managed.',
  up:'Demand for AI chips stays strong. Nvidia expects about $130 billion in sales this quarter.',down:'Another rating cut, trouble from export investigations, or customers spending less on AI.',
  watch:'Its next sales report, expected in late February.',
- src:[['U.S. News','https://money.usnews.com/investing/news/articles/2026-12-22/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny'],['Investing.com','https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5104769']]},
+ src:[['U.S. News','https://money.usnews.com/investing/news/articles/2026-12-22/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny'],['Gotrade','https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-29-2026/']]},
 {name:'Tesla',date:'December 28',title:'Tesla is within reach of a record year for deliveries',
  text:'Analysts expect Tesla to report about 480,000 cars delivered from October to December. It needs roughly 484,000 to beat its yearly record, set in 2023.',
  up:'Beating that number, helped by Europe, where November registrations rose about 71% from a year earlier.',down:'Missing it, especially if sales in China keep weakening.',
  watch:'The delivery count, expected around January 2.',
  src:[['Electrek','https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/'],['24/7 Wall St.','https://247wallst.com/investing/2026/12/28/wall-street-expects-about-479600-tesla-deliveries-heres-what-it-would-take-for-a-record-year/']]},
-{name:'Google (Alphabet)',date:'December 21',title:'A new AI model sends Google’s stock up about 10% in four days',
- text:'Google released Gemini Helium on December 18, and early reviews praised its low cost. Even after the jump, the stock was still well below its high from May.',
- up:'More businesses choosing Google’s AI because it costs less to run.',down:'Heavy AI spending that eats into its cash, or a rival releasing something better.',
+{name:'AMD',date:'December 28',title:'AMD faces new limits on selling AI chips to China',
+ text:'A bill that would stop U.S. companies from selling their most advanced AI chips to China is expected to become law around January 1. China brought in $7.75 billion of AMD’s sales in 2025, more than a fifth of the total. The stock fell early Monday but ended the day higher.',
+ up:'More orders for its AI chips from customers outside China.',down:'Losing more sales in China than investors expect, or falling further behind Nvidia.',
  watch:'Its next results, expected in early February.',
- src:[['Yahoo Finance','https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html'],['Benzinga','https://www.benzinga.com/trading-ideas/movers/26/12/64346240/alphabet-stock-rallies-as-gemini-launch-reignites-ai-optimism']]},
-{name:'Apple',date:'December 16',title:'Apple signs an $8.5 billion deal for U.S.-made memory chips',
- text:'Micron will make the chips in Virginia for the part of Apple devices that connects to cell networks. Production starts in 2028, so the deal won’t ease today’s shortage of regular memory chips.',
- up:'Strong holiday iPhone sales.',down:'Higher memory prices that make each device more expensive to build.',
- watch:'Holiday results, expected in late January or early February.',
- src:[['CNBC','https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html'],['MacRumors','https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/']]},
+ src:[['FinanceBuzz','https://financebuzz.com/news/amd-china-chip-curbs-law'],['Yahoo Finance','https://finance.yahoo.com/markets/stocks/articles/dear-amd-stock-fans-mark-202534335.html']]},
+{name:'Disney',date:'December 28',title:'The new Avengers movie tops $1.5 billion worldwide',
+ text:'“Avengers: Doomsday” got there by its second weekend, even though ticket sales in the U.S. and Canada dropped about 68% from the first. It helped Disney become the first studio to pass $6 billion in ticket sales this year.',
+ up:'More hit movies, busy theme parks and bigger profits from streaming.',down:'Movie crowds fading fast, or fewer people visiting its parks.',
+ watch:'Its next results, expected in February.',
+ src:[['Screen Daily','https://www.screendaily.com/news/avengers-doomsday-hits-1-5bn-worldwide-on-second-weekend-jumanji-open-world-debuts-on-114m/5223681.article'],['Deadline','https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/']]},
+{name:'Target',date:'December 28',title:'Target’s stock is up more than 60% in a comeback year',
+ text:'Shoppers are coming back after a weak 2025. Sales at its established stores grew 5.6% last quarter, mostly because more people walked in. The stock rose another 2.7% on December 28.',
+ up:'Strong holiday sales that show the comeback can last.',down:'Slower growth in 2027, since beating a weak year was the easy part. Clothing sales are still falling.',
+ watch:'Holiday results, expected in early March.',
+ src:[['Yahoo Finance','https://finance.yahoo.com/markets/stocks/articles/target-stock-buy-2027-155002732.html'],['BNN Bloomberg','https://www.bnnbloomberg.ca/business/company-news/2026/11/18/targets-upbeat-holiday-outlook-signals-steady-revival-as-apparel-in-focus/']]},
+{name:'Coca-Cola',date:'December 28',title:'Soda prices put Coke’s CEO back in the news',
+ text:'News sites are looking again at what he told investors in October: Coca-Cola has raised prices about as fast as inflation and still gained ground on rivals. Counting all brands, a 12-pack of soda cost about $6.85 in November, up 66% from 2019.',
+ up:'Shoppers who keep buying even when prices go up.',down:'People switching to cheaper drinks, or shipping costs that keep rising.',
+ watch:'Yearly results and its 2027 forecast, expected in February.',
+ src:[['TheStreet','https://www.thestreet.com/investing/coca-cola-ceo-price-hikes'],['Rolling Out','https://rollingout.com/2026/12/29/coca-cola-ceo-defends-price-hikes-sales/']]},
 {name:'Microsoft',date:'December 23',title:'Microsoft’s stock swings as investors argue over its AI bill',
  text:'Shares dropped in mid-December, then recovered some ground before Christmas. Sales at its Azure cloud business grew 48% last quarter, but Microsoft plans to spend more than $50 billion on data centers and equipment this quarter alone.',
  up:'Cloud sales growing fast enough to show the spending is paying off.',down:'Costs rising faster than sales, or slower growth at its partner OpenAI.',
  watch:'Its next results, expected in late January.',
  src:[['FX Leaders','https://www.fxleaders.com/news/2026/12/23/microsoft-msft-extends-four-day-rally-to-459-as-ai-spending-debate-intensifies/'],['GeekWire','https://www.geekwire.com/2026/microsoft-azure-revenue-surges-48-to-33-2b-beating-expectations-as-cloud-and-ai-demand-grows/']]},
-{name:'Boeing',date:'December 8',title:'Boeing’s deliveries slow as it falls short of its 737 goal',
- text:'Boeing delivered 45 passenger and cargo jets in November, its lowest month of 2026. It has said it will miss its goal of delivering 500 of its 737 jets this year.',
- up:'Building 737s faster, or a large new order from China.',down:'More factory delays, or lawsuits from investors over the missed goal.',
+{name:'Ford',date:'December 23',title:'Families of two students sue Ford over a carbon monoxide leak',
+ text:'The lawsuits say the students died in a Bronco Sport in January, and that Ford had been studying the problem since 2023. In early December, Ford recalled about 704,000 Escape and Bronco Sport SUVs because a cracked part can let the gas inside. Ford says it doesn’t comment on lawsuits. Owners can <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">check for recalls here</a>.',
+ up:'A cheaper repair than investors fear, or more months of strong pickup sales.',down:'Bigger repair and court costs, or more months like November, when its U.S. sales fell about 9%.',
+ watch:'Yearly results, expected in February.',
+ src:[['CBS News','https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/'],['Quartz','https://qz.com/ford-bronco-sport-carbon-monoxide-wrongful-death-lawsuits-122326']]},
+{name:'Home Depot',date:'December 23',title:'Few people are moving, and Home Depot feels it',
+ text:'People often fix up a home when they buy or sell one. In November, sales of existing homes were the slowest since 2010. Home Depot still expects its sales to grow about 4.5% this year, partly from companies it bought.',
+ up:'Lower mortgage rates that get people moving and remodeling again.',down:'Rates staying near 7%, which makes big projects harder to pay for.',
+ watch:'Yearly results and its 2027 forecast, expected in late February.',
+ src:[['Yahoo Finance','https://finance.yahoo.com/markets/stocks/articles/home-depot-opportunity-wall-street-121759276.html'],['National Association of Realtors','https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november']]},
+{name:'Visa',date:'December 22',title:'Visa says Americans spent about 5% more this holiday season',
+ text:'That beat its own forecast of 4.5%. After taking out higher prices, the increase was 1.7%. Visa makes money when people pay with its cards, so more shopping helps it.',
+ up:'More online shopping, which grew 9.8% this season by Visa’s count.',down:'Shoppers cutting back, or new rules that limit card fees.',
+ watch:'Its next results, expected in late January.',
+ src:[['Washington Post','https://www.washingtonpost.com/business/2026/12/22/holiday-retail-sales-climbed-5-percent-visa-says/'],['The Hill','https://thehill.com/business/6297573-visa-holiday-spending-growth/']]},
+{name:'Walmart',date:'December 22',title:'A strong holiday season is a good sign for Walmart',
+ text:'Mastercard estimates that U.S. holiday sales rose 5.7%, the best growth since 2022. Online sales jumped 13.7%, while stores gained 2.9%. Walmart hasn’t reported its own holiday results yet.',
+ up:'Winning more online shoppers. Lowe’s plans to start selling appliances on Walmart’s website in early 2027.',down:'Shoppers cutting back. The stock also costs a lot compared with what Walmart earns, so small letdowns can hurt.',
+ watch:'Holiday results, expected in February.',
+ src:[['Mastercard','https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html'],['Retail Dive','https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/']]},
+{name:'Amazon',date:'December 18',title:'Amazon signs up a drone company for faster delivery',
+ text:'Zipline’s drones will start carrying some of Amazon’s 30-minute orders in 2027. The companies haven’t said how many places will get the service or how much the deal is worth.',
+ up:'Faster growth at its cloud business, which rents computers to companies building AI.',down:'AI spending that grows faster than sales. Amazon has said it will spend even more in 2027.',
+ watch:'Its next results, expected in early February.',
+ src:[['Amazon','https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement'],['FreightWaves','https://www.freightwaves.com/news/amazon-enlists-zipline-for-drone-delivery-amid-slow-prime-air-rollout']]},
+{name:'McDonald’s',date:'December 18',title:'McDonald’s wants to win back late-night customers',
+ text:'It will test a simpler late-night menu at a small number of U.S. restaurants in early 2027, Bloomberg reports. Owners who stay open longer could pay less rent. McDonald’s also wants more families to come back.',
+ up:'A new value menu, planned for early 2027, that brings back people watching their money.',down:'Fewer visits in the U.S., where sales at established restaurants slipped 0.2% last quarter.',
+ watch:'Yearly results, expected in late January or February.',
+ src:[['Bloomberg','https://www.bloomberg.com/news/articles/2026-12-18/mcdonald-s-eyes-fresh-late-night-push-in-bid-to-revive-us-sales'],['Fox Business','https://www.foxbusiness.com/markets/mcdonalds-plans-new-value-menu-offerings-next-year-us-traffic-declines']]},
+{name:'JPMorgan Chase',date:'December 18',title:'JPMorgan races to protect accounts from future computers',
+ text:'Powerful new computers could one day break the codes that keep bank accounts safe. Reuters reports that JPMorgan has set July as its target for stronger codes, though it doesn’t expect to finish all the work by then.',
+ up:'More borrowing and spending by its customers.',down:'Rising costs. It expects to spend as much as $117 billion running the bank in 2027.',
+ watch:'Yearly results on January 14.',
+ src:[['Reuters on Investing.com','https://www.investing.com/news/economy-news/exclusivedimon-told-bank-ceos-jpmorgan-is-targeting-july-for-postquantum-encryption-5094228'],['Bloomberg','https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-sees-2027-expenses-as-high-as-117-billion-cfo-says']]},
+{name:'Nike',date:'December 17',title:'Nike’s sales in China drop 29%',
+ text:'That was its steepest quarterly fall there on record. Total sales came in at about $11 billion, a little less than experts expected, and the stock fell more than 6% the next day.',
+ up:'Signs that China has stopped getting worse, or new products that sell well.',down:'Another weak quarter in China, or more lost sales in North America, where they fell 8%.',
+ watch:'Its next results, expected in late March.',
+ src:[['Yahoo Finance','https://finance.yahoo.com/markets/stocks/articles/nike-earnings-china-sales-fell-183225891.html'],['The Nation','https://www.nationthailand.com/news/world/40074797']]},
+{name:'Netflix',date:'December 17',title:'Netflix wins the U.S. rights to two men’s World Cups',
+ text:'It will stream every game of the 2030 and 2034 tournaments, in English and Spanish, on all of its plans. CNBC reports that Netflix is paying about $3.8 billion.',
+ up:'More subscribers and more ad money from live sports.',down:'Paying too much for big deals. The stock is already down about 31% since the end of 2025.',
+ watch:'Its next results on January 21.',
+ src:[['CNBC','https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html'],['Netflix','https://about.netflix.com/en/news/netflix-secures-fifa-world-cup-rights-2030-2034']]},
+{name:'Apple',date:'December 16',title:'Apple signs an $8.5 billion deal for U.S.-made memory chips',
+ text:'Micron will make the chips in Virginia for the part of Apple devices that connects to cell networks. Production starts in 2028, so the deal won’t ease today’s shortage of regular memory chips.',
+ up:'Strong holiday iPhone sales.',down:'Higher memory prices that make each device more expensive to build.',
+ watch:'Holiday results, expected in late January or early February.',
+ src:[['CNBC','https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html'],['MacRumors','https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/']]},
+{name:'Uber',date:'December 16',title:'Uber’s stock ends its longest losing streak ever',
+ text:'It had fallen nine days in a row. Investors worry that driverless cars from Waymo and Tesla will take Uber’s riders. Uber is adding driverless cars to its own app and expects to have more than 2,000 in 2027.',
+ up:'More driverless car companies finding riders through Uber’s app.',down:'Waymo and Tesla growing quickly with their own apps.',
+ watch:'Its next results, expected in early February.',
+ src:[['CNBC','https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html'],['Quartz','https://qz.com/uber-stock-snaps-losing-streak-robotaxi-pressure-121726']]},
+{name:'Boeing',date:'December 15',title:'Boeing hands over its first 737-7 after a long wait',
+ text:'Southwest Airlines received the first 737-7 jet on December 15 and plans to start flying passengers on it early next year. Boeing is still behind, though. November was its slowest month of 2026 for deliveries, and it has said it will miss its goal of delivering 500 of its 737 jets this year.',
+ up:'Building 737s faster, or more big orders from China after one for 50 jets in November.',down:'More factory delays, or lawsuits from investors over the missed goal.',
  watch:'December deliveries and yearly results, both due in January.',
- src:[['Quartz','https://qz.com/boeing-737-deliveries-monthly-low-year-end-push-120826'],['24/7 Wall St.','https://247wallst.com/investing/2026/12/09/boeing-stock-the-planemaker-is-having-its-best-delivery-year-since-2018-and-still-falling-short/']]}
+ src:[['Aviation Week','https://aviationweek.com/air-transport/aircraft-propulsion/boeing-delivers-long-anticipated-first-737-7-southwest-airlines'],['Quartz','https://qz.com/boeing-737-deliveries-monthly-low-year-end-push-120826']]},
+{name:'Costco',date:'December 10',title:'Costco’s profit jumps 26%, with some one-time help',
+ text:'Sales grew about 13% last quarter. Tax breaks and tariff refunds made the profit look bigger than usual. Without them, it grew about 14%.',
+ up:'More people paying for memberships. It now has 84.6 million paid members.',down:'Any letdown in sales. The stock costs a lot compared with what Costco earns.',
+ watch:'Its next results, expected in early March.',
+ src:[['24/7 Wall St.','https://247wallst.com/investing/2026/12/11/costcos-profit-just-jumped-26-and-the-stock-barely-moved-heres-why/'],['Motley Fool','https://www.fool.com/earnings/call-transcripts/2026/12/11/costco-cost-q1-2027-earnings-call-transcript/']]}
 ];
-$('firms').innerHTML=FIRMS.map(f=>`<article><p class="meta"><b>${f.name}</b> · ${f.date}</p><h3>${f.title}</h3><p>${f.text}</p><div class="ways"><div><b>Could push it up</b>${f.up}</div><div><b>Could push it down</b>${f.down}</div></div><p><b>Watch for:</b> ${f.watch}</p><p class="src">Sources: ${f.src.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join(', ')}</p></article>`).join('');
+// The filter buttons on the companies page. Every company belongs to one group.
+const KINDS={'Tech':['Nvidia','Google (Alphabet)','Apple','Microsoft','Meta (Facebook)','Amazon','AMD'],'Stores and food':['Walmart','Costco','Target','Home Depot','Nike','McDonald’s','Starbucks','Coca-Cola'],'Entertainment':['Netflix','Disney'],'Cars and planes':['Tesla','Ford','Uber','Boeing'],'Money':['JPMorgan Chase','Visa'],'Energy and health':['Exxon Mobil','Johnson & Johnson']};
+let kind='All';
+function firms(){const shown=k=>FIRMS.filter(f=>k==='All'||KINDS[k].includes(f.name));
+  $('kinds').innerHTML=['All',...Object.keys(KINDS).filter(k=>shown(k).length)].map(k=>`<button data-k="${k}" aria-pressed="${k===kind}">${k}</button>`).join('');
+  $('firms').innerHTML=shown(kind).map(f=>{const s=STOCKS.find(x=>x.name===f.name);return`<article><div class="who"><a href="#stocks" data-open="${s.sym}">${dot(s.sym,s.name)}<span><b>${s.name}</b><small>${s.sym}</small></span></a><p class="px">${money(s.price)}<small class="${tone(s)}">${day1(s)}</small></p></div><p class="meta">${f.date}</p><h3>${f.title}</h3><p>${f.text}</p><div class="ways"><div><b>Could push it up</b>${f.up}</div><div><b>Could push it down</b>${f.down}</div></div><p><b>Watch for:</b> ${f.watch}</p><p class="src">Sources: ${f.src.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join(', ')}</p></article>`}).join('');
+  $('cdate').textContent=`Prices are from the close on ${CLOSED}. Press a company’s name to open its stock.`}
 const WEEK=[['Wed, Dec 30','Fed meeting notes','2 p.m. Eastern. Shows how many officials want more rate increases.'],['Thu, Dec 31','Weekly unemployment claims','8:30 a.m. Eastern. An early sign of layoffs.'],['Fri, Jan 1','U.S. markets closed','New Year’s Day.'],['Around Jan 2','Tesla deliveries','Shows whether it had a record year.'],['Fri, Jan 8','December jobs report','Shows whether November’s hiring stall continued.'],['Wed, Jan 13','December inflation report','The next reading on prices.']];
 const WORDS=[['Inflation','How fast prices are rising overall. At 3.7%, something that cost $100 last year costs about $103.70 now.'],['The Fed','The Federal Reserve, America’s central bank. It raises interest rates to slow inflation and cuts them to help the economy.'],['GDP','The value of everything the country produces. When it grows, the economy is growing.'],['S&P 500','A group of about 500 large U.S. companies. People use it as a quick read on the stock market.'],['Recession','A broad drop in economic activity that lasts more than a few months.']];
 $('week').innerHTML=WEEK.map(w=>`<div class="wk"><dt>${w[0]}</dt><dd><b>${w[1]}</b><span>${w[2]}</span></dd></div>`).join('');
@@ -254,26 +413,41 @@ $('gloss').innerHTML=WORDS.map(w=>`<div class="word"><dt>${w[0]}</dt><dd>${w[1]}
 
 const TOPICS=['All',...new Set(STORIES.map(s=>s.topic))];
 const get=k=>{try{return localStorage.getItem('plain-'+k)}catch{return null}},put=(k,v)=>{try{localStorage.setItem('plain-'+k,v)}catch{}};
-let topic='All',loan=300000,amt=1000,sym='NVDA',mine=[],only='all',live=null;
+let topic='All',loan=300000,amt=1000,sym='AAPL',mine=[],only='all',live=null;
 $('chips').innerHTML=TOPICS.map(t=>`<button data-t="${t}">${t}</button>`).join('');
 function stories(){
   for(const b of $('chips').children)b.setAttribute('aria-pressed',b.dataset.t===topic);
-  $('list').innerHTML=STORIES.filter(s=>topic==='All'||s.topic===topic).map((s,i)=>`<article class="${i?'':'first'}"><p class="meta"><b>${s.topic}</b> · ${s.date}</p><h3>${s.title}</h3>${s.moves?`<div class="moves">${s.moves.map(m=>`<div><span class="big">${m[0]}</span>${m[1]}</div>`).join('')}</div>`:''}<p>${s.text}</p><p class="you"><b>What it means for you:</b> ${s.you}</p><p class="src">Sources: ${s.src.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join(', ')}</p></article>`).join('')}
+  $('list').innerHTML=STORIES.filter(s=>topic==='All'||s.topic===topic).map(card).join('')}
+$('top3').innerHTML=STORIES.slice(0,3).map(card).join('');
+const commas=n=>n.toLocaleString('en-US');
 const pay=(L,r)=>{const m=r/1200;return L*m/(1-(1+m)**-360)},usd=n=>'$'+Math.round(n).toLocaleString('en-US');
 function math(){const a=pay(loan,6.18),b=pay(loan,7.21);$('p0').textContent=usd(a);$('p1').textContent=usd(b);$('b0').style.width=a/b*100+'%';$('b1').style.width='100%';$('diff').textContent=`${usd(b-a)} more every month`}
 function worth(){const now=BTC.at(-1)[1],rows=BTC.slice(0,-1).map(b=>[b[0],amt*now/b[1]]),top=Math.max(amt,...rows.map(x=>x[1]));
   $('worth').innerHTML=[['What you put in',amt],...rows].map((x,i)=>`<div class="pay ${i?'now':''}"><span>${x[0]}<b>${usd(x[1])}</b></span><i style="width:${x[1]/top*100}%"></i></div>`).join('')}
 $('amt').oninput=e=>{const v=+e.target.value;if(v>0){amt=Math.min(v,1e9);put('amt',amt);worth()}};
-const money=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}),move=c=>c==null?'':(c<0?'−':'+')+Math.abs(c).toFixed(1)+'%';
-function rows(){const q=$('find').value.trim().toLowerCase(),a=STOCKS.filter(s=>(only==='all'||mine.includes(s.sym))&&(s.name+' '+s.sym).toLowerCase().includes(q));
+const money=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}),move=c=>c==null?'':(c<0?'−':'+')+Math.abs(c).toFixed(1)+'%',tone=s=>s.chg<0?'dn':s.chg?'up':'',shortday=d=>d.replace(/^\w+, (\w{3})\w*/,'$1'),day1=s=>s.on===CLOSED?move(s.chg):s.on;
+const bare=t=>t.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]/g,'');
+function rows(){const q=bare($('find').value),a=STOCKS.filter(s=>(only==='all'||mine.includes(s.sym))&&(bare(s.name).includes(q)||bare(s.sym).includes(q)));
   for(const b of $('lists').children)b.setAttribute('aria-pressed',b.dataset.l===only);
-  $('rows').innerHTML=a.map(s=>`<div class="row ${s.sym===sym?'on':''}"><button data-star="${s.sym}" aria-pressed="${mine.includes(s.sym)}" aria-label="Keep ${s.name} in my list"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L12 17.2l-5.6 3.1 1.2-6.3L3 9.6l6.3-.8z"/></svg></button><button class="pick" data-sym="${s.sym}" aria-current="${s.sym===sym}"><span>${s.name}<small>${s.sym}</small></span>${live?'':`<span>${money(s.price)}<small class="${s.chg<0?'dn':s.chg?'up':''}">${move(s.chg)}</small></span>`}</button></div>`).join('')||`<p style="padding:18px 0">${only==='mine'&&!mine.length?'Your list is empty. Tap the star next to a company to add it.':'No match. This page has '+STOCKS.length+' companies so far.'}</p>`}
+  $('rows').innerHTML=a.map(s=>`<div class="row ${s.sym===sym?'on':''}"><button data-star="${s.sym}" aria-pressed="${mine.includes(s.sym)}" aria-label="Keep ${s.name} in my list"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L12 17.2l-5.6 3.1 1.2-6.3L3 9.6l6.3-.8z"/></svg></button><button class="pick" data-sym="${s.sym}" aria-current="${s.sym===sym}">${dot(s.sym,s.name)}<span><b>${s.name}</b><small>${s.sym}</small></span>${live?'':`<span class="p"><b>${money(s.price)}</b><small class="${tone(s)}">${day1(s)}</small></span>`}</button></div>`).join('')||`<p style="padding:18px">${only==='mine'&&!mine.length?'Your list is empty. Tap the star next to a company to add it.':'No match. This page has '+STOCKS.length+' companies so far.'}</p>`}
 function pane(){const s=STOCKS.find(x=>x.sym===sym),f=FIRMS.find(x=>x.name===s.name);
-  $('pname').textContent=`${s.name} (${s.sym})`;$('pprice').textContent=money(s.price);
-  $('pchg').innerHTML=`${s.chg==null?'':`<b class="${s.chg<0?'dn':'up'}">${s.chg<0?'Down':'Up'} ${Math.abs(s.chg).toFixed(1)}% that day.</b> `}Closing price, ${CLOSED}.`;
+  $('pdot').innerHTML=dot(s.sym,s.name);$('pname').innerHTML=`${s.name} <span>(${s.sym})</span>`;$('cmp').textContent=`Compare ${s.name} with another company`;$('pprice').textContent=money(s.price);
+  $('pchg').innerHTML=`${s.chg==null?'':!s.chg?'<b>Almost no change that day.</b> ':`<b class="${s.chg<0?'dn':'up'}">${s.chg<0?'Down':'Up'} ${Math.abs(s.chg).toFixed(1)}% that day.</b> `}Closing price, ${s.on}.`;
   $('pnews').innerHTML=f?`<h3>${f.title}</h3><p class="meta">${f.date}</p><p style="margin:8px 0 14px">${f.text}</p><div class="ways"><div><b>Could push it up</b>${f.up}</div><div><b>Could push it down</b>${f.down}</div></div>`:`<p class="meta">No recent ${s.name} story on this site yet.</p>`;
-  $('live').hidden=!live;if(live){backup(s);chart($('live'),s)}}
-function backup(s){$('pprice').hidden=true;$('pchg').textContent=`If the chart is empty, the last closing price was ${money(s.price)} on ${CLOSED}.`}
+  const was=PAST[sym][0],yr=(s.price/was-1)*100;
+  $('stats').innerHTML=[['Change on '+shortday(s.on),s.chg==null?'Not confirmed':move(s.chg),tone(s)],['Since 2025 ended',move(yr),yr<0?'dn':'up'],['Price when 2025 ended',money(was)],['Whole company is worth','About '+big(s.price*PAST[sym][1])]].map(x=>`<div><dt>${x[0]}</dt><dd class="${x[2]||''}">${x[1]}</dd></div>`).join('');
+  $('year').hidden=!!live;levels();$('live').hidden=!live;if(live){backup(s);chart($('live'),s)}}
+// Two price levels, end of 2025 and now, with the gap between them filled in. We don't have the path in between.
+function levels(){const box=$('lvl'),s=STOCKS.find(x=>x.sym===sym),was=PAST[sym][0],now=s.price,up=now>=was,W=box.clientWidth,H=box.clientHeight,R=78,B=26,w=W-R,on=shortday(s.on);
+  box.setAttribute('aria-label',`${s.name} ended 2025 at ${money(was)} and closed at ${money(now)} on ${s.on}.`);if(!W)return;
+  const d=Math.max(Math.abs(now-was),now*.08),mid=(now+was)/2,lo=mid-d*.95,hi=mid+d*.95,Y=v=>10+(H-B-20)*(1-(v-lo)/(hi-lo)),x0=Math.max(w*.1,38),x1=w*.86,y0=Y(was),y1=Y(now),a=Math.min(y0,y1),h=Math.abs(y0-y1),c=(a+h/2),txt=h>64?c:a-26,far=Math.abs(y0-y1)<24?(up?12:-12):0;
+  box.innerHTML=`<svg aria-hidden="true" style="--c:var(--${up?'up':'dn'})">`+scale(lo,hi,H>300?7:5).map(v=>`<line class="gl" x1="0" x2="${w}" y1="${Y(v)}" y2="${Y(v)}"/>${Math.min(Math.abs(Y(v)-y0-far),Math.abs(Y(v)-y1+far))>18?`<text class="ax" x="${w+8}" y="${Y(v)+4}">${money(v)}</text>`:''}`).join('')
+    +[[x0,'End of 2025'],[x1,on]].map(m=>`<line class="gl" x1="${m[0]}" x2="${m[0]}" y1="0" y2="${H-B}"/><text class="ax" x="${m[0]}" y="${H-7}" text-anchor="middle">${m[1]}</text>`).join('')
+    +`<rect x="${x0}" y="${a}" width="${x1-x0}" height="${Math.max(h,1)}" fill="var(--c)" opacity=".16"/><line class="ln dash" style="--c:var(--dim);stroke-width:1.5" x1="${x0}" x2="${w}" y1="${y0}" y2="${y0}"/><line class="ln" x1="${x0}" x2="${w}" y1="${y1}" y2="${y1}"/>`
+    +`<text x="${(x0+x1)/2}" y="${txt+2}" text-anchor="middle" style="font:700 26px Figtree,Inter,sans-serif;fill:var(--c)">${move((now/was-1)*100)}</text><text class="ax" style="font-size:13px" x="${(x0+x1)/2}" y="${txt+20}" text-anchor="middle">${up?'Up':'Down'} ${money(Math.abs(now-was))} a share</text>`
+    +`<g style="--c:var(--dim)">${tagAt(w+2,y0+far,R-2,money(was))}</g>${tagAt(w+2,y1-far,R-2,money(now))}</svg>`}
+PLOTS.lvl=()=>levels();seen.observe($('lvl'));
+function backup(s){$('pprice').hidden=true;$('pchg').textContent=`If the chart is empty, the closing price on ${s.on} was ${money(s.price)}.`}
 function status(){$('state').textContent=live?'Prices from TradingView, updating through the day with a short delay.':`Closing prices from ${CLOSED}. Prices that update through the day are not on yet.`}
 // Live prices come from TradingView's free website widget. Where a host blocks it, the closing prices above stay.
 function chart(box,s,ok,no){const w=document.createElement('div'),i=document.createElement('div'),j=document.createElement('script');w.className='tradingview-widget-container';w.style.height='100%';i.className='tradingview-widget-container__widget';i.style.height='100%';
@@ -281,19 +455,78 @@ function chart(box,s,ok,no){const w=document.createElement('div'),i=document.cre
   j.async=true;j.src='https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js';j.onload=ok||null;j.onerror=no||null;
   j.textContent=JSON.stringify({symbols:[[s.name,s.ex+':'+s.sym+'|1D']],colorTheme:dark?'dark':'light',width:'100%',height:'100%',autosize:true,locale:'en',chartType:'area',isTransparent:true,dateRanges:['1d|1','1m|30','12m|1D','60m|1W']});
   w.append(i,j);box.replaceChildren(w)}
-function golive(){if(live!==null)return;live=false;const box=$('live');box.hidden=false;chart(box,STOCKS.find(x=>x.sym===sym),()=>{live=true;backup(STOCKS.find(x=>x.sym===sym));rows();status()},()=>{box.hidden=true;box.replaceChildren()})}
+function golive(){if(live!==null)return;live=false;const box=$('live'),first=sym;box.hidden=false;chart(box,STOCKS.find(x=>x.sym===sym),()=>{live=true;$('year').hidden=true;if(sym===first)backup(STOCKS.find(x=>x.sym===sym));else pane();rows();status()},()=>{box.hidden=true;box.replaceChildren()})}
+function tape(){const a=STOCKS.filter(s=>s.chg&&s.on===CLOSED).sort((x,y)=>Math.abs(y.chg)-Math.abs(x.chg)).slice(0,10);
+  $('tape').innerHTML=`<p>Biggest moves<small>${CLOSED}</small></p>`+a.map(s=>`<a href="#stocks" data-open="${s.sym}">${dot(s.sym,s.name)}<span>${s.name}<small>${money(s.price)} <b class="${tone(s)}">${move(s.chg)}</b></small></span></a>`).join('')}
+$('change').onclick=()=>$('find').closest('.panel').scrollIntoView();
+addEventListener('click',e=>{const k=e.target.closest?.('a[data-open]')?.dataset.open;if(k)pick(k)});
 $('find').oninput=rows;
 $('lists').onclick=e=>{const l=e.target.dataset.l;if(l){only=l;rows()}};
 $('rows').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.star;
-  if(k){mine=mine.includes(k)?mine.filter(x=>x!==k):[...mine,k];put('mine',mine.join())}else{sym=b.dataset.sym;pane();if(innerWidth<800)$('pane').scrollIntoView({block:'start'})}
-  rows();$('rows').querySelector(k?`[data-star="${k}"]`:`[data-sym="${sym}"]`)?.focus({preventScroll:true})};
-function route(){const h=location.hash.slice(1),v=h==='crypto'||h==='stocks'?h:'home';for(const i of['home','crypto','stocks'])$(i).hidden=i!==v;if(v==='stocks')golive();if(v!=='home'||h==='home')scrollTo(0,0);else if(h)$(h)?.scrollIntoView()}
+  if(k){mine=mine.includes(k)?mine.filter(x=>x!==k):[...mine,k];put('mine',mine.join())}else return pick(b.dataset.sym,true);
+  rows();$('rows').querySelector(`[data-star="${k}"]`)?.focus({preventScroll:true})};
+function pick(k,fromList){sym=k;$('tmsg').textContent='';pane();rows();ticket();if(!fromList||innerWidth<1000||$('pname').getBoundingClientRect().top<0)$('pane').scrollIntoView({block:'start'});if(fromList)$('rows').querySelector(`[data-sym="${sym}"]`)?.focus({preventScroll:true})}
+function route(){const h=location.hash.slice(1),v=VIEWS.includes(h)?h:h==='compare'?'stocks':'home';for(const i of VIEWS)$(i).hidden=i!==v;$('tape').hidden=v==='stocks';for(const a of document.querySelectorAll('nav div a'))a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(v==='stocks')golive();if(VIEWS.includes(h))scrollTo(0,0);else if(h)$(h)?.scrollIntoView()}
 addEventListener('hashchange',route);
+$('kinds').onclick=e=>{const k=e.target.dataset.k;if(k){kind=k;put('kind',k);firms();$('kinds').querySelector('[aria-pressed=true]').focus({preventScroll:true})}};
 $('chips').onclick=e=>{const t=e.target.dataset.t;if(t){topic=t;put('topic',t);stories()}};
-$('slide').oninput=e=>{loan=+e.target.value;$('loan').value=loan;put('loan',loan);math()};
-$('loan').oninput=e=>{const v=+e.target.value;if(v>0){loan=Math.min(v,1e8);$('slide').value=loan;put('loan',loan);math()}};
-const hot=window.claude?.hot;hot?.snapshot?.(()=>({topic,loan,amt,sym,mine,only}));
-function start(d){const t=d?.topic||get('topic'),l=+(d?.loan||get('loan'));if(TOPICS.includes(t))topic=t;if(l>0)loan=l;$('loan').value=$('slide').value=loan;$('loan').value=loan;const a=+(d?.amt||get('amt'));if(a>0)amt=a;$('amt').value=amt;const ok=x=>STOCKS.some(s=>s.sym===x);mine=(d?.mine||(get('mine')||'').split(',')).filter(ok);if(ok(d?.sym))sym=d.sym;if(d?.only==='mine')only='mine';rows();pane();status();stories();math();worth();route()}
+$('slide').oninput=e=>{loan=+e.target.value;$('loan').value=commas(loan);put('loan',loan);math()};
+// Adds commas while typing and keeps the cursor next to the same digit. Gives back the number.
+const digits=x=>x.replace(/\..*/,'').replace(/\D/g,'');
+function typed(e,max){const t=e.target,d=digits(t.value),v=Math.min(+d,max);let left=digits(t.value.slice(0,t.selectionStart)).length-(d.length-(d?String(+d).length:0)),i=0;
+  t.value=d?commas(v):'';while(left>0&&i<t.value.length)if(t.value[i++]!==',')left--;if(e.inputType==='deleteContentForward'&&t.value[i]===',')i++;t.setSelectionRange(i,i);return v}
+$('loan').oninput=e=>{const v=typed(e,1e8);if(v>0){loan=v;$('slide').value=loan;put('loan',loan);math()}};
+
+// Practice with fake money. Uses the closing prices in STOCKS and is saved only in this browser.
+// Never take a company out of STOCKS without a reason: people may own it here.
+const START=10000,cents=n=>Math.round(n*100)/100,known=k=>STOCKS.some(s=>s.sym===k),cur=()=>STOCKS.find(x=>x.sym===sym);
+let fake={cash:START,own:{},log:[]},kept=true;
+function load(j){try{const f=typeof j==='string'?JSON.parse(j):j;if(!f||!(f.cash>=0))return false;let cash=+f.cash;const own={};
+  for(const[k,h]of Object.entries(f.own||{}))if(h?.n>0){if(known(k))own[k]={n:+h.n,paid:+h.paid||0};else cash=cents(cash+(+h.paid||0))}
+  fake={cash,own,log:(f.log||[]).filter(l=>known(l?.s)&&l.a>0&&l.p>0).map(l=>({d:String(l.d).replace(/[<&]/g,''),k:l.k==='sell'?'sell':'buy',s:l.s,a:+l.a,p:+l.p}))};return true}catch{return false}}
+function save(){const j=JSON.stringify(fake);put('fake',j);kept=get('fake')===j}
+const gain=(g,base,end)=>Math.abs(g)<.005?'No change yet':`<b class="${g<0?'dn':'up'}">${g<0?'Down':'Up'} ${money(Math.abs(g))} (${Math.abs(g/base*100).toFixed(2)}%)</b>${end||''}`;
+const worthOf=k=>fake.own[k]?cents(fake.own[k].n*STOCKS.find(s=>s.sym===k).price):0;
+function practice(){const a=Object.keys(fake.own).map(k=>({s:STOCKS.find(x=>x.sym===k),h:fake.own[k],v:worthOf(k)})).sort((x,y)=>y.v-x.v),total=cents(fake.cash+a.reduce((t,x)=>t+x.v,0)),w=v=>total?v/total*100:0;
+  $('ftotal').textContent=money(total);$('fchg').innerHTML=a.length||fake.log.length?gain(total-START,START,` since you started with ${usd(START)}`):'This isn’t real money, so you can’t lose anything.';
+  $('fown').innerHTML=a.map(x=>`<button class="hold" data-sym="${x.s.sym}"><span><b>${x.s.name}</b><b>${money(x.v)}</b></span><small>${x.h.n.toFixed(2)} shares. ${gain(x.v-x.h.paid,x.h.paid)}</small><i style="width:${w(x.v)}%"></i></button>`).join('')+`<div class="hold cash"><span><b>Fake cash</b><b>${money(fake.cash)}</b></span><i style="width:${w(fake.cash)}%"></i></div>`;
+  $('fhint').hidden=!!a.length||!!fake.log.length;$('fpast').hidden=!fake.log.length;
+  $('flog').innerHTML=fake.log.map(l=>`<li>${l.d}: ${l.k==='buy'?'Bought':'Sold'} ${money(l.a)} of ${STOCKS.find(s=>s.sym===l.s).name} at ${money(l.p)} a share</li>`).join('');
+  $('fnote').textContent=`Uses closing prices from ${CLOSED}${STOCKS.some(s=>s.on!==CLOSED)?' (a few are older)':''}, so it changes after new closing prices are added. Leaves out dividends, fees and taxes. `+(kept?'Saved only in this browser. Clearing your browser data erases it.':'This browser isn’t saving it, so it will be gone when you leave.');
+  restart(false);ticket()}
+function ticket(){const s=cur(),v=worthOf(sym);$('tname').textContent=`Practice buying ${s.name}`;$('tnow').textContent=`${money(s.price)} a share, the closing price from ${s.on}. ${v?`You own ${money(v)}.`:'You don’t own any yet.'} Fake cash left: ${money(fake.cash)}.`;$('sell').hidden=$('sellall').hidden=!v}
+function restart(ask){$('fend').innerHTML=!fake.log.length?'':ask?'<b>Erase your trades and go back to $10,000?</b><button data-r="yes">Yes, start over</button><button data-r="no">Keep going</button>':'<button data-r="ask">Start over</button>'}
+function trade(kind,all){const s=cur(),h=fake.own[sym],v=worthOf(sym),a=all?v:+digits($('tamt').value),say=t=>{$('tmsg').textContent=t};
+  if(!(a>0))return say('Type an amount first.');
+  if(kind==='buy'){if(a>fake.cash)return say(`That’s more than your fake cash. You have ${money(fake.cash)} left.`);
+    fake.own[sym]={n:(h?.n||0)+a/s.price,paid:cents((h?.paid||0)+a)};fake.cash=cents(fake.cash-a)}
+  else{if(a>v)return say(`You own ${money(v)} of ${s.name}. Press Sell all to sell everything.`);
+    const left=(v-a)/v;if(v-a<.01)delete fake.own[sym];else fake.own[sym]={n:h.n*left,paid:cents(h.paid*left)};fake.cash=cents(fake.cash+a)}
+  fake.log=[{d:new Date().toLocaleDateString('en-US',{month:'short',day:'numeric'}),k:kind,s:sym,a,p:s.price},...fake.log].slice(0,50);save();practice();
+  say(`${kind==='buy'?'Bought':'Sold'} ${money(a)} of ${s.name}. You have ${money(fake.cash)} in fake cash.`);if($('sell').hidden)$('buy').focus({preventScroll:true})}
+// Compare two companies
+let pair=['AAPL','NVDA'];
+const big=b=>b>=1000?`$${(b/1000).toFixed(1)} trillion`:`$${b>=100?Math.round(b/10)*10:Math.round(b)} billion`;
+function compare(){for(const[i,id]of[[0,'ca'],[1,'cb']])$(id).innerHTML=STOCKS.map(s=>`<option value="${s.sym}"${s.sym===pair[i]?' selected':''}>${s.name}</option>`).join('');
+  const[a,b]=pair.map(k=>{const s=STOCKS.find(x=>x.sym===k),[was,n]=PAST[k];return{...s,grew:1000*s.price/was,size:s.price*n,f:FIRMS.find(x=>x.name===s.name)}}),up=a.grew>=b.grew?a:b,lo=up===a?b:a,L=a.size>=b.size?a:b,S=L===a?b:a,times=L.size/S.size;
+  const bar=(c,name,val,w)=>`<div class="pay ${c}"><span>${name}<b>${val}</b></span><i style="width:${w}%"></i></div>`,top=Math.max(1000,a.grew,b.grew);
+  const side=(c,x)=>`<div class="side ${c}"><h4>${dot(x.sym,x.name)}${x.name}</h4><p><span class="big">${money(x.price)}</span>for one share, ${x.on}</p>${x.f?`<p><b>${x.f.title}</b> <span class="meta">${x.f.date}</span></p><div class="ways"><div><b>Could push it up</b>${x.f.up}</div><div><b>Could push it down</b>${x.f.down}</div></div>`:`<p class="meta">No recent ${x.name} story on this site yet.</p>`}<button type="button" data-open="${x.sym}">Open ${x.name}</button></div>`;
+  $('vs').innerHTML=`<div><h3>${up.grew-lo.grew<10?`${a.name} and ${b.name} did about the same`:`${up.name} has done better since 2025 ended`}</h3><p>${usd(1000)} of ${up.name} stock bought at the end of 2025 would be worth about ${usd(up.grew)} now. The same amount in ${lo.name} would be worth about ${usd(lo.grew)}.</p></div>
+  <div class="duo"><div><h4>What ${usd(1000)} would be worth now</h4>${bar('','What you put in',usd(1000),1000/top*100)}${bar('a',a.name,usd(a.grew),a.grew/top*100)}${bar('b',b.name,usd(b.grew),b.grew/top*100)}</div>
+  <div><h4>What the whole company is worth</h4>${bar('a',a.name,'About '+big(a.size),a.size/L.size*100)}${bar('b',b.name,'About '+big(b.size),b.size/L.size*100)}<p>${times<1.1?'They are about the same size.':`${L.name} is about ${times<10?times.toFixed(1):commas(Math.round(times))} times the size of ${S.name}.`}${S.price>L.price?` One share of ${S.name} costs more, but that doesn’t make it a bigger company.`:''}</p></div></div>
+  <div class="duo">${side('a',a)}${side('b',b)}</div><p class="meta">Uses closing prices and leaves out dividends. Company sizes are rounded. How a stock did in the past doesn’t tell you what it will do next.</p>`}
+function setpair(i,k){if(!known(k))return;if(pair[1-i]===k)pair[1-i]=pair[i];pair[i]=k;put('pair',pair.join());compare()}
+$('ca').onchange=e=>{setpair(0,e.target.value);$('ca').focus({preventScroll:true})};$('cb').onchange=e=>{setpair(1,e.target.value);$('cb').focus({preventScroll:true})};
+$('cmp').onclick=()=>{setpair(0,sym);$('compare').scrollIntoView();$('cb').focus({preventScroll:true})};
+$('vs').onclick=e=>{const k=e.target.dataset.open;if(k)pick(k)};
+$('trade').onsubmit=e=>{e.preventDefault();trade('buy')};$('sell').onclick=()=>trade('sell');$('sellall').onclick=()=>trade('sell',true);
+$('tamt').oninput=e=>{typed(e,1e8);$('tmsg').textContent=''};
+$('trade').addEventListener('click',e=>{const a=e.target.dataset.a;if(a){$('tamt').value=commas(+a);$('tmsg').textContent=''}});
+$('fown').onclick=e=>{const b=e.target.closest('button');if(b)pick(b.dataset.sym)};
+$('fend').onclick=e=>{const k=e.target.dataset.r;if(!k)return;if(k==='yes'){fake={cash:START,own:{},log:[]};save();practice();$('tmsg').textContent=''}else restart(k==='ask');$('fend').querySelector('button:last-child')?.focus({preventScroll:true})};
+addEventListener('storage',e=>{if(e.key==='plain-fake'&&load(e.newValue))practice()});
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({topic,kind,loan,amt,sym,mine,only,fake,pair,tamt:$('tamt').value}));
+function start(d){const t=d?.topic||get('topic'),l=+(d?.loan||get('loan'));if(TOPICS.includes(t))topic=t;const c=d?.kind||get('kind');if(KINDS[c])kind=c;if(l>0)loan=l;$('slide').value=loan;$('loan').value=commas(loan);const a=+(d?.amt||get('amt'));if(a>0)amt=a;$('amt').value=amt;const ok=x=>STOCKS.some(s=>s.sym===x);mine=(d?.mine||(get('mine')||'').split(',')).filter(ok);if(ok(d?.sym))sym=d.sym;if(d?.only==='mine')only='mine';if(!load(get('fake')))load(d?.fake);if(d?.tamt)$('tamt').value=d.tamt;const two=(d?.pair||(get('pair')||'').split(',')).filter(known);if(two.length===2&&two[0]!==two[1])pair=two;save();rows();pane();practice();compare();status();stories();firms();tape();math();worth();route()}
 hot?.ready?hot.ready(start):start(hot?.data);
 }
 </script></body></html>
