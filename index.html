@@ -55,11 +55,11 @@ article{border:1px solid var(--rule);border-radius:12px;padding:20px;display:fle
 .intro{margin:10px 0 22px;max-width:70ch;color:var(--dim);font-size:17px}#cways{gap:16px}#cways div{border:1px solid var(--rule);border-radius:12px;padding:18px;font-size:16px}
 /* Stocks page: chart on the left, list and buying on the right */
 .app{padding-top:16px}.apphead{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-bottom:14px}.apphead h1{font-size:24px}.state{font-size:14px;color:var(--dim)}
-.desk,.desk>div{display:grid;gap:16px;align-content:start}@media(max-width:999px){.desk>div{display:contents}#trade{order:1}#pnews{order:2}.watch{order:3}}@media(min-width:1000px){.desk{grid-template-columns:minmax(0,1fr) 370px}}
+.desk,.desk>div{display:grid;gap:16px;align-content:start}@media(max-width:999px){.desk>div{display:contents}#trade{order:1}#pnews,#about{order:2}.watch{order:3}}@media(min-width:1000px){.desk{grid-template-columns:minmax(0,1fr) 370px}}
 #pane{display:grid;gap:12px}.sym{display:flex;align-items:center;gap:14px}.sym .dot{width:44px;height:44px;font-size:20px}.sym h2{font-size:clamp(22px,2.6vw,28px)}.sym h2{flex:1}.sym h2 span{font-weight:500;color:var(--dim)}@media(min-width:1000px){#change{display:none}}
 .quote{font-size:clamp(36px,5vw,48px);line-height:1.05;font-variant-numeric:tabular-nums}#live{height:clamp(380px,46vw,560px);color-scheme:light}#lvl{height:clamp(240px,30vw,400px)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin:0;border-top:1px solid var(--rule);padding-top:14px}.stats dt{font-weight:400;font-size:14px;color:var(--dim)}.stats dd{font-weight:600;font-size:17px;font-variant-numeric:tabular-nums}#cmp{justify-self:start}
-#pnews{display:grid;gap:10px}#pnews h3{font-size:22px}
+#pnews{display:grid;gap:10px}#pnews h3,#about h3{font-size:22px}#prof{height:300px;margin:6px -12px 0;color-scheme:light}#trade.off>:not(#tname,#tnow){display:none}#pchg .btn{margin-top:12px}.rowh{padding:12px 18px 8px;font-weight:600;font-size:14px;color:var(--dim);border-bottom:1px solid var(--grid)}
 .watch input{margin:6px 0 10px}#rows{margin:12px -18px -18px;border-top:1px solid var(--rule)}@media(min-width:1000px){#rows{max-height:458px;overflow-y:auto;scrollbar-width:thin}}
 .row{display:grid;grid-template-columns:44px minmax(0,1fr);border-bottom:1px solid var(--grid)}.row:hover{background:var(--soft)}.row.on{background:light-dark(#e7eeff,#22304f)}.row:last-child{border:0}.row button{border:0;border-radius:0;background:none;padding:0}
 .row svg{width:18px;height:18px;fill:none;stroke:var(--dim);stroke-width:1.8;vertical-align:middle}.row [aria-pressed=true] svg{fill:#f7a21a;stroke:#f7a21a}
@@ -130,11 +130,11 @@ footer.band{border-top:1px solid var(--rule);color:var(--dim);font-size:14px}foo
 <main>
 <section class="band app"><div class="in wide"><div class="apphead"><h1>Stock prices</h1><p id="state" class="state" role="status"></p></div>
 <div class="desk"><div>
-<div class="panel" id="pane"><div class="sym"><span id="pdot"></span><h2 id="pname"></h2><button type="button" id="change">All stocks</button></div><div id="live" hidden></div><div id="closed"><p class="quote" id="pprice"></p><p id="pchg"></p></div>
+<div class="panel" id="pane"><div class="sym"><span id="pdot"></span><h2 id="pname"></h2><button type="button" id="change">Search</button></div><div id="live" hidden></div><div id="closed"><p class="quote" id="pprice"></p><p id="pchg"></p></div>
 <figure id="year"><div class="plot" id="lvl" role="img"></div><figcaption class="note">Shows where the price ended 2025 and where it is now, not the ups and downs in between.</figcaption></figure>
 <dl class="stats" id="stats"></dl><button type="button" id="cmp"></button></div>
-<div class="panel" id="pnews"></div></div>
-<div><div class="panel watch"><label for="find">Find a company</label><input type="search" id="find" placeholder="Name or symbol, like AAPL" autocomplete="off"><div class="chips pills" id="lists" role="group" aria-label="Which companies to show"><button data-l="all">All companies</button><button data-l="mine">My list</button></div><div id="rows"></div></div>
+<div class="panel" id="pnews"></div><div class="panel" id="about" hidden><h3 id="aname"></h3><div id="prof"></div></div></div>
+<div><div class="panel watch"><label for="find">Search any company</label><input type="search" id="find" placeholder="Name or symbol, like Pepsi or PEP" autocomplete="off" enterkeyhint="search"><div class="chips pills" id="lists" role="group" aria-label="Which companies to show"><button data-l="all">Big companies</button><button data-l="mine">My list</button></div><div id="rows"></div></div>
 <form class="panel" id="trade"><h3 id="tname"></h3><p id="tnow"></p><label for="tamt">Amount in fake dollars</label><div class="chips"><input type="text" id="tamt" value="500" inputmode="numeric" autocomplete="off"><button type="button" data-a="100">$100</button><button type="button" data-a="500">$500</button><button type="button" data-a="1000">$1,000</button></div><div class="chips acts"><button class="go" id="buy">Buy</button><button type="button" class="sell" id="sell">Sell</button><button type="button" class="sell" id="sellall">Sell all</button></div><p id="tmsg" role="status"></p></form></div></div></div></section>
 <section class="band" aria-labelledby="fh"><div class="in wide duo2"><div><h2 id="fh">Your fake money</h2><p class="quote" id="ftotal"></p><p id="fchg"></p><p class="note" id="fnote"></p></div>
 <div><div id="fown"></div><p id="fhint" style="margin-top:12px">You haven’t bought anything yet. Pick a company from the list, type an amount and press Buy.</p><details id="fpast"><summary>Your trades</summary><ol id="flog"></ol></details><div id="fend"></div></div></div></section>
@@ -149,7 +149,7 @@ const MENU=[['stories','Stories'],['companies','Companies'],['stocks','Stocks'],
 document.querySelector('nav').innerHTML=`<a class="logo" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#2962ff"/><path d="M7 25V17h4v8zM14 25V12h4v13zM21 25V7h4v18z" fill="#fff"/></svg>Plain Economy</a><div>${MENU.map(m=>`<a href="#${m[0]}">${m[1]}</a>`).join('')}</div>`;
 // Round badge with a first letter. Companies and coins each keep one color.
 const HUE={NVDA:'#457a00',AAPL:'#5f6673',MSFT:'#0078d4',AMZN:'#b05f00',GOOGL:'#3b78e7',META:'#0866ff',TSLA:'#cc1f1f',WMT:'#0053e2',BA:'#2b56b0',XOM:'#d6202c',NFLX:'#b20710',DIS:'#1f4fd0',NKE:'#d95200',MCD:'#9a6b00',KO:'#d81e2a',SBUX:'#00754a',COST:'#c8102e',TGT:'#cc0000',HD:'#c94f00',JPM:'#7a5533',V:'#3340b5',F:'#1a5fa8',AMD:'#00806e',UBER:'#50555f',JNJ:'#c9203a',BTC:'#c06600',ETH:'#5b6fd6',XRP:'#4d5563',SOL:'#8a4fd8'};
-const dot=(k,name)=>`<span class="dot" style="--h:${HUE[k]||'#5f6673'}" aria-hidden="true">${name[0]}</span>`;
+const dot=(k,name)=>`<span class="dot" style="--h:${HUE[k]||['#3b6fb6','#7a5533','#00806e','#8a4fb8','#a8453a','#50666b'][(k.charCodeAt(0)+k.length*3+(k.charCodeAt(1)||0))%6]}" aria-hidden="true">${name[0]}</span>`;
 const card=(s,i)=>`<article class="${i?'':'first'}"><div class="c"><p class="meta">${s.topic?`<b>${s.topic}</b> · `:''}${s.date}</p><h3>${s.title}</h3>${s.moves?`<div class="moves">${s.moves.map(m=>`<div><span class="big ${/^[−-]/.test(m[0])?'dn':/[1-9]/.test(m[0])?'up':''}">${m[0]}</span>${m[1]}</div>`).join('')}</div>`:''}</div><div class="c"><p>${s.text}</p><p class="you"><b>What it means for you:</b> ${s.you}</p><p class="src">Sources: ${s.src.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join(', ')}</p></div></article>`;
 // Yearly inflation by month. null = no official number was published.
 const CPI=[['Jan',2.4],['Feb',2.4],['Mar',3.3],['Apr',3.8],['May',4.2],['Jun',3.5],['Jul',3.4],['Aug',3.4],['Sep',3.7],['Oct',null],['Nov',3.7]],GOAL=2;
@@ -432,18 +432,41 @@ function worth(){const now=BTC.at(-1)[1],rows=BTC.slice(0,-1).map(b=>[b[0],amt*n
 $('amt').oninput=e=>{const v=+e.target.value;if(v>0){amt=Math.min(v,1e9);put('amt',amt);worth()}};
 const money=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}),move=c=>c==null?'':(c<0?'−':'+')+Math.abs(c).toFixed(1)+'%',tone=s=>s.chg<0?'dn':s.chg?'up':'',shortday=d=>d.replace(/^\w+, (\w{3})\w*/,'$1'),day1=s=>s.on===CLOSED?move(s.chg):s.on;
 const bare=t=>t.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]/g,'');
-function rows(){const q=bare($('find').value),a=STOCKS.filter(s=>(only==='all'||mine.includes(s.sym))&&(bare(s.name).includes(q)||bare(s.sym).includes(q)));
-  for(const b of $('lists').children)b.setAttribute('aria-pressed',b.dataset.l===only);
-  $('rows').innerHTML=a.map(s=>`<div class="row ${s.sym===sym?'on':''}"><button data-star="${s.sym}" aria-pressed="${mine.includes(s.sym)}" aria-label="Keep ${s.name} in my list"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L12 17.2l-5.6 3.1 1.2-6.3L3 9.6l6.3-.8z"/></svg></button><button class="pick" data-sym="${s.sym}" aria-current="${s.sym===sym}">${dot(s.sym,s.name)}<span><b>${s.name}</b><small>${s.sym}</small></span>${live?'':`<span class="p"><b>${money(s.price)}</b><small class="${tone(s)}">${day1(s)}</small></span>`}</button></div>`).join('')||`<p style="padding:18px">${only==='mine'&&!mine.length?'Your list is empty. Tap the star next to a company to add it.':'No match. This page has '+STOCKS.length+' companies so far.'}</p>`}
-function pane(){const s=STOCKS.find(x=>x.sym===sym),f=FIRMS.find(x=>x.name===s.name);
-  $('pdot').innerHTML=dot(s.sym,s.name);$('pname').innerHTML=`${s.name} <span>(${s.sym})</span>`;$('cmp').textContent=`Compare ${s.name} with another company`;$('pprice').textContent=money(s.price);
+// Search any company. companies.json holds every company on the U.S. exchanges, biggest first: [symbol, exchange, name, well-known brands].
+// It is made by make_companies.py and only loaded when someone searches. The 25 in STOCKS are left out of it here, because the site knows more about them.
+let DIR=null,asked=null;
+const esc=t=>String(t).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`),okSym=k=>/^[A-Z]{1,5}(\.[A-Z])?$/.test(k),co=k=>STOCKS.find(s=>s.sym===k)||DIR?.get(k);
+const words=t=>' '+t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’'.]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const ready=(s)=>Object.assign(s,{key:bare(s.name),said:words(s.name+' '+(s.also||''))});
+const OWNS={META:'Instagram, WhatsApp',GOOGL:'YouTube, Android',MSFT:'Xbox, LinkedIn, Windows',AMZN:'Whole Foods, Twitch',DIS:'Marvel, Pixar, ESPN',KO:'Sprite, Fanta',WMT:'Sam’s Club',NKE:'Jordan',AAPL:'iPhone, Mac'};
+for(const s of STOCKS)ready(Object.assign(s,{also:OWNS[s.sym]}));
+function directory(){return asked??=fetch('companies.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{for(const x of a){const s=STOCKS.find(s=>s.sym===x[0]);if(s){s.full=bare(x[2]);s.said+=words(x[2])}}
+  DIR=new Map(a.filter(x=>okSym(x[0])&&!STOCKS.some(s=>s.sym===x[0])).map(([sym,ex,name,also])=>[sym,ready({sym,ex,name,also})]))}).catch(()=>{asked=null;DIR=false})}
+// How well a company fits what was typed: 0 is best, 9 is no match.
+function fit(s,q,w){const k=bare(s.sym);return k===q?0:s.key.startsWith(q)||s.full?.startsWith(q)?1:s.said.includes(w)?2:k.startsWith(q)?3:q.length>2&&s.key.includes(q)?4:9}
+function hits(list,q,w){return[...list].map((s,i)=>[fit(s,q,w),i,s]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).map(x=>x[2])}
+function results(){const t=$('find').value,w=words(t),q=bare(t);
+  if(!q)return[only==='all'?STOCKS:STOCKS.filter(s=>mine.includes(s.sym)),only==='all'?[]:mine.filter(k=>!known(k)).map(co).filter(Boolean),false];
+  let a=hits(STOCKS,q,w),b=DIR?hits(DIR.values(),q,w):[];
+  if(!a.length&&!b.length){const short=t.trim().replace(/[\s,]+(inc|corp|corporation|company|co|ltd|limited|plc)\.?$/i,'');if(bare(short)&&short!==t.trim()){a=hits(STOCKS,bare(short),words(short));b=DIR?hits(DIR.values(),bare(short),words(short)):[]}}
+  const exact=b.length&&bare(b[0].sym)===q?b.splice(0,1):[];return[[...exact,...a],b,true]}
+function rows(){const[a,b,typed]=results();  for(const b of $('lists').children)b.setAttribute('aria-pressed',b.dataset.l===only);
+  const row=s=>`<div class="row ${s.sym===sym?'on':''}"><button data-star="${s.sym}" aria-pressed="${mine.includes(s.sym)}" aria-label="Keep ${esc(s.name)} in my list"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L12 17.2l-5.6 3.1 1.2-6.3L3 9.6l6.3-.8z"/></svg></button><button class="pick" data-sym="${s.sym}" aria-current="${s.sym===sym}">${dot(s.sym,s.name)}<span><b>${esc(s.name)}</b><small>${s.sym}${typed&&s.also?' · '+esc(s.also):''}</small></span>${live||!s.price?'':`<span class="p"><b>${money(s.price)}</b><small class="${tone(s)}">${day1(s)}</small></span>`}</button></div>`;
+  const wait=typed&&!DIR,note=!typed?'':DIR===false?'The full list didn’t load, so this only shows the site’s 25 main companies. Check your connection and type again.':wait?'Searching every company…':b.length>40?'Keep typing to narrow it down.':a.length||b.length?'':'No match. The company may be private, which means it has no stock to buy, or it may be owned by a company with another name.';
+  $('rows').innerHTML=a.map(row).join('')+(a.length&&b.length&&typed?'<p class="rowh">More companies</p>':'')+b.slice(0,40).map(row).join('')+(note?`<p class="meta" style="padding:14px 18px">${note}</p>`:'')||`<p style="padding:18px">Your list is empty. Tap the star next to a company to add it.</p>`}
+function pane(){const s=co(sym),f=FIRMS.find(x=>x.name===s.name);
+  $('pdot').innerHTML=dot(s.sym,s.name);$('pname').innerHTML=`${esc(s.name)} <span>(${s.sym})</span>`;
+  const main=known(sym);for(const i of['cmp','stats','pnews','closed'])$(i).hidden=!main&&!(i==='closed'&&!live);$('about').hidden=main||!live;
+  if(!main){$('year').hidden=true;$('live').hidden=!live;$('pprice').hidden=true;$('pchg').innerHTML=live?'':live===false&&golive.busy?'Loading the chart…':location.hostname==='alexdagoat63800.github.io'?'The chart didn’t load. An ad blocker or a weak connection can stop it.':`Charts for other companies only show on the public site.<br><a class="btn go" href="https://alexdagoat63800.github.io/#stocks-${s.sym.replace('.','-')}" target="_blank" rel="noopener">See ${esc(s.name)} there</a>`;
+    if(live){chart($('live'),s);$('aname').textContent=`What ${s.name} does`;chart($('prof'),s,null,null,'symbol-profile')}return}
+  $('pprice').hidden=!!live;$('cmp').textContent=`Compare ${s.name} with another company`;$('pprice').textContent=money(s.price);
   $('pchg').innerHTML=`${s.chg==null?'':!s.chg?'<b>Almost no change that day.</b> ':`<b class="${s.chg<0?'dn':'up'}">${s.chg<0?'Down':'Up'} ${Math.abs(s.chg).toFixed(1)}% that day.</b> `}Closing price, ${s.on}.`;
   $('pnews').innerHTML=f?`<h3>${f.title}</h3><p class="meta">${f.date}</p><p style="margin:8px 0 14px">${f.text}</p><div class="ways"><div><b>Could push it up</b>${f.up}</div><div><b>Could push it down</b>${f.down}</div></div>`:`<p class="meta">No recent ${s.name} story on this site yet.</p>`;
   const was=PAST[sym][0],yr=(s.price/was-1)*100;
   $('stats').innerHTML=[['Change on '+shortday(s.on),s.chg==null?'Not confirmed':move(s.chg),tone(s)],['Since 2025 ended',move(yr),yr<0?'dn':'up'],['Price when 2025 ended',money(was)],['Whole company is worth','About '+big(s.price*PAST[sym][1])]].map(x=>`<div><dt>${x[0]}</dt><dd class="${x[2]||''}">${x[1]}</dd></div>`).join('');
   $('year').hidden=!!live;levels();$('live').hidden=!live;if(live){backup(s);chart($('live'),s)}}
 // Two price levels, end of 2025 and now, with the gap between them filled in. We don't have the path in between.
-function levels(){const box=$('lvl'),s=STOCKS.find(x=>x.sym===sym),was=PAST[sym][0],now=s.price,up=now>=was,W=box.clientWidth,H=box.clientHeight,R=78,B=26,w=W-R,on=shortday(s.on);
+function levels(){if(!known(sym))return;const box=$('lvl'),s=STOCKS.find(x=>x.sym===sym),was=PAST[sym][0],now=s.price,up=now>=was,W=box.clientWidth,H=box.clientHeight,R=78,B=26,w=W-R,on=shortday(s.on);
   box.setAttribute('aria-label',`${s.name} ended 2025 at ${money(was)} and closed at ${money(now)} on ${s.on}.`);if(!W)return;
   const d=Math.max(Math.abs(now-was),now*.08),mid=(now+was)/2,lo=mid-d*.95,hi=mid+d*.95,Y=v=>10+(H-B-20)*(1-(v-lo)/(hi-lo)),x0=Math.max(w*.1,38),x1=w*.86,y0=Y(was),y1=Y(now),a=Math.min(y0,y1),h=Math.abs(y0-y1),c=(a+h/2),txt=h>64?c:a-26,far=Math.abs(y0-y1)<24?(up?12:-12):0;
   box.innerHTML=`<svg aria-hidden="true" style="--c:var(--${up?'up':'dn'})">`+scale(lo,hi,H>300?7:5).map(v=>`<line class="gl" x1="0" x2="${w}" y1="${Y(v)}" y2="${Y(v)}"/>${Math.min(Math.abs(Y(v)-y0-far),Math.abs(Y(v)-y1+far))>18?`<text class="ax" x="${w+8}" y="${Y(v)+4}">${money(v)}</text>`:''}`).join('')
@@ -455,23 +478,27 @@ PLOTS.lvl=()=>levels();seen.observe($('lvl'));
 function backup(s){$('pprice').hidden=true;$('pchg').textContent=`If the chart is empty, the closing price on ${s.on} was ${money(s.price)}.`}
 function status(){$('state').textContent=live?'Prices from TradingView, updating through the day with a short delay.':`Closing prices from ${CLOSED}. Prices that update through the day are not on yet.`}
 // Live prices come from TradingView's free website widget. Where a host blocks it, the closing prices above stay.
-function chart(box,s,ok,no){const w=document.createElement('div'),i=document.createElement('div'),j=document.createElement('script');w.className='tradingview-widget-container';w.style.height='100%';i.className='tradingview-widget-container__widget';i.style.height='100%';
+function chart(box,s,ok,no,kind='symbol-overview'){const tv=(s.ex?s.ex+':':'')+s.sym;const w=document.createElement('div'),i=document.createElement('div'),j=document.createElement('script');w.className='tradingview-widget-container';w.style.height='100%';i.className='tradingview-widget-container__widget';i.style.height='100%';
   const dark=getComputedStyle(document.body).backgroundColor!=='rgb(255, 255, 255)';
-  j.async=true;j.src='https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js';j.onload=ok||null;j.onerror=no||null;
-  j.textContent=JSON.stringify({symbols:[[s.name,s.ex+':'+s.sym+'|1D']],colorTheme:dark?'dark':'light',width:'100%',height:'100%',autosize:true,locale:'en',chartType:'area',isTransparent:true,dateRanges:['1d|1','1m|30','12m|1D','60m|1W']});
+  j.async=true;j.src='https://s3.tradingview.com/external-embedding/embed-widget-'+kind+'.js';j.onload=ok||null;j.onerror=no||null;
+  j.textContent=JSON.stringify({...(kind==='symbol-overview'?{symbols:[[s.name,tv+'|1D']]}:{symbol:tv}),colorTheme:dark?'dark':'light',width:'100%',height:'100%',autosize:true,locale:'en',chartType:'area',isTransparent:true,dateRanges:['1d|1','1m|30','12m|1D','60m|1W']});
   w.append(i,j);box.replaceChildren(w)}
-function golive(){if(live!==null)return;live=false;const box=$('live'),first=sym;box.hidden=false;chart(box,STOCKS.find(x=>x.sym===sym),()=>{live=true;$('year').hidden=true;if(sym===first)backup(STOCKS.find(x=>x.sym===sym));else pane();rows();status()},()=>{box.hidden=true;box.replaceChildren()})}
+function golive(){if(live!==null)return;live=false;golive.busy=true;const box=$('live'),first=sym;box.hidden=false;chart(box,co(sym),()=>{live=true;golive.busy=false;$('year').hidden=true;if(sym===first&&known(sym))backup(co(sym));else pane();rows();status()},()=>{golive.busy=false;box.hidden=true;box.replaceChildren();if(!known(sym))pane()})}
 function tape(){const a=STOCKS.filter(s=>s.chg&&s.on===CLOSED).sort((x,y)=>Math.abs(y.chg)-Math.abs(x.chg)).slice(0,10);
   $('tape').innerHTML=`<p>Biggest moves<small>${CLOSED}</small></p>`+a.map(s=>`<a href="#stocks" data-open="${s.sym}">${dot(s.sym,s.name)}<span>${s.name}<small>${money(s.price)} <b class="${tone(s)}">${move(s.chg)}</b></small></span></a>`).join('')}
-$('change').onclick=()=>$('find').closest('.panel').scrollIntoView();
+$('change').onclick=()=>{$('find').closest('.panel').scrollIntoView();$('find').focus({preventScroll:true})};
 addEventListener('click',e=>{const k=e.target.closest?.('a[data-open]')?.dataset.open;if(k)pick(k)});
-$('find').oninput=rows;
-$('lists').onclick=e=>{const l=e.target.dataset.l;if(l){only=l;rows()}};
+$('find').oninput=()=>{rows();$('rows').scrollTop=0;if($('find').value.trim()&&!DIR)directory().then(rows)};
+$('find').onfocus=()=>directory();
+$('find').onkeydown=e=>{if(e.key!=='Enter')return;e.preventDefault();const b=$('find').value.trim()&&$('rows').querySelector('.pick');if(b)pick(b.dataset.sym,true)};
+// Opens a company outside the 25 once the full list is loaded.
+const visit=k=>{if(okSym(k)&&!known(k))directory().then(()=>{if(DIR&&DIR.has(k))pick(k)});else if(known(k))pick(k)};
+$('lists').onclick=e=>{const l=e.target.dataset.l;if(l){only=l;$('find').value='';rows()}};
 $('rows').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.star;
   if(k){mine=mine.includes(k)?mine.filter(x=>x!==k):[...mine,k];put('mine',mine.join())}else return pick(b.dataset.sym,true);
   rows();$('rows').querySelector(`[data-star="${k}"]`)?.focus({preventScroll:true})};
 function pick(k,fromList){sym=k;$('tmsg').textContent='';pane();rows();ticket();if(!fromList||innerWidth<1000||$('pname').getBoundingClientRect().top<0)$('pane').scrollIntoView({block:'start'});if(fromList)$('rows').querySelector(`[data-sym="${sym}"]`)?.focus({preventScroll:true})}
-function route(){const h=location.hash.slice(1),v=VIEWS.includes(h)?h:h==='compare'?'stocks':'home';for(const i of VIEWS)$(i).hidden=i!==v;$('tape').hidden=v==='stocks';for(const a of document.querySelectorAll('nav div a'))a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(v==='stocks')golive();if(VIEWS.includes(h))scrollTo(0,0);else if(h)$(h)?.scrollIntoView()}
+function route(){const h=location.hash.slice(1),one=h.match(/^stocks-([a-z]+(?:-[a-z])?)$/i)?.[1],v=VIEWS.includes(h)?h:h==='compare'||one?'stocks':'home';for(const i of VIEWS)$(i).hidden=i!==v;$('tape').hidden=v==='stocks';for(const a of document.querySelectorAll('nav div a'))a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(v==='stocks')golive();if(one)visit(one.toUpperCase().replace('-','.'));if(VIEWS.includes(h)||one)scrollTo(0,0);else if(h)$(h)?.scrollIntoView()}
 addEventListener('hashchange',route);
 $('kinds').onclick=e=>{const k=e.target.dataset.k;if(k){kind=k;put('kind',k);firms();$('kinds').querySelector('[aria-pressed=true]').focus({preventScroll:true})}};
 $('chips').onclick=e=>{const t=e.target.dataset.t;if(t){topic=t;put('topic',t);stories()}};
@@ -499,9 +526,10 @@ function practice(){const a=Object.keys(fake.own).map(k=>({s:STOCKS.find(x=>x.sy
   $('flog').innerHTML=fake.log.map(l=>`<li>${l.d}: ${l.k==='buy'?'Bought':'Sold'} ${money(l.a)} of ${STOCKS.find(s=>s.sym===l.s).name} at ${money(l.p)} a share</li>`).join('');
   $('fnote').textContent=`Uses closing prices from ${CLOSED}${STOCKS.some(s=>s.on!==CLOSED)?' (a few are older)':''}, so it changes after new closing prices are added. Leaves out dividends, fees and taxes. `+(kept?'Saved only in this browser. Clearing your browser data erases it.':'This browser isn’t saving it, so it will be gone when you leave.');
   restart(false);ticket()}
-function ticket(){const s=cur(),v=worthOf(sym);$('tname').textContent=`Practice buying ${s.name}`;$('tnow').textContent=`${money(s.price)} a share, the closing price from ${s.on}. ${v?`You own ${money(v)}.`:'You don’t own any yet.'} Fake cash left: ${money(fake.cash)}.`;$('sell').hidden=$('sellall').hidden=!v}
+function ticket(){const s=co(sym);$('trade').classList.toggle('off',!known(sym));if(!known(sym)){$('tname').textContent=`Practice buying ${s.name}`;$('tnow').textContent=`The practice game needs closing prices, and the site only keeps those for its 25 main companies.`;return}
+  const v=worthOf(sym);$('tname').textContent=`Practice buying ${s.name}`;$('tnow').textContent=`${money(s.price)} a share, the closing price from ${s.on}. ${v?`You own ${money(v)}.`:'You don’t own any yet.'} Fake cash left: ${money(fake.cash)}.`;$('sell').hidden=$('sellall').hidden=!v}
 function restart(ask){$('fend').innerHTML=!fake.log.length?'':ask?'<b>Erase your trades and go back to $10,000?</b><button data-r="yes">Yes, start over</button><button data-r="no">Keep going</button>':'<button data-r="ask">Start over</button>'}
-function trade(kind,all){const s=cur(),h=fake.own[sym],v=worthOf(sym),a=all?v:+digits($('tamt').value),say=t=>{$('tmsg').textContent=t};
+function trade(kind,all){if(!known(sym))return;const s=cur(),h=fake.own[sym],v=worthOf(sym),a=all?v:+digits($('tamt').value),say=t=>{$('tmsg').textContent=t};
   if(!(a>0))return say('Type an amount first.');
   if(kind==='buy'){if(a>fake.cash)return say(`That’s more than your fake cash. You have ${money(fake.cash)} left.`);
     fake.own[sym]={n:(h?.n||0)+a/s.price,paid:cents((h?.paid||0)+a)};fake.cash=cents(fake.cash-a)}
@@ -531,7 +559,7 @@ $('fown').onclick=e=>{const b=e.target.closest('button');if(b)pick(b.dataset.sym
 $('fend').onclick=e=>{const k=e.target.dataset.r;if(!k)return;if(k==='yes'){fake={cash:START,own:{},log:[]};save();practice();$('tmsg').textContent=''}else restart(k==='ask');$('fend').querySelector('button:last-child')?.focus({preventScroll:true})};
 addEventListener('storage',e=>{if(e.key==='plain-fake'&&load(e.newValue))practice()});
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({topic,kind,loan,amt,sym,mine,only,fake,pair,tamt:$('tamt').value}));
-function start(d){const t=d?.topic||get('topic'),l=+(d?.loan||get('loan'));if(TOPICS.includes(t))topic=t;const c=d?.kind||get('kind');if(KINDS[c])kind=c;if(l>0)loan=l;$('slide').value=loan;$('loan').value=commas(loan);const a=+(d?.amt||get('amt'));if(a>0)amt=a;$('amt').value=amt;const ok=x=>STOCKS.some(s=>s.sym===x);mine=(d?.mine||(get('mine')||'').split(',')).filter(ok);if(ok(d?.sym))sym=d.sym;if(d?.only==='mine')only='mine';if(!load(get('fake')))load(d?.fake);if(d?.tamt)$('tamt').value=d.tamt;const two=(d?.pair||(get('pair')||'').split(',')).filter(known);if(two.length===2&&two[0]!==two[1])pair=two;save();rows();pane();practice();compare();status();stories();firms();tape();math();worth();route()}
+function start(d){const t=d?.topic||get('topic'),l=+(d?.loan||get('loan'));if(TOPICS.includes(t))topic=t;const c=d?.kind||get('kind');if(KINDS[c])kind=c;if(l>0)loan=l;$('slide').value=loan;$('loan').value=commas(loan);const a=+(d?.amt||get('amt'));if(a>0)amt=a;$('amt').value=amt;mine=(d?.mine||(get('mine')||'').split(',')).filter(okSym);if(known(d?.sym))sym=d.sym;if(d?.only==='mine')only='mine';if(!load(get('fake')))load(d?.fake);if(d?.tamt)$('tamt').value=d.tamt;const two=(d?.pair||(get('pair')||'').split(',')).filter(known);if(two.length===2&&two[0]!==two[1])pair=two;save();rows();pane();practice();compare();status();stories();firms();tape();math();worth();route();if(mine.some(k=>!known(k)))directory().then(rows);if(okSym(d?.sym||'')&&!known(d.sym))visit(d.sym)}
 hot?.ready?hot.ready(start):start(hot?.data);
 }
 </script></body></html>
