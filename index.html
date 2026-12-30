@@ -140,7 +140,7 @@ footer.band{border-top:1px solid var(--rule);color:var(--dim);font-size:14px}foo
 <div><div id="fown"></div><p id="fhint" style="margin-top:12px">You haven’t bought anything yet. Pick a company from the list, type an amount and press Buy.</p><details id="fpast"><summary>Your trades</summary><ol id="flog"></ol></details><div id="fend"></div></div></div></section>
 <section class="band versus" id="compare" aria-labelledby="ch"><div class="in wide"><h2 id="ch">Compare two companies</h2><div class="picks"><div><label for="ca">First company</label><select id="ca"></select></div><div><label for="cb">Second company</label><select id="cb"></select></div></div><div id="vs" aria-live="polite"></div></div></section></main>
 </div>
-<footer class="band"><div class="in"><p><b>Last updated Tuesday, December 29, 2026.</b> Refreshed on weekday mornings when there is news.</p><p>These summaries were written with AI from search results about the linked reports. Check the source before relying on a number. Nothing here is financial advice. Plain Economy is its own site and isn’t part of TradingView.</p></div></footer>
+<footer class="band"><div class="in"><p><b>Last updated Wednesday, December 30, 2026.</b> Refreshed on weekday mornings when there is news.</p><p>These summaries were written with AI from search results about the linked reports. Check the source before relying on a number. Nothing here is financial advice. Plain Economy is its own site and isn’t part of TradingView.</p></div></footer>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -180,15 +180,19 @@ $('figs').innerHTML=[['4–4.25%','Fed interest rate, raised December 9'],['7.21
 
 // To add a story, copy one block below and change the words. The first three also show on the home page.
 const STORIES=[
-{topic:'Markets',date:'Monday, December 28',title:'Stocks slip after a U.S. strike on Cuba and new limits on chip sales',
- moves:[['−0.2%','S&P 500'],['−0.4%','Nasdaq'],['−0.1%','Dow']],
- text:'Stocks closed slightly lower to start the last week of the year. Investors were reacting to a U.S. military strike on Cuba and to coming limits on selling AI chips to China. Prices fell further early in the day, then won back most of the loss. The drop follows a good week: the S&P 500 gained about 1.8% before Christmas.',
- you:'A drop this small is ordinary. It gives back about a tenth of last week’s gain.',
- src:[['Yahoo Finance','https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html'],['Motley Fool','https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/']]},
-{topic:'Rates',date:'December 29',title:'A key borrowing cost climbs to about 5.1%',
- text:'That is the yield on the 10-year Treasury note, or the yearly interest the U.S. government pays to borrow for ten years. It rose early Tuesday after weak demand at two government debt sales on Monday. Investors are also worried that inflation will push the Fed to raise rates again.',
+{topic:'Markets',date:'Tuesday, December 29',title:'Stocks fall for a second day as big tech slides',
+ moves:[['−0.3%','S&P 500'],['−0.6%','Nasdaq'],['−0.1%','Dow']],
+ text:'Technology companies led the drop. Memory chip maker Micron lost 4.5%, and Google’s parent, Alphabet, lost 1.6%. Rising borrowing costs added pressure after a government debt sale drew weak demand. More than half of the stocks in the S&P 500 ended the day lower.',
+ you:'The S&P 500 is down about half a percent so far this week. Drops that small are ordinary.',
+ src:[['Associated Press, in the Toledo Blade','https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101'],['Yahoo Finance','https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html']]},
+{topic:'Rates',date:'December 29',title:'A key borrowing cost is on track to end the year above 5%',
+ text:'That is the yield on the 10-year Treasury note, or the yearly interest the U.S. government pays to borrow for ten years. It hasn’t finished a year that high since 2001. It closed Tuesday at about 5.06% after weak demand at a government debt sale. Some investors also expect the Fed to raise rates again.',
  you:'Mortgage rates tend to follow this number. While it stays this high, home loans are unlikely to get much cheaper.',
- src:[['Investing.com','https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892'],['Trading Economics','https://tradingeconomics.com/united-states/government-bond-yield']]},
+ src:[['Washington Post','https://www.washingtonpost.com/business/2026/12/29/10-year-treasury-yield-set-end-2026-above-5-percent/'],['CoinDesk','https://coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001']]},
+{topic:'Housing',date:'December 29',title:'Home prices are rising more slowly, and falling in Seattle',
+ text:'Across the country, home prices were 1.9% higher in October than a year earlier, down from a 2.1% gain in September. Chicago had the biggest increase at 6.5%, while Seattle fell 2.8%. A separate government index showed prices slipping 0.6% from September to October.',
+ you:'Home prices are going up less than prices overall, which rose 3.7% in the year to November. High mortgage rates still keep monthly payments up.',
+ src:[['S&P Dow Jones Indices','https://press.spglobal.com/2026-12-29-S-P-Cotality-Case-Shiller-Index-Reports-Annual-Gain-in-October-2026'],['Seeking Alpha','https://seekingalpha.com/news/4687196-case-shiller-home-price-index-rises-24-yy-in-line-with-expectations-while-fhfa-reports-06-mm-decline']]},
 {topic:'Markets',date:'December 27',title:'Trump will let AI chip limits become law without signing them',
  text:'The president said he won’t sign a bill that tightens AI chip exports, but he won’t block it either. It would ban sales of Nvidia’s advanced Blackwell chips to China and is expected to become law around January 1.',
  you:'Nvidia and other chip makers are a big part of many retirement and index funds, so their swings can show up in your balance.',
@@ -223,16 +227,16 @@ const STORIES=[
  src:[['Quartz','https://qz.com/q3-gdp-held-at-4-3-in-the-third-estimate-with-spending-profits'],['Investing.com','https://www.investing.com/news/stock-market-news/goldman-sachs-sees-2-us-gdp-growth-in-2027-one-more-rate-hike-93CH-5104306']]}
 ];
 // Crypto page. [label, price in thousands of dollars, date]. The last one is the current price.
-const BTC=[['Record, Oct 2025',126.1,'2025-10-06'],['Start of 2026',87.5,'2026-01-01'],['End of March',68.2,'2026-03-31'],['End of June',58.6,'2026-06-30'],['End of Sept',83.6,'2026-09-30'],['End of Nov',59.5,'2026-11-30'],['Dec 29',49,'2026-12-29']];
-const COINS=[['$49,000','Bitcoin (BTC), the first and biggest'],['$1,580','Ether (ETH), runs apps and other coins'],['$0.77','XRP, made for sending money'],['$60','Solana (SOL), a faster rival to Ethereum']];
+const BTC=[['Record, Oct 2025',126.1,'2025-10-06'],['Start of 2026',87.5,'2026-01-01'],['End of March',68.2,'2026-03-31'],['End of June',58.6,'2026-06-30'],['End of Sept',83.6,'2026-09-30'],['End of Nov',59.5,'2026-11-30'],['Dec 30',48.6,'2026-12-30']];
+const COINS=[['$49,000','Bitcoin (BTC), the first and biggest'],['$1,575','Ether (ETH), runs apps and other coins'],['$0.75','XRP, made for sending money'],['$60','Solana (SOL), a faster rival to Ethereum']];
 const CNEWS=[
-{date:'December 29',title:'Bitcoin climbs back to about $49,000 after Monday’s dip',
- text:'Bitcoin has won back most of what it lost around the time of the U.S. strike on Cuba. Investors put about $148 million into U.S. Bitcoin funds on Monday, the third trading day in a row that more money came in than went out.',
- you:'Swings of 2% or 3% in a day are normal for Bitcoin. For most big stocks, they would be unusual.',
- src:[['Crypto Times','https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/'],['FinScans','https://finscans.com/news/2026/12/29/bitcoin-etfs-log-449m-inflows-as-btc-price-recovers-to-48789']]},
+{date:'December 30',title:'In a first, more money may leave Bitcoin funds this year than go in',
+ text:'Investors had pulled about $7.5 billion more out of U.S. Bitcoin funds than they put in this year, as of December 24. In 2025 they added about $21 billion. Money had come in for three trading days in a row, but that ended Tuesday with about $13 million going out. One bitcoin cost about $48,600 on Wednesday morning.',
+ you:'These funds are an easy way to own Bitcoin in a regular investment account. When people pull money out, it can weigh on the price.',
+ src:[['FXStreet','https://www.fxstreet.com/cryptocurrencies/news/bitcoin-etfs-head-for-their-first-year-of-net-outflows-202612290911'],['Crypto Economy','https://crypto-economy.com/bitcoin-etfs-12m-outflows-before-2027/']]},
 {date:'December 24',title:'Some money returns to Bitcoin funds, but December is still a losing month',
  text:'Investors put about $282 million into U.S. Bitcoin funds on Christmas Eve. Even so, they have pulled out about $1.7 billion more than they put in this month.',
- you:'These funds let people own Bitcoin through a regular investment account. Money leaving them tends to weigh on the price.',
+ you:'Money can come back as quickly as it leaves, so one good or bad day doesn’t say much about where Bitcoin is headed.',
  src:[['Stablecoin Insider','https://stablecoininsider.org/bitcoin-etf-inflows-281-million-christmas-eve-2026/'],['Farside Investors','https://farside.co.uk/btc/']]},
 {date:'December 18',title:'Thieves stole a record $10 billion in crypto this year',
  text:'That is more than double last year’s total, according to the research firm Chainalysis. Most of it came from one attack in October on Binance, a major exchange. The FBI blames North Korea, which denies it.',
@@ -261,10 +265,10 @@ for(const[i,a]of[['safe',SAFE],['cwords',CWORDS]])$(i).innerHTML=a.map(w=>`<div 
 
 // Stocks page. Closing prices, shown whenever live prices can't load. null = change not confirmed.
 // A price from an earlier day than CLOSED needs that day as a sixth item, like 'Thursday, December 24'.
-const CLOSED='Monday, December 28';
-const STOCKS=[['NVDA','NASDAQ','Nvidia',141.85,0],['AAPL','NASDAQ','Apple',343.76,-.6],['MSFT','NASDAQ','Microsoft',463.73,-.6],['AMZN','NASDAQ','Amazon',274.04,-.1],['GOOGL','NASDAQ','Google (Alphabet)',290.16,-.9],['META','NASDAQ','Meta (Facebook)',729.11,-1.1],['TSLA','NASDAQ','Tesla',385.83,-2],['WMT','NASDAQ','Walmart',124.33,-.3],['BA','NYSE','Boeing',161.74,-.3],['XOM','NYSE','Exxon Mobil',161.40,.8],
-['NFLX','NASDAQ','Netflix',64.60,-1.5],['DIS','NYSE','Disney',135.30,-0.7],['NKE','NYSE','Nike',33.69,1.2],['MCD','NYSE','McDonald’s',287.81,0.3],['KO','NYSE','Coca-Cola',94.86,0.8],['SBUX','NASDAQ','Starbucks',107.89,1.2],['COST','NASDAQ','Costco',1053.08,0.1],['TGT','NYSE','Target',162.17,2.7],
-['HD','NYSE','Home Depot',331.55,-0.3],['JPM','NYSE','JPMorgan Chase',311.42,0],['V','NYSE','Visa',447.08,-0.1],['F','NYSE','Ford',12.55,-1.6],['AMD','NASDAQ','AMD',484.13,0.6],['UBER','NYSE','Uber',60.86,-1.3],['JNJ','NYSE','Johnson & Johnson',259.13,0.5]].map(([sym,ex,name,price,chg,on])=>({sym,ex,name,price,chg,on:on||CLOSED})).sort((a,b)=>a.name.localeCompare(b.name));
+const CLOSED='Tuesday, December 29';
+const STOCKS=[['NVDA','NASDAQ','Nvidia',140.11,-1.2],['AAPL','NASDAQ','Apple',343.40,-0.1],['MSFT','NASDAQ','Microsoft',461.84,-0.4],['AMZN','NASDAQ','Amazon',273.99,0],['GOOGL','NASDAQ','Google (Alphabet)',285.55,-1.6],['META','NASDAQ','Meta (Facebook)',722.07,-1],['TSLA','NASDAQ','Tesla',384.24,-0.4],['WMT','NASDAQ','Walmart',124.61,0.2],['BA','NYSE','Boeing',160.87,-0.5],['XOM','NYSE','Exxon Mobil',162.84,0.9],
+['NFLX','NASDAQ','Netflix',63.03,-2.4],['DIS','NYSE','Disney',135.50,0.1],['NKE','NYSE','Nike',33.42,-0.8],['MCD','NYSE','McDonald’s',290.14,0.8],['KO','NYSE','Coca-Cola',94.70,-0.2],['SBUX','NASDAQ','Starbucks',107.82,-0.1],['COST','NASDAQ','Costco',1056.83,0.4],['TGT','NYSE','Target',161.96,-0.1],
+['HD','NYSE','Home Depot',330.36,-0.4],['JPM','NYSE','JPMorgan Chase',311.19,-0.1],['V','NYSE','Visa',446.89,0],['F','NYSE','Ford',12.52,-0.2],['AMD','NASDAQ','AMD',476.95,-1.5],['UBER','NYSE','Uber',58.86,-3.3],['JNJ','NYSE','Johnson & Johnson',259.80,0.3]].map(([sym,ex,name,price,chg,on])=>({sym,ex,name,price,chg,on:on||CLOSED})).sort((a,b)=>a.name.localeCompare(b.name));
 
 // For comparing: [closing price on December 31, 2025, number of shares in billions]. Dividends are left out.
 // The shares give the company's rough size. If a stock splits, both numbers must change with it.
@@ -273,6 +277,12 @@ const PAST={NVDA:[186.50,23.97],AAPL:[271.86,14.53],MSFT:[483.62,7.418],AMZN:[23
 // Big companies, newest news first: what happened, what could push the stock up or down, and what to watch.
 // Names must match STOCKS and KINDS exactly.
 const FIRMS=[
+{name:'Uber',date:'December 29',title:'Uber drops 3.3% as a Saudi investor sells shares',
+ text:'Kingdom Holding, the investment firm of Saudi Prince Alwaleed bin Talal, said it had sold part of its Uber stake. The sale was one piece of about $2.07 billion in stock it sold across 12 companies, including Meta and Citigroup. The firm says it is freeing up money for new investments. Uber was already under pressure over competition from driverless cars.',
+ up:'More driverless car companies finding riders through Uber’s app.',
+ down:'Waymo and Tesla growing quickly with their own apps, or other large investors selling.',
+ watch:'Its next results, expected in early February.',
+ src:[['The National','https://www.thenationalnews.com/business/markets/2026/12/29/kingdom-holding-sells-2-billion-in-global-stocks-including-citi-meta-and-uber/'],['Investing.com','https://www.investing.com/news/stock-market-news/why-is-uber-stock-sliding-today-93CH-5106389']]},
 {name:'Google (Alphabet)',date:'December 29',title:'A hacker steals code behind two of Google’s AI models',
  text:'Google said someone broke into a test system on December 24 and 25 and took code tied to two versions of Gemini. It found no sign that customer data was exposed. The stock fell more than 1% after the news.',
  up:'More businesses choosing its newest AI model, Gemini Helium, because it costs less to run.',down:'Finding out the theft was worse than first reported, or heavy AI spending that eats into its cash.',
@@ -383,11 +393,6 @@ const FIRMS=[
  up:'Strong holiday iPhone sales.',down:'Higher memory prices that make each device more expensive to build.',
  watch:'Holiday results, expected in late January or early February.',
  src:[['CNBC','https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html'],['MacRumors','https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/']]},
-{name:'Uber',date:'December 16',title:'Uber’s stock ends its longest losing streak ever',
- text:'It had fallen nine days in a row. Investors worry that driverless cars from Waymo and Tesla will take Uber’s riders. Uber is adding driverless cars to its own app and expects to have more than 2,000 in 2027.',
- up:'More driverless car companies finding riders through Uber’s app.',down:'Waymo and Tesla growing quickly with their own apps.',
- watch:'Its next results, expected in early February.',
- src:[['CNBC','https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html'],['Quartz','https://qz.com/uber-stock-snaps-losing-streak-robotaxi-pressure-121726']]},
 {name:'Boeing',date:'December 15',title:'Boeing hands over its first 737-7 after a long wait',
  text:'Southwest Airlines received the first 737-7 jet on December 15 and plans to start flying passengers on it early next year. Boeing is still behind, though. November was its slowest month of 2026 for deliveries, and it has said it will miss its goal of delivering 500 of its 737 jets this year.',
  up:'Building 737s faster, or more big orders from China after one for 50 jets in November.',down:'More factory delays, or lawsuits from investors over the missed goal.',
@@ -406,7 +411,7 @@ function firms(){const shown=k=>FIRMS.filter(f=>k==='All'||KINDS[k].includes(f.n
   $('kinds').innerHTML=['All',...Object.keys(KINDS).filter(k=>shown(k).length)].map(k=>`<button data-k="${k}" aria-pressed="${k===kind}">${k}</button>`).join('');
   $('firms').innerHTML=shown(kind).map(f=>{const s=STOCKS.find(x=>x.name===f.name);return`<article><div class="who"><a href="#stocks" data-open="${s.sym}">${dot(s.sym,s.name)}<span><b>${s.name}</b><small>${s.sym}</small></span></a><p class="px">${money(s.price)}<small class="${tone(s)}">${day1(s)}</small></p></div><p class="meta">${f.date}</p><h3>${f.title}</h3><p>${f.text}</p><div class="ways"><div><b>Could push it up</b>${f.up}</div><div><b>Could push it down</b>${f.down}</div></div><p><b>Watch for:</b> ${f.watch}</p><p class="src">Sources: ${f.src.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join(', ')}</p></article>`}).join('');
   $('cdate').textContent=`Prices are from the close on ${CLOSED}. Press a company’s name to open its stock.`}
-const WEEK=[['Wed, Dec 30','Fed meeting notes','2 p.m. Eastern. Shows how many officials want more rate increases.'],['Thu, Dec 31','Weekly unemployment claims','8:30 a.m. Eastern. An early sign of layoffs.'],['Fri, Jan 1','U.S. markets closed','New Year’s Day.'],['Around Jan 2','Tesla deliveries','Shows whether it had a record year.'],['Fri, Jan 8','December jobs report','Shows whether November’s hiring stall continued.'],['Wed, Jan 13','December inflation report','The next reading on prices.']];
+const WEEK=[['Wed, Dec 30','Fed meeting notes','2 p.m. Eastern. Shows how many officials want more rate increases.'],['Thu, Dec 31','Weekly unemployment claims','8:30 a.m. Eastern. An early sign of layoffs.'],['Fri, Jan 1','U.S. markets closed','New Year’s Day.'],['Around Jan 2','Tesla deliveries','Shows whether it had a record year.'],['Fri, Jan 8','December jobs report','Shows whether November’s hiring stall continued.'],['Wed, Jan 13','December inflation report','The next reading on prices.'],['Thu, Jan 14','JPMorgan’s yearly results','One of the first big companies to report how 2026 ended.']];
 const WORDS=[['Inflation','How fast prices are rising overall. At 3.7%, something that cost $100 last year costs about $103.70 now.'],['The Fed','The Federal Reserve, America’s central bank. It raises interest rates to slow inflation and cuts them to help the economy.'],['GDP','The value of everything the country produces. When it grows, the economy is growing.'],['S&P 500','A group of about 500 large U.S. companies. People use it as a quick read on the stock market.'],['Recession','A broad drop in economic activity that lasts more than a few months.']];
 $('week').innerHTML=WEEK.map(w=>`<div class="wk"><dt>${w[0]}</dt><dd><b>${w[1]}</b><span>${w[2]}</span></dd></div>`).join('');
 $('gloss').innerHTML=WORDS.map(w=>`<div class="word"><dt>${w[0]}</dt><dd>${w[1]}</dd></div>`).join('');
