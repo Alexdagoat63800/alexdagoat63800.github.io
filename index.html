@@ -82,7 +82,7 @@ footer.band{border-top:1px solid var(--rule);color:var(--dim);font-size:14px}foo
 <main>
 <section class="band"><div class="in board">
 <div class="lead"><h1>Inflation is stuck at 3.7%, and borrowing costs keep climbing</h1>
-<p>Gas got cheaper in November, but prices overall are still up 3.7% from a year ago. The Federal Reserve answered in December by raising interest rates for the second time this year.</p></div>
+<p>Gas got cheaper in November, but prices overall are still up 3.7% from a year ago. The Federal Reserve answered in December by raising interest rates for the second time in 2026.</p></div>
 <div class="panel"><h2 class="cap">How much higher prices were than a year earlier, by month in 2026</h2>
 <div class="plot" id="chart" role="img"></div>
 <p class="note">Consumer price index, Bureau of Labor Statistics. No official October figure exists because October 2025 data was never collected. The Fed’s 2% goal uses a similar measure called PCE.</p>
@@ -90,9 +90,9 @@ footer.band{border-top:1px solid var(--rule);color:var(--dim);font-size:14px}foo
 <div class="panel"><h2 class="cap">Key numbers</h2><div class="figs" id="figs"></div></div>
 </div></section>
 <section class="band"><div class="in"><div class="bar2"><h2>Top stories</h2></div><div id="top3" class="list"></div><div class="chips"><a class="btn go" href="#stories">See all stories</a><a class="btn" href="#companies">Big company news</a></div></div></section>
-<section class="band calc" id="mortgage"><div class="in"><div><h2>What higher rates do to a house payment</h2><p>The average 30-year mortgage rate is 7.21%, up from 6.18% a year ago. Type in a loan to see the difference.</p>
+<section class="band calc" id="mortgage"><div class="in"><div><h2>What higher rates do to a house payment</h2><p>The average 30-year mortgage rate is 7.25%, up from 6.15% a year ago. Type in a loan to see the difference.</p>
 <label for="loan">Loan amount in dollars</label><input type="text" id="loan" value="300,000" inputmode="numeric" autocomplete="off"><input type="range" id="slide" min="50000" max="1000000" step="5000" value="300000" aria-label="Loan amount slider"></div>
-<div aria-live="polite"><div class="pay"><span>A year ago, at 6.18%<b id="p0"></b></span><i id="b0"></i></div><div class="pay now"><span>Now, at 7.21%<b id="p1"></b></span><i id="b1"></i></div><p id="diff"></p><p class="meta">Loan and interest only. Taxes and insurance are extra.</p></div></div></section>
+<div aria-live="polite"><div class="pay"><span>A year ago, at 6.15%<b id="p0"></b></span><i id="b0"></i></div><div class="pay now"><span>Now, at 7.25%<b id="p1"></b></span><i id="b1"></i></div><p id="diff"></p><p class="meta">Loan and interest only. Taxes and insurance are extra.</p></div></div></section>
 <section class="band"><div class="in two"><div id="ahead"><h2>Coming up</h2><dl id="week"></dl></div><div id="words"><h2>Plain words</h2><dl id="gloss"></dl></div></div></section>
 </main>
 </div>
@@ -113,15 +113,15 @@ footer.band{border-top:1px solid var(--rule);color:var(--dim);font-size:14px}foo
 <div id="crypto" hidden>
 <main>
 <section class="band"><div class="in">
-<div class="lead"><h1>Bitcoin is down about 42% this year, even after a jump this week</h1>
-<p>One bitcoin costs about $51,000, down from about $87,500 when 2026 began. Worries about higher interest rates and computer security have pushed many investors out.</p></div>
+<div class="lead"><h1>Bitcoin lost about 44% of its value in 2026</h1>
+<p>One bitcoin costs about $49,500, down from about $87,500 when 2026 began. Worries about higher interest rates and computer security have pushed many investors out.</p></div>
 <div class="board"><div class="panel"><h2 class="cap">Price of one bitcoin</h2>
 <div class="plot" id="btc" role="img"></div>
 <p class="note">Rounded prices. Trackers differ slightly, so only dates that several of them agree on are shown as dots. The line just connects them.</p></div>
 <div class="panel"><h2 class="cap">Coin prices</h2><div class="figs" id="coins"></div></div></div>
 </div></section>
 <section class="band"><div class="in"><div class="bar2"><h2>Crypto news</h2></div><div class="list" id="cnews"></div></div></section>
-<section class="band"><div class="in"><h2>What could move Bitcoin in 2027</h2><p class="intro">Published forecasts for next year run from about $10,000 to $104,000. A range that wide means nobody really knows. This is not advice to buy or sell.</p><div class="ways" id="cways"></div></div></section>
+<section class="band"><div class="in"><h2>What could move Bitcoin in 2027</h2><p class="intro">Published forecasts for the year run from about $10,000 to $104,000. A range that wide means nobody really knows. This is not advice to buy or sell.</p><div class="ways" id="cways"></div></div></section>
 <section class="band calc"><div class="in"><div><h2>What your money would be worth now</h2><p>Pick an amount and see what it would be worth today if you had bought Bitcoin at each point.</p><label for="amt">Amount in dollars</label><input type="number" id="amt" min="1" max="1000000" step="100" value="1000" inputmode="numeric"><p class="meta">Uses the rounded prices above, before fees and taxes.</p></div><div id="worth" aria-live="polite"></div></div></section>
 <section class="band"><div class="in two"><div><h2>Before you buy any crypto</h2><dl id="safe"></dl></div><div><h2>Crypto in plain words</h2><dl id="cwords"></dl></div></div></section>
 </main>
@@ -140,7 +140,7 @@ footer.band{border-top:1px solid var(--rule);color:var(--dim);font-size:14px}foo
 <div><div id="fown"></div><p id="fhint" style="margin-top:12px">You haven’t bought anything yet. Pick a company from the list, type an amount and press Buy.</p><details id="fpast"><summary>Your trades</summary><ol id="flog"></ol></details><div id="fend"></div></div></div></section>
 <section class="band versus" id="compare" aria-labelledby="ch"><div class="in wide"><h2 id="ch">Compare two companies</h2><div class="picks"><div><label for="ca">First company</label><select id="ca"></select></div><div><label for="cb">Second company</label><select id="cb"></select></div></div><div id="vs" aria-live="polite"></div></div></section></main>
 </div>
-<footer class="band"><div class="in"><p><b>Last updated Thursday, December 31, 2026.</b> Refreshed on weekday mornings when there is news.</p><p>These summaries were written with AI from search results about the linked reports. Check the source before relying on a number. Nothing here is financial advice. Plain Economy is its own site and isn’t part of TradingView.</p></div></footer>
+<footer class="band"><div class="in"><p><b>Last updated Friday, January 1, 2027.</b> Refreshed on weekday mornings when there is news.</p><p>These summaries were written with AI from search results about the linked reports. Check the source before relying on a number. Nothing here is financial advice. Plain Economy is its own site and isn’t part of TradingView.</p></div></footer>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -176,27 +176,35 @@ function lines(id,P,o){const box=$(id),R=o.right||48,B=26;
 const months=CPI.map(([m,v],i)=>({t:i/(CPI.length-1),v,name:m}));
 lines('chart',months,{color:'blue',fmt:v=>v.toFixed(1)+'%',time:months,goal:[GOAL,`Fed’s goal: ${GOAL}%`]});
 $('chart').setAttribute('aria-label','Yearly inflation by month: '+CPI.map(([m,v])=>`${m} ${v==null?'not published':v+'%'}`).join(', ')+`. The Fed’s goal is ${GOAL}%.`);
-$('figs').innerHTML=[['4–4.25%','Fed interest rate, raised December 9'],['7.21%','30-year mortgage, week of December 24'],['4.0%','Unemployment in November'],['$3.34','Gallon of regular gas, December 27'],['4.3%','Economic growth, July to September, yearly pace']].map(f=>`<div><span class="big">${f[0]}</span><span>${f[1]}</span></div>`).join('');
+$('figs').innerHTML=[['4–4.25%','Fed interest rate, raised December 9'],['7.25%','30-year mortgage, week of December 31'],['4.0%','Unemployment in November'],['$3.33','Gallon of regular gas, January 1'],['4.3%','Economic growth, July to September, yearly pace']].map(f=>`<div><span class="big">${f[0]}</span><span>${f[1]}</span></div>`).join('');
 
 // To add a story, copy one block below and change the words. The first three also show on the home page.
 const STORIES=[
-{topic:'Markets',date:'Wednesday, December 30',title:'Stocks fall for a third day as the Fed points to more rate increases',
- moves:[['−0.8%','S&P 500'],['−0.8%','Nasdaq'],['−1.0%','Dow']],
- text:'Notes from the Federal Reserve’s December meeting showed that almost all of its officials expect to raise rates again. Technology companies were hit hard: Nvidia lost 2.5% and Meta lost 2.3%. The Dow ended the day just below 50,000.',
- you:'The S&P 500 is down 1.3% this week but still up about 7% for the year.',
- src:[['Associated Press, on U.S. News','https://www.usnews.com/news/business/articles/2026-12-30/how-major-us-stock-indexes-fared-wednesday-12-30-2026'],['DTN','https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/30/wall-streets-losses-mount-final-2026']]},
+{topic:'Markets',date:'Thursday, December 31',title:'Stocks end 2026 up about 6%, even after four down days in a row',
+ moves:[['−0.9%','S&P 500'],['−1.0%','Nasdaq'],['−0.9%','Dow']],
+ text:'It was the weakest year for the S&P 500 since 2022, when it lost money. Oil jumped about 7% on the last day after a report that the U.S. is thinking about new strikes on Iran. Borrowing costs rose too, and both tend to worry investors.',
+ you:'$1,000 in a fund that follows the S&P 500 would have grown to about $1,061 in 2026, before dividends and fees. U.S. markets reopen Monday, January 4.',
+ src:[['Associated Press, on ABC News','https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967'],['Yahoo Finance','https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html']]},
+{topic:'Jobs',date:'January 1',title:'Minimum wage goes up in 16 states, and Social Security checks grow',
+ text:'More than 6.6 million workers will get a raise, the Economic Policy Institute estimates. Michigan’s increase is the biggest, up $1.27 to $15 an hour. Washington has the highest state minimum, at $17.73. The federal minimum is still $7.25. Social Security checks also go up 3.6% this January, about $75 more a month for the average retired worker.',
+ you:'If you’re paid by the hour, check your first January paycheck to make sure the new rate is there.',
+ src:[['Economic Policy Institute','https://www.epi.org/blog/sixteen-states-will-raise-their-minimum-wages-on-january-1-lifting-pay-for-over-6-6-million-workers/'],['AARP','https://www.aarp.org/social-security/cola-increase-for-2027/']]},
+{topic:'Housing',date:'December 31',title:'Mortgage rates rise to 7.25%, the highest in six weeks',
+ text:'The average 30-year mortgage was 7.21% a week earlier and 6.15% a year earlier. Rates have now been above 7% for 15 weeks in a row. In November, existing homes sold at the slowest pace since July 2010. The typical price was $409,400, almost the same as a year before.',
+ you:'Buyers have less competition, but the monthly payment is higher. Try your own numbers in <a href="#mortgage">mortgage math</a>.',
+ src:[['Associated Press, on ABC News','https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-rises-725-139283810'],['National Association of Realtors','https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november']]},
 {topic:'Rates',date:'December 30',title:'Almost all Fed officials expect more rate increases',
  text:'The Federal Reserve released notes from its December 8–9 meeting, when it raised its main rate to a range of 4.00% to 4.25%. Almost all officials thought more increases would likely be needed to slow inflation. A couple said a step bigger than the usual quarter point could make sense. The next decision is on January 27.',
  you:'Credit cards and other loans with changing rates could get more expensive in 2027. Savings accounts may pay a little more.',
  src:[['CNBC','https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html'],['Bloomberg','https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike']]},
 {topic:'Jobs',date:'December 31',title:'Layoffs stay low in the last weekly count of 2026',
- text:'About 188,000 people filed for unemployment benefits for the first time last week, the government reported Thursday. That is 6,000 more than the week before, but fewer than the 203,000 at this time last year.',
+ text:'About 188,000 people filed for unemployment benefits for the first time last week, the government reported Thursday. That is 6,000 more than the week before, but fewer than the 203,000 a year earlier.',
  you:'Companies aren’t hiring much, but most are holding on to the workers they have. That helps if you have a job and makes it harder if you’re looking for one.',
  src:[['ActionForex','https://www.actionforex.com/live-comments/665501-us-initial-jobless-claims-rise-to-188k-but-continuing-claims-extend-decline/'],['Trading Economics','https://tradingeconomics.com/united-states/jobless-claims']]},
-{topic:'Rates',date:'December 29',title:'A key borrowing cost is on track to end the year above 5%',
- text:'That is the yield on the 10-year Treasury note, or the yearly interest the U.S. government pays to borrow for ten years. It hasn’t finished a year that high since 2001. It closed Tuesday at about 5.06% after weak demand at a government debt sale. Some investors also expect the Fed to raise rates again.',
+{topic:'Rates',date:'December 31',title:'A key borrowing cost ends the year at its highest level since 1999',
+ text:'That is the yield on the 10-year Treasury note, or the yearly interest the U.S. government pays to borrow for ten years. It finished 2026 at about 5.2%, up from about 4.2% a year earlier. Worries about inflation have pushed it up, and the jump in oil prices on December 31 added to them.',
  you:'Mortgage rates tend to follow this number. While it stays this high, home loans are unlikely to get much cheaper.',
- src:[['Washington Post','https://www.washingtonpost.com/business/2026/12/29/10-year-treasury-yield-set-end-2026-above-5-percent/'],['CoinDesk','https://coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001']]},
+ src:[['CNBC','https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html'],['Trading Economics','https://tradingeconomics.com/united-states/government-bond-yield/news/613951']]},
 {topic:'Housing',date:'December 29',title:'Home prices are rising more slowly, and falling in Seattle',
  text:'Across the country, home prices were 1.9% higher in October than a year earlier, down from a 2.1% gain in September. Chicago had the biggest increase at 6.5%, while Seattle fell 2.8%. A separate government index showed prices slipping 0.6% from September to October.',
  you:'Home prices are going up less than prices overall, which rose 3.7% in the year to November. High mortgage rates still keep monthly payments up.',
@@ -213,16 +221,12 @@ const STORIES=[
  text:'Overall prices slipped 0.1% from October, but they were 3.7% higher than a year earlier. Leaving out food and energy, prices were up 2.9%, compared with 2.6% in September.',
  you:'Cheaper gas is hiding increases elsewhere. Even after the drop, November gas prices were 22% higher than a year before.',
  src:[['CNBC','https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html'],['Bureau of Labor Statistics','https://www.bls.gov/news.release/cpi.nr0.htm']]},
-{topic:'Prices',date:'December 27',title:'Gas is down to $3.34 a gallon, but still well above last year',
- text:'The national average for regular was about $3.34 on Sunday, according to AAA. That is down from about $3.61 a month earlier. On Christmas Eve, drivers were paying 50 cents more than on the same day last year.',
- you:'Filling a 15-gallon tank costs about $4 less than it did a month ago.',
- src:[['AAA Fuel Prices','https://gasprices.aaa.com/holiday-gas-prices-50-cents-higher-than-last-year/']]},
-{topic:'Housing',date:'December 24',title:'Mortgage rates hold above 7% as home sales hit a 16-year low',
- text:'The average 30-year mortgage was 7.21% this week, compared with 6.18% a year ago. Existing homes sold in November at the slowest pace since July 2010. The typical price was $409,400, almost the same as last year.',
- you:'Buyers have less competition, but the monthly payment is higher. Try your own numbers in <a href="#mortgage">mortgage math</a>.',
- src:[['Freddie Mac','https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html'],['National Association of Realtors','https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november']]},
+{topic:'Prices',date:'January 1',title:'Gas starts the year at $3.33 a gallon, about 50 cents more than last January',
+ text:'That is the national average for regular, according to AAA. Prices have been slowly falling for weeks. But oil jumped about 7% on December 31, and gas prices often follow oil up.',
+ you:'Filling a 15-gallon tank costs about $50, or roughly $7.50 more than a year ago.',
+ src:[['WFRV','https://www.wfrv.com/news/local-news/wisconsin-starts-2027-with-average-gas-prices-up-about-50-cents-from-2026/'],['AAA Fuel Prices','https://gasprices.aaa.com/']]},
 {topic:'Growth',date:'December 22',title:'Holiday shoppers spend more, though higher prices explain part of it',
- text:'Holiday sales from November 1 to December 20 rose 5.7% from last year, Mastercard estimates. Online sales jumped 13.7%, while stores gained 2.9%. Mastercard’s chief economist put about half the total gain down to higher prices.',
+ text:'Holiday sales from November 1 to December 20 rose 5.7% from the year before, Mastercard estimates. Online sales jumped 13.7%, while stores gained 2.9%. Mastercard’s chief economist put about half the total gain down to higher prices.',
  you:'People are still spending despite feeling uneasy, and that spending is a big reason the economy is growing.',
  src:[['Washington Times','https://www.washingtontimes.com/news/2026/dec/22/holiday-shoppers-stepping-spending-surprising-pace-despite-economic/'],['Local 10','https://www.local10.com/business/2026/12/22/holiday-shoppers-step-up-spending-at-a-surprising-pace-despite-some-economic-pressures/']]},
 {topic:'Growth',date:'December 23',title:'The economy grew fast over the summer, but 2027 looks slower',
@@ -231,23 +235,23 @@ const STORIES=[
  src:[['Quartz','https://qz.com/q3-gdp-held-at-4-3-in-the-third-estimate-with-spending-profits'],['Investing.com','https://www.investing.com/news/stock-market-news/goldman-sachs-sees-2-us-gdp-growth-in-2027-one-more-rate-hike-93CH-5104306']]}
 ];
 // Crypto page. [label, price in thousands of dollars, date]. The last one is the current price.
-const BTC=[['Record, Oct 2025',126.1,'2025-10-06'],['Start of 2026',87.5,'2026-01-01'],['End of March',68.2,'2026-03-31'],['End of June',58.6,'2026-06-30'],['End of Sept',83.6,'2026-09-30'],['End of Nov',59.5,'2026-11-30'],['Dec 31',50.9,'2026-12-31']];
-const COINS=[['$51,000','Bitcoin (BTC), the first and biggest'],['$1,640','Ether (ETH), runs apps and other coins'],['$0.76','XRP, made for sending money'],['$62','Solana (SOL), a faster rival to Ethereum']];
+const BTC=[['Record, Oct 2025',126.1,'2025-10-06'],['Start of 2026',87.5,'2026-01-01'],['End of March',68.2,'2026-03-31'],['End of June',58.6,'2026-06-30'],['End of Sept',83.6,'2026-09-30'],['End of 2026',49.3,'2026-12-31'],['Jan 1',49.5,'2027-01-01']];
+const COINS=[['$49,500','Bitcoin (BTC), the first and biggest'],['$1,620','Ether (ETH), runs apps and other coins'],['$0.75','XRP, made for sending money'],['$61','Solana (SOL), a faster rival to Ethereum']];
 const CNEWS=[
-{date:'December 31',title:'Bitcoin climbs back above $50,000',
- text:'It passed $51,000 overnight, its highest price in almost four weeks. The jump came as Bitcoin’s developers moved closer to agreeing on how to protect it from future quantum computers. Traders who had bet on a drop also had to buy back in, which pushed the price up faster. The protection plan is still only a proposal.',
- you:'Prices can jump this fast in either direction. Someone who bought when 2026 began is still down about 42%.',
- src:[['CoinDesk','https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show'],['Bitcoin Magazine','https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade']]},
-{date:'December 30',title:'In a first, more money may leave Bitcoin funds this year than go in',
- text:'Investors had pulled about $7.5 billion more out of U.S. Bitcoin funds than they put in this year, as of December 24. In 2025 they added about $21 billion. Money had come in for three trading days in a row, but that ended Tuesday with about $13 million going out. One bitcoin cost about $48,600 on Wednesday morning.',
+{date:'January 1',title:'Bitcoin finishes its worst year since 2022',
+ text:'It lost about 44% in 2026. A jump above $51,000 on December 31 didn’t last, and the price was back below $50,000 hours before the year ended. The jump came as Bitcoin’s developers moved closer to agreeing on how to protect it from future quantum computers. That plan is still only a proposal.',
+ you:'Someone who put $1,000 into Bitcoin when 2026 began would have about $565 left.',
+ src:[['Cointelegraph','https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks'],['Bitcoin Magazine','https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade']]},
+{date:'December 31',title:'In a first, more money left Bitcoin funds in a year than went in',
+ text:'Investors pulled about $7.3 billion more out of U.S. Bitcoin funds than they put in during 2026. It was the first losing year since these funds started in January 2024. Most of the damage came in November, when a record $6.2 billion left. In 2025, investors added about $21 billion.',
  you:'These funds are an easy way to own Bitcoin in a regular investment account. When people pull money out, it can weigh on the price.',
- src:[['FXStreet','https://www.fxstreet.com/cryptocurrencies/news/bitcoin-etfs-head-for-their-first-year-of-net-outflows-202612290911'],['Crypto Economy','https://crypto-economy.com/bitcoin-etfs-12m-outflows-before-2027/']]},
+ src:[['Cointelegraph','https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales'],['COINTURK NEWS','https://en.coin-turk.com/us-spot-bitcoin-etfs-see-7-31-billion-annual-net-outflow-in-2026/']]},
 {date:'December 24',title:'Some money returns to Bitcoin funds, but December is still a losing month',
- text:'Investors put about $282 million into U.S. Bitcoin funds on Christmas Eve. Even so, they have pulled out about $1.7 billion more than they put in this month.',
+ text:'Investors put about $282 million into U.S. Bitcoin funds on Christmas Eve. Even so, by then they had pulled out about $1.7 billion more than they put in during December.',
  you:'Money can come back as quickly as it leaves, so one good or bad day doesn’t say much about where Bitcoin is headed.',
  src:[['Stablecoin Insider','https://stablecoininsider.org/bitcoin-etf-inflows-281-million-christmas-eve-2026/'],['Farside Investors','https://farside.co.uk/btc/']]},
-{date:'December 18',title:'Thieves stole a record $10 billion in crypto this year',
- text:'That is more than double last year’s total, according to the research firm Chainalysis. Most of it came from one attack in October on Binance, a major exchange. The FBI blames North Korea, which denies it.',
+{date:'December 18',title:'Thieves stole a record $10 billion in crypto in 2026',
+ text:'That is more than double the 2025 total, according to the research firm Chainalysis. Most of it came from one attack in October on Binance, a major exchange. The FBI blames North Korea, which denies it.',
  you:'Even the biggest exchanges can be hacked. Money left on one isn’t protected the way a bank account is.',
  src:[['CCN','https://www.ccn.com/news/crypto/crypto-theft-record-10-billion-2026/'],['FBI','https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack']]},
 {date:'December 15',title:'Fear over rates and security drags Bitcoin below $45,000',
@@ -273,10 +277,10 @@ for(const[i,a]of[['safe',SAFE],['cwords',CWORDS]])$(i).innerHTML=a.map(w=>`<div 
 
 // Stocks page. Closing prices, shown whenever live prices can't load. null = change not confirmed.
 // A price from an earlier day than CLOSED needs that day as a sixth item, like 'Thursday, December 24'.
-const CLOSED='Wednesday, December 30';
-const STOCKS=[['NVDA','NASDAQ','Nvidia',136.67,-2.5],['AAPL','NASDAQ','Apple',339.98,-1],['MSFT','NASDAQ','Microsoft',462.17,0.1],['AMZN','NASDAQ','Amazon',271.84,-0.8],['GOOGL','NASDAQ','Google (Alphabet)',282.05,-1.2],['META','NASDAQ','Meta (Facebook)',705.19,-2.3],['TSLA','NASDAQ','Tesla',387.54,0.9],['WMT','NASDAQ','Walmart',123.30,-1.1],['BA','NYSE','Boeing',160.59,-0.2],['XOM','NYSE','Exxon Mobil',161.81,-0.6],
-['NFLX','NASDAQ','Netflix',62.28,-1.2],['DIS','NYSE','Disney',134.86,-0.5],['NKE','NYSE','Nike',32.47,-2.8],['MCD','NYSE','McDonald’s',288.72,-0.5],['KO','NYSE','Coca-Cola',94.11,-0.6],['SBUX','NASDAQ','Starbucks',107.37,-0.4],['COST','NASDAQ','Costco',1053.83,-0.3],['TGT','NYSE','Target',158.41,-2.2],
-['HD','NYSE','Home Depot',324.49,-1.8],['JPM','NYSE','JPMorgan Chase',308.22,-1],['V','NYSE','Visa',443.11,-0.8],['F','NYSE','Ford',12.43,-0.7],['AMD','NASDAQ','AMD',473.05,-0.8],['UBER','NYSE','Uber',58.27,-1],['JNJ','NYSE','Johnson & Johnson',257.93,-0.7]].map(([sym,ex,name,price,chg,on])=>({sym,ex,name,price,chg,on:on||CLOSED})).sort((a,b)=>a.name.localeCompare(b.name));
+const CLOSED='Thursday, December 31';
+const STOCKS=[['NVDA','NASDAQ','Nvidia',134.85,-1.3],['AAPL','NASDAQ','Apple',337.33,-0.8],['MSFT','NASDAQ','Microsoft',457.31,-1.1],['AMZN','NASDAQ','Amazon',270.02,-0.7],['GOOGL','NASDAQ','Google (Alphabet)',281.25,-0.3],['META','NASDAQ','Meta (Facebook)',703.13,-0.3],['TSLA','NASDAQ','Tesla',389.99,0.6],['WMT','NASDAQ','Walmart',123.21,-0.1],['BA','NYSE','Boeing',158.98,-1],['XOM','NYSE','Exxon Mobil',163.73,1.2],
+['NFLX','NASDAQ','Netflix',62.34,0.1],['DIS','NYSE','Disney',133.12,-1.3],['NKE','NYSE','Nike',32.44,-0.1],['MCD','NYSE','McDonald’s',288.55,-0.1],['KO','NYSE','Coca-Cola',93.24,-0.9],['SBUX','NASDAQ','Starbucks',105.71,-1.5],['COST','NASDAQ','Costco',1051.37,-0.2],['TGT','NYSE','Target',156.95,-0.9],
+['HD','NYSE','Home Depot',319.86,-1.4],['JPM','NYSE','JPMorgan Chase',305.29,-1],['V','NYSE','Visa',434.24,-2],['F','NYSE','Ford',12.39,-0.3],['AMD','NASDAQ','AMD',466.37,-1.4],['UBER','NYSE','Uber',58.37,0.2],['JNJ','NYSE','Johnson & Johnson',257.09,-0.3]].map(([sym,ex,name,price,chg,on])=>({sym,ex,name,price,chg,on:on||CLOSED})).sort((a,b)=>a.name.localeCompare(b.name));
 
 // For comparing: [closing price on December 31, 2025, number of shares in billions]. Dividends are left out.
 // The shares give the company's rough size. If a stock splits, both numbers must change with it.
@@ -285,8 +289,13 @@ const PAST={NVDA:[186.50,23.97],AAPL:[271.86,14.53],MSFT:[483.62,7.418],AMZN:[23
 // Big companies, newest news first: what happened, what could push the stock up or down, and what to watch.
 // Names must match STOCKS and KINDS exactly.
 const FIRMS=[
+{name:'Exxon Mobil',date:'December 31',title:'Oil jumps 7%, and Exxon’s stock rises with it',
+ text:'Brent crude, the main world oil price, closed at about $90 a barrel after The New York Times reported that President Trump is considering new strikes on Iran. Exxon earns more when oil costs more. Its stock rose 1.2% that day and ended 2026 up about 36%.',
+ up:'Fighting with Iran that cuts off some of the world’s oil and pushes prices higher.',down:'Tensions easing, which could bring oil prices back down. When oil tumbled on December 11, Exxon’s stock fell about 5% in a day.',
+ watch:'Its next results, expected in late January.',
+ src:[['Benzinga','https://www.benzinga.com/markets/large-cap/26/12/64529430/exxonmobil-advances-as-oil-benchmarks-eye-biggest-annual-gains-since-2021'],['The Hill','https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/amp']]},
 {name:'Nvidia',date:'December 30',title:'Nvidia drops 2.5% after a report of canceled orders',
- text:'Reuters reported that some companies that resell Nvidia’s chips are seeing more customers cancel. It cited one industry executive, who wasn’t named. Nvidia says customers still want more chips than it can supply. A new law banning sales of its advanced Blackwell chips to China is also expected to take effect January 1.',
+ text:'Reuters reported that some companies that resell Nvidia’s chips are seeing more customers cancel. It cited one industry executive, who wasn’t named. Nvidia says customers still want more chips than it can supply. A new law banning sales of its advanced Blackwell chips to China is also expected to take effect around January 1.',
  up:'Demand for AI chips stays strong. Nvidia expects about $130 billion in sales this quarter.',down:'More cancellations, another credit rating cut like the one on December 22, or customers switching to chips from Google and AMD.',
  watch:'Its next sales report, expected in late February.',
  src:[['Reuters on BNN Bloomberg','https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/'],['Yahoo Finance','https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-still-down-25-133734587.html']]},
@@ -316,11 +325,6 @@ const FIRMS=[
  up:'New food that gets more people to stop by after lunch.',down:'Higher labor costs, as its union keeps pushing for a contract with better pay.',
  watch:'Its next results, expected January 27.',
  src:[['CNBC','https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html'],['NBC News','https://www.nbcnews.com/business/business-news/starbucks-planning-new-food-items-bid-boost-afternoon-sales-rcna616938']]},
-{name:'Exxon Mobil',date:'December 29',title:'Oil slips below $90 a barrel, which can hurt Exxon',
- text:'The price of Brent crude, the main world oil price, fell for a second day in a row. Exxon earns more when oil costs more, and 2026 was a good year for that. By December 28, its stock was up about a third since the end of 2025.',
- up:'Oil getting more expensive again, for example if attacks on tankers in the Persian Gulf get worse.',down:'Oil getting cheaper. When it tumbled on December 11, Exxon’s stock fell about 5% in a day.',
- watch:'Its next results, expected in late January.',
- src:[['The Nation','https://www.nationthailand.com/news/world/40075221'],['Benzinga','https://www.benzinga.com/trading-ideas/movers/26/12/64080086/exxonmobil-stock-slides-as-crude-oil-selloff-weighs-on-energy-sector']]},
 {name:'Amazon',date:'December 28',title:'Amazon ends a discount on new AI chips for its biggest customers',
  text:'Amazon’s cloud business rents out computers with Nvidia’s newest chips. On December 28, it left new chip rentals out of the special discounts big customers get, The Register reports. The cloud cost expert who spotted the change says demand is so strong that Amazon has little reason to lower its prices.',
  up:'Faster growth at its cloud business, which rents computers to companies building AI.',down:'Big customers moving to other cloud companies, or AI spending that grows faster than sales. Amazon has said it will spend even more in 2027.',
@@ -337,7 +341,7 @@ const FIRMS=[
  watch:'Its next results, expected in early February.',
  src:[['FinanceBuzz','https://financebuzz.com/news/amd-china-chip-curbs-law'],['Yahoo Finance','https://finance.yahoo.com/markets/stocks/articles/dear-amd-stock-fans-mark-202534335.html']]},
 {name:'Disney',date:'December 28',title:'The new Avengers movie tops $1.5 billion worldwide',
- text:'“Avengers: Doomsday” got there by its second weekend, even though ticket sales in the U.S. and Canada dropped about 68% from the first. It helped Disney become the first studio to pass $6 billion in ticket sales this year.',
+ text:'“Avengers: Doomsday” got there by its second weekend, even though ticket sales in the U.S. and Canada dropped about 68% from the first. It helped Disney become the first studio to pass $6 billion in ticket sales in 2026.',
  up:'More hit movies, busy theme parks and bigger profits from streaming.',down:'Movie crowds fading fast, or fewer people visiting its parks.',
  watch:'Its next results, expected in February.',
  src:[['Screen Daily','https://www.screendaily.com/news/avengers-doomsday-hits-1-5bn-worldwide-on-second-weekend-jumanji-open-world-debuts-on-114m/5223681.article'],['Deadline','https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/']]},
@@ -362,7 +366,7 @@ const FIRMS=[
  watch:'Yearly results, expected in February.',
  src:[['CBS News','https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/'],['Quartz','https://qz.com/ford-bronco-sport-carbon-monoxide-wrongful-death-lawsuits-122326']]},
 {name:'Home Depot',date:'December 23',title:'Few people are moving, and Home Depot feels it',
- text:'People often fix up a home when they buy or sell one. In November, sales of existing homes were the slowest since 2010. Home Depot still expects its sales to grow about 4.5% this year, partly from companies it bought.',
+ text:'People often fix up a home when they buy or sell one. In November, sales of existing homes were the slowest since 2010. Home Depot still expects its sales to grow about 4.5% for 2026, partly from companies it bought.',
  up:'Lower mortgage rates that get people moving and remodeling again.',down:'Rates staying near 7%, which makes big projects harder to pay for.',
  watch:'Yearly results and its 2027 forecast, expected in late February.',
  src:[['Yahoo Finance','https://finance.yahoo.com/markets/stocks/articles/home-depot-opportunity-wall-street-121759276.html'],['National Association of Realtors','https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november']]},
@@ -393,7 +397,7 @@ const FIRMS=[
  src:[['Yahoo Finance','https://finance.yahoo.com/markets/stocks/articles/nike-earnings-china-sales-fell-183225891.html'],['The Nation','https://www.nationthailand.com/news/world/40074797']]},
 {name:'Netflix',date:'December 17',title:'Netflix wins the U.S. rights to two men’s World Cups',
  text:'It will stream every game of the 2030 and 2034 tournaments, in English and Spanish, on all of its plans. CNBC reports that Netflix is paying about $3.8 billion.',
- up:'More subscribers and more ad money from live sports.',down:'Paying too much for big deals. The stock is already down about 31% since the end of 2025.',
+ up:'More subscribers and more ad money from live sports.',down:'Paying too much for big deals. The stock is already down about a third since the end of 2025.',
  watch:'Its next results on January 21.',
  src:[['CNBC','https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html'],['Netflix','https://about.netflix.com/en/news/netflix-secures-fifa-world-cup-rights-2030-2034']]},
 {name:'Apple',date:'December 16',title:'Apple signs an $8.5 billion deal for U.S.-made memory chips',
@@ -402,15 +406,10 @@ const FIRMS=[
  watch:'Holiday results, expected in late January or early February.',
  src:[['CNBC','https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html'],['MacRumors','https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/']]},
 {name:'Boeing',date:'December 15',title:'Boeing hands over its first 737-7 after a long wait',
- text:'Southwest Airlines received the first 737-7 jet on December 15 and plans to start flying passengers on it early next year. Boeing is still behind, though. November was its slowest month of 2026 for deliveries, and it has said it will miss its goal of delivering 500 of its 737 jets this year.',
+ text:'Southwest Airlines received the first 737-7 jet on December 15 and plans to start flying passengers on it in early 2027. Boeing is still behind, though. November was its slowest month of 2026 for deliveries, and it has said it will miss its goal of delivering 500 of its 737 jets in 2026.',
  up:'Building 737s faster, or more big orders from China after one for 50 jets in November.',down:'More factory delays, or lawsuits from investors over the missed goal.',
  watch:'December deliveries and yearly results, both due in January.',
- src:[['Aviation Week','https://aviationweek.com/air-transport/aircraft-propulsion/boeing-delivers-long-anticipated-first-737-7-southwest-airlines'],['Quartz','https://qz.com/boeing-737-deliveries-monthly-low-year-end-push-120826']]},
-{name:'Costco',date:'December 10',title:'Costco’s profit jumps 26%, with some one-time help',
- text:'Sales grew about 13% last quarter. Tax breaks and tariff refunds made the profit look bigger than usual. Without them, it grew about 14%.',
- up:'More people paying for memberships. It now has 84.6 million paid members.',down:'Any letdown in sales. The stock costs a lot compared with what Costco earns.',
- watch:'Its next results, expected in early March.',
- src:[['24/7 Wall St.','https://247wallst.com/investing/2026/12/11/costcos-profit-just-jumped-26-and-the-stock-barely-moved-heres-why/'],['Motley Fool','https://www.fool.com/earnings/call-transcripts/2026/12/11/costco-cost-q1-2027-earnings-call-transcript/']]}
+ src:[['Aviation Week','https://aviationweek.com/air-transport/aircraft-propulsion/boeing-delivers-long-anticipated-first-737-7-southwest-airlines'],['Quartz','https://qz.com/boeing-737-deliveries-monthly-low-year-end-push-120826']]}
 ];
 // The filter buttons on the companies page. Every company belongs to one group.
 const KINDS={'Tech':['Nvidia','Google (Alphabet)','Apple','Microsoft','Meta (Facebook)','Amazon','AMD'],'Stores and food':['Walmart','Costco','Target','Home Depot','Nike','McDonald’s','Starbucks','Coca-Cola'],'Entertainment':['Netflix','Disney'],'Cars and planes':['Tesla','Ford','Uber','Boeing'],'Money':['JPMorgan Chase','Visa'],'Energy and health':['Exxon Mobil','Johnson & Johnson']};
@@ -419,7 +418,7 @@ function firms(){const shown=k=>FIRMS.filter(f=>k==='All'||KINDS[k].includes(f.n
   $('kinds').innerHTML=['All',...Object.keys(KINDS).filter(k=>shown(k).length)].map(k=>`<button data-k="${k}" aria-pressed="${k===kind}">${k}</button>`).join('');
   $('firms').innerHTML=shown(kind).map(f=>{const s=STOCKS.find(x=>x.name===f.name);return`<article><div class="who"><a href="#stocks" data-open="${s.sym}">${dot(s.sym,s.name)}<span><b>${s.name}</b><small>${s.sym}</small></span></a><p class="px">${money(s.price)}<small class="${tone(s)}">${day1(s)}</small></p></div><p class="meta">${f.date}</p><h3>${f.title}</h3><p>${f.text}</p><div class="ways"><div><b>Could push it up</b>${f.up}</div><div><b>Could push it down</b>${f.down}</div></div><p><b>Watch for:</b> ${f.watch}</p><p class="src">Sources: ${f.src.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join(', ')}</p></article>`}).join('');
   $('cdate').textContent=`Prices are from the close on ${CLOSED}. Press a company’s name to open its stock.`}
-const WEEK=[['Fri, Jan 1','U.S. markets closed','New Year’s Day.'],['Around Jan 2','Tesla deliveries','Shows whether it had a record year.'],['Fri, Jan 8','December jobs report','Shows whether November’s hiring stall continued.'],['Wed, Jan 13','December inflation report','The next reading on prices.'],['Thu, Jan 14','JPMorgan’s yearly results','One of the first big companies to report how 2026 ended.'],['Wed, Jan 27','Fed decision','2 p.m. Eastern. Many investors expect another rate increase.']];
+const WEEK=[['Around Jan 2','Tesla deliveries','Shows whether it had a record year.'],['Mon, Jan 4','U.S. markets reopen','The first trading day of 2027.'],['Fri, Jan 8','December jobs report','Shows whether November’s hiring stall continued.'],['Wed, Jan 13','December inflation report','The next reading on prices.'],['Thu, Jan 14','JPMorgan’s yearly results','One of the first big companies to report how 2026 ended.'],['Wed, Jan 27','Fed decision','2 p.m. Eastern. Many investors expect another rate increase.']];
 const WORDS=[['Inflation','How fast prices are rising overall. At 3.7%, something that cost $100 last year costs about $103.70 now.'],['The Fed','The Federal Reserve, America’s central bank. It raises interest rates to slow inflation and cuts them to help the economy.'],['GDP','The value of everything the country produces. When it grows, the economy is growing.'],['S&P 500','A group of about 500 large U.S. companies. People use it as a quick read on the stock market.'],['Recession','A broad drop in economic activity that lasts more than a few months.']];
 $('week').innerHTML=WEEK.map(w=>`<div class="wk"><dt>${w[0]}</dt><dd><b>${w[1]}</b><span>${w[2]}</span></dd></div>`).join('');
 $('gloss').innerHTML=WORDS.map(w=>`<div class="word"><dt>${w[0]}</dt><dd>${w[1]}</dd></div>`).join('');
@@ -434,7 +433,7 @@ function stories(){
 $('top3').innerHTML=STORIES.slice(0,3).map(card).join('');
 const commas=n=>n.toLocaleString('en-US');
 const pay=(L,r)=>{const m=r/1200;return L*m/(1-(1+m)**-360)},usd=n=>'$'+Math.round(n).toLocaleString('en-US');
-function math(){const a=pay(loan,6.18),b=pay(loan,7.21);$('p0').textContent=usd(a);$('p1').textContent=usd(b);$('b0').style.width=a/b*100+'%';$('b1').style.width='100%';$('diff').textContent=`${usd(b-a)} more every month`}
+function math(){const a=pay(loan,6.15),b=pay(loan,7.25);$('p0').textContent=usd(a);$('p1').textContent=usd(b);$('b0').style.width=a/b*100+'%';$('b1').style.width='100%';$('diff').textContent=`${usd(b-a)} more every month`}
 function worth(){const now=BTC.at(-1)[1],rows=BTC.slice(0,-1).map(b=>[b[0],amt*now/b[1]]),top=Math.max(amt,...rows.map(x=>x[1]));
   $('worth').innerHTML=[['What you put in',amt],...rows].map((x,i)=>`<div class="pay ${i?'now':''}"><span>${x[0]}<b>${usd(x[1])}</b></span><i style="width:${x[1]/top*100}%"></i></div>`).join('')}
 $('amt').oninput=e=>{const v=+e.target.value;if(v>0){amt=Math.min(v,1e9);put('amt',amt);worth()}};
